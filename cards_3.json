@@ -190,7 +190,7 @@
     "Wenn der Umsatz steigt",
     "Wenn die Fixkosten sinken"
    ],
-   "explain": "Wirtschaftlichkeit = Erlös/Kosten oder Ertrag/Aufwand. Beispiel Output = Gewinn, Input = Kapital → Rentabilität.",
+   "explain": "Wirtschaftlichkeit = \\frac{Erlös}{Kosten} oder \\frac{Ertrag}{Aufwand}. Beispiel: Output = Gewinn, Input = Kapital → Rentabilität.",
    "src": "Skript 1, S. 27",
    "core": true
   },
@@ -745,7 +745,7 @@
    "topic": "Deckungsbeitrag & Break-Even",
    "type": "flash",
    "q": "Wie berechnet man die Break-Even-Menge?",
-   "answer": "x_BE = K_F ÷ (p − k_v)  (Fixkosten geteilt durch Stück-Deckungsbeitrag)",
+   "answer": "x_{BE} = \\frac{K_F}{p − k_v}  (Fixkosten geteilt durch Stück-Deckungsbeitrag)",
    "src": "Skript 1, S. 55",
    "core": true
   },
@@ -1796,7 +1796,7 @@
    "topic": "Liquidität & Cashflow",
    "type": "flash",
    "q": "Wie berechnet man Liquidität 1., 2. und 3. Grades?",
-   "answer": "L1 = liquide Mittel ÷ kurzfr. FK × 100. L2 = (liquide Mittel + kurzfr. Forderungen) ÷ kurzfr. FK × 100. L3 = (liquide Mittel + Forderungen + Vorräte) ÷ kurzfr. FK × 100.",
+   "answer": "L_1 = \\frac{liquide Mittel}{kurzfr. FK} · 100\nL_2 = \\frac{liquide Mittel + kurzfr. Forderungen}{kurzfr. FK} · 100\nL_3 = \\frac{liquide Mittel + Forderungen + Vorräte}{kurzfr. FK} · 100",
    "src": "Skript 1, S. 105",
    "core": true
   },
@@ -2438,9 +2438,10 @@
    "topic": "Finanzierung",
    "type": "flash",
    "q": "Formel: Jahreszinssatz des Lieferantenkredits",
-   "answer": "Zins % = Skontosatz × 360 ÷ ((100 − Skontosatz) × (Zahlungsziel − Skontofrist))",
+   "answer": "Zins (%) = \\frac{Skontosatz · 360}{(100 − Skontosatz) · (Zahlungsziel − Skontofrist)} · 100",
    "src": "Skript 1, S. 150-152 (Formel als Bild; durch Beispiel 36,73 % bestätigt)",
-   "core": true
+   "core": true,
+   "explain": "Beispiel: \\frac{2 · 360}{98 · 20} · 100 = 36,73 %"
   },
   {
    "id": "n180",
@@ -2615,7 +2616,7 @@
    "topic": "Investitionsrechnung",
    "type": "flash",
    "q": "Wie ist der Kapitalwert definiert?",
-   "answer": "Kapitalwert = Summe der Barwerte der Rückflüsse − Investitionsauszahlung; Barwert = C_t ÷ (1 + r)^t.",
+   "answer": "Kapitalwert = Summe der Barwerte der Rückflüsse − Investitionsauszahlung I_0;  Barwert = \\frac{C_t}{(1 + r)^t}",
    "src": "Skript 1, S. 139",
    "core": true
   },
@@ -4263,6 +4264,16 @@
    "answer": "Klare Verantwortlichkeiten, Dienstwege/Reporting Lines, Schnelligkeit, Kompetenz & Budget, Führungsspanne, keine Überlastung. Abhängig von Strategie, Lebensphase, Größe, Geschäftsart, Markt, Flexibilität, Zentralität.",
    "src": "Skript 1, S. 94-95",
    "core": true
+  },
+  {
+   "id": "n311",
+   "topic": "Risikomanagement",
+   "type": "flash",
+   "q": "Wie lauten die Formeln für r_{GK} und r_{EK} beim Leverage-Effekt?",
+   "answer": "r_{GK} = \\frac{JÜ + i · FK}{EK + FK} · 100\nr_{EK} = \\frac{JÜ}{EK} · 100\n(JÜ = Jahresüberschuss nach Zinsen, i = FK-Zinssatz)",
+   "explain": "Positiver Leverage-Effekt, solange r_{GK} > i.",
+   "src": "Skript 2, S. 319",
+   "core": true
   }
  ],
  "generators": [
@@ -4296,7 +4307,7 @@
    ],
    "decimals": 0,
    "unit": "Stück",
-   "schema_hint": "x_BE = K_F ÷ (p − k_v)  →  Fixkosten geteilt durch Stück-Deckungsbeitrag",
+   "schema_hint": "x_{BE} = \\frac{K_F}{p − k_v}  →  Fixkosten geteilt durch Stück-Deckungsbeitrag",
    "src": "Skript 1, S. 55; Skript 2, S. 274",
    "core": true
   },
@@ -4335,7 +4346,7 @@
    ],
    "decimals": 0,
    "unit": "€",
-   "schema_hint": "Umsatz − variable Kosten = DB;  DB − Fixkosten = Betriebsergebnis",
+   "schema_hint": "DB = x · (p − k_v);  Betriebsergebnis = DB − K_F",
    "src": "Skript 1, S. 54, 57",
    "core": true
   },
@@ -4369,7 +4380,7 @@
    ],
    "decimals": 2,
    "unit": "€",
-   "schema_hint": "k = K_F ÷ x + k_v  (fixe Stückkosten + variable Stückkosten)",
+   "schema_hint": "k = \\frac{K_F}{x} + k_v  (fixe Stückkosten + variable Stückkosten)",
    "src": "Skript 1, S. 21-24",
    "core": true
   },
@@ -4398,7 +4409,7 @@
    ],
    "decimals": 2,
    "unit": "%",
-   "schema_hint": "EKR = Jahresergebnis ÷ Eigenkapital × 100",
+   "schema_hint": "r_{EK} = \\frac{Jahresergebnis}{Eigenkapital} · 100",
    "src": "Skript 1, S. 121",
    "core": true
   },
@@ -4437,7 +4448,7 @@
    ],
    "decimals": 2,
    "unit": "%",
-   "schema_hint": "GKR = (Jahresergebnis + Zinsaufwand) ÷ (EK + FK) × 100;  Zinsaufwand = FK × i",
+   "schema_hint": "r_{GK} = \\frac{Jahresergebnis + Zinsaufwand}{EK + FK} · 100;  Zinsaufwand = i · FK",
    "src": "Skript 1, S. 122",
    "core": true
   },
@@ -4466,7 +4477,7 @@
    ],
    "decimals": 2,
    "unit": "%",
-   "schema_hint": "Umsatzrentabilität 2 = Jahresergebnis ÷ Umsatzerlöse × 100",
+   "schema_hint": "Umsatzrentabilität = \\frac{Jahresergebnis}{Umsatzerlöse} · 100",
    "src": "Skript 1, S. 123",
    "core": true
   },
@@ -4505,7 +4516,7 @@
    ],
    "decimals": 1,
    "unit": "%",
-   "schema_hint": "L2 = (liquide Mittel + kurzfr. Forderungen) ÷ kurzfr. FK × 100  (L1 ohne Forderungen, L3 zusätzlich Vorräte)",
+   "schema_hint": "L_2 = \\frac{liquide Mittel + kurzfr. Forderungen}{kurzfr. FK} · 100  (L_1 ohne Forderungen, L_3 zusätzlich Vorräte)",
    "src": "Skript 1, S. 105-107",
    "core": true
   },
@@ -4578,7 +4589,7 @@
    ],
    "decimals": 0,
    "unit": "€",
-   "schema_hint": "Kapitalwert = −I₀ + C/(1+r) + C/(1+r)² + … + C/(1+r)ⁿ",
+   "schema_hint": "Kapitalwert = −I_0 + \\frac{C}{(1 + r)} + \\frac{C}{(1 + r)^2} + … + \\frac{C}{(1 + r)^n}",
    "src": "Skript 1, S. 139-140",
    "core": true
   },
@@ -4607,7 +4618,7 @@
    ],
    "decimals": 2,
    "unit": "Jahre",
-   "schema_hint": "Pay-Back = Anschaffungskosten ÷ Cashflow pro Jahr (nur Zahlungsflüsse – keine AfA, Rückstellungen, kalk. Zinsen)",
+   "schema_hint": "Pay-Back = \\frac{Anschaffungskosten}{Cashflow pro Jahr}  (nur Zahlungsflüsse – keine AfA, Rückstellungen, kalk. Zinsen)",
    "src": "Skript 1, S. 136-137; Trainingscamp #1",
    "core": true
   },
@@ -4641,7 +4652,7 @@
    ],
    "decimals": 2,
    "unit": "%",
-   "schema_hint": "Zins % = Skonto % × 360 ÷ ((100 − Skonto %) × (Zahlungsziel − Skontofrist)) × 100",
+   "schema_hint": "Zins (%) = \\frac{Skonto · 360}{(100 − Skonto) · (Zahlungsziel − Skontofrist)} · 100",
    "src": "Skript 1, S. 150-152",
    "core": true
   },
@@ -4680,7 +4691,7 @@
    ],
    "decimals": 2,
    "unit": "",
-   "schema_hint": "ε = relative Mengenänderung ÷ relative Preisänderung = (Δq/q) ÷ (Δp/p);  ≥ 1 elastisch, < 1 unelastisch",
+   "schema_hint": "ε = \\frac{Δq ÷ q}{Δp ÷ p}  (relative Mengenänderung ÷ relative Preisänderung);  |ε| ≥ 1 elastisch, < 1 unelastisch",
    "src": "Skript 2, S. 200-201",
    "core": true
   },
@@ -4719,7 +4730,7 @@
    ],
    "decimals": 2,
    "unit": "%",
-   "schema_hint": "Zinsen = (GK − EK) × i;  JÜ = Gewinn vor Zinsen − Zinsen;  EKR = JÜ ÷ EK × 100",
+   "schema_hint": "Zinsen = i · (GK − EK);  JÜ = Gewinn vor Zinsen − Zinsen;  r_{EK} = \\frac{JÜ}{EK} · 100",
    "src": "Skript 2, S. 317-322; Trainingscamp #1, Aufg. 2",
    "core": true
   },
@@ -4748,7 +4759,7 @@
    ],
    "decimals": 2,
    "unit": "",
-   "schema_hint": "Relativer MA = eigener Marktanteil ÷ Marktanteil des größten Konkurrenten",
+   "schema_hint": "Relativer MA = \\frac{eigener Marktanteil}{Marktanteil des größten Konkurrenten}",
    "src": "Skript 1, S. 78",
    "core": true
   },
@@ -4777,7 +4788,7 @@
    ],
    "decimals": 1,
    "unit": "",
-   "schema_hint": "BIP-Deflator = BIP nominal ÷ BIP real × 100",
+   "schema_hint": "BIP-Deflator = \\frac{BIP_{nominal}}{BIP_{real}} · 100",
    "src": "Skript 2, S. 355",
    "core": true
   },
@@ -4811,7 +4822,7 @@
    ],
    "decimals": 0,
    "unit": "€",
-   "schema_hint": "(Gewerbeertrag − Freibetrag) × 3,5 % = Messbetrag;  Messbetrag × Hebesatz = Gewerbesteuer",
+   "schema_hint": "Messbetrag = (Gewerbeertrag − Freibetrag) · 3,5 %;  Gewerbesteuer = Messbetrag · Hebesatz",
    "src": "Skript 2, S. 247-248 (Freibetrag 24.500 € nicht im Skript genannt)",
    "core": true
   },
@@ -4840,7 +4851,7 @@
    ],
    "decimals": 2,
    "unit": "€",
-   "schema_hint": "Wandlungspreis = Nennwert ÷ Anzahl Aktien",
+   "schema_hint": "Wandlungspreis = \\frac{Nennwert}{Anzahl Aktien}",
    "src": "Skript 2, S. 300",
    "core": true
   },
@@ -4874,7 +4885,7 @@
    ],
    "decimals": 2,
    "unit": "€",
-   "schema_hint": "Endwert = K × (1 + r)ⁿ;  Barwert = Endwert ÷ (1 + r)ⁿ",
+   "schema_hint": "Endwert = K · (1 + r)^n;  Barwert = \\frac{Endwert}{(1 + r)^n}",
    "src": "Skript 1, S. 138",
    "core": true
   }

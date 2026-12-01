@@ -20,7 +20,8 @@
     return {
       v: 1,
       progress: {},            // id -> {phase, due, seen, lastDay, streak, mastered}
-      settings: { sessionSize: 20, newPerDay: 15, coreOnly: false, topicsOff: [] },
+      // answerMode: "tap" = Antippen (MC / Gewusst-Nicht gewusst), "type" = Antwort eintippen
+      settings: { sessionSize: 20, newPerDay: 15, coreOnly: false, topicsOff: [], answerMode: "tap", typeOnlyGen: false },
       newIntroduced: {},       // dayKey -> Anzahl neu eingeführter Karten
       activeDays: {}           // dayKey -> Anzahl Antworten
     };
@@ -86,6 +87,8 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
+  // Karteninhalt → sicheres HTML mit Formelschreibweise (hoch/tief, ·, −, Brüche)
+  function fm(s) { return E.formatMath(s); }
   function h(html) { app.innerHTML = html; window.scrollTo(0, 0); }
   function on(sel, ev, fn) {
     Array.prototype.forEach.call(app.querySelectorAll(sel), function (el) { el.addEventListener(ev, fn); });
@@ -167,12 +170,32 @@
         (!sessionCount && fresh === 0 && due === 0 ? '<p class="hint">Alles erledigt für heute. 👍</p>' : '') +
         (!sessionCount && fresh > 0 ? '<p class="hint">Tageslimit für neue Karten erreicht. Morgen geht es weiter.</p>' : '') +
       '</div>' +
+      modeSwitch() +
       '<div class="nav"><button class="btn btn-ghost" id="toStats">Statistik</button>' +
       '<button class="btn btn-ghost" id="toSettings2">Einstellungen</button></div>'
     );
     on("#learn", "click", startSession);
+    bindModeSwitch(renderHome);
     on("#toStats", "click", renderStats);
     on("#toSettings2", "click", renderSettings);
+  }
+
+  // ---------- Abfrage-Modus ----------
+  function modeSwitch() {
+    var m = S.settings.answerMode;
+    return '<div class="mode"><span class="mode-lbl">Abfrage</span><div class="seg" role="radiogroup" aria-label="Abfrage-Modus">' +
+      '<button role="radio" data-mode="tap" aria-checked="' + (m !== "type") + '"' + (m !== "type" ? ' class="on"' : '') + '>Antippen</button>' +
+      '<button role="radio" data-mode="type" aria-checked="' + (m === "type") + '"' + (m === "type" ? ' class="on"' : '') + '>Eintippen</button>' +
+      '</div></div>';
+  }
+  function bindModeSwitch(rerender) {
+    on(".seg button", "click", function (e) {
+      S.settings.answerMode = e.currentTarget.getAttribute("data-mode");
+      save(); rerender();
+    });
+  }
+  function useTyping(it) {
+    return S.settings.answerMode === "type" && (!S.settings.typeOnlyGen || it.type === "gen");
   }
 
   // ---------- Sitzung ----------
@@ -214,22 +237,94 @@
 
   function renderCard() {
     var it = DATA.byId[session.current.id];
+    if (useTyping(it)) return renderType(it);
     if (it.type === "flash") return renderFlash(it);
     return renderMC(it);
   }
 
+  function explainHtml(it, isGen) {
+    var explain = it.explain || "";
+    if (isGen && it.schema_hint) explain = it.schema_hint + (explain ? "\n" + explain : "");
+    return (explain ? '<div class="explain">' + fm(explain) + '</div>' : '') +
+      (it.src ? '<div class="src">Quelle: ' + esc(it.src) + '</div>' : '');
+  }
+
+  /* Tipp-Modus: Frage → Textfeld → Prüfen (oder Enter) → Auswertung */
+  function renderType(it) {
+    var isGen = it.type === "gen";
+    var task = isGen ? session.current.task : null;
+    var q = isGen ? task.q : it.q;
+    var correct = isGen ? task.answer : it.answer;
+    var field = isGen
+      ? '<input class="answer-input" id="inp" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="Zahl eingeben, z. B. 1.234,5' + (it.unit ? " " + esc(it.unit) : "") + '">'
+      : '<textarea class="answer-input" id="inp" rows="3" autocomplete="off" autocapitalize="sentences" spellcheck="false" enterkeyhint="done" placeholder="Antwort eintippen …"></textarea>';
+    h(cardHead(it) +
+      '<p class="q">' + fm(q) + '</p>' +
+      (isGen && it.schema_hint ? '<div id="schemaBox"><button class="link-btn" id="schema">Schema zeigen</button></div>' : '') +
+      field + '<div id="fb"></div><div class="spacer"></div>' +
+      '<div class="actions" id="act"><button class="btn btn-primary" id="check">Prüfen</button>' +
+      '<p class="hint">Enter = Prüfen' + (isGen ? '' : ' · Umschalt + Enter = neue Zeile') + '</p></div></div>');
+    on("#quit", "click", quit);
+    on("#schema", "click", function () {
+      document.getElementById("schemaBox").innerHTML = '<div class="schema">' + fm(it.schema_hint) + '</div>';
+    });
+    var inp = document.getElementById("inp");
+    var checked = false;
+    inp.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!checked) check(); }
+    });
+    on("#check", "click", function () { if (!checked) check(); });
+    try { inp.focus({ preventScroll: true }); } catch (e) { /* egal */ }
+
+    function check() {
+      checked = true;
+      var val = inp.value;
+      inp.readOnly = true;
+      var fb = document.getElementById("fb"), act = document.getElementById("act");
+      var mine = '<div class="mine">Deine Antwort: ' + (val.trim() ? esc(val) : '<i>(leer)</i>') + '</div>';
+      if (isGen || (it.type === "mc" && E.textMatches(val, correct))) {
+        var ok = isGen ? E.checkNumber(val, task.raw, it.decimals || 0) : true;
+        inp.classList.add(ok ? "ok" : "no");
+        fb.innerHTML = '<div class="result ' + (ok ? 'ok">Richtig' : 'no">Leider falsch') + '</div>' +
+          (ok ? '' : mine) + '<div class="a">Richtige Antwort: ' + fm(correct) + '</div>' + explainHtml(it, isGen);
+        act.innerHTML = '<button class="btn btn-primary" id="next">Weiter</button>';
+        on("#next", "click", function () { answer(ok); });
+        focusNext();
+        return;
+      }
+      if (it.type === "mc") {
+        // nicht eindeutig gleich → selbst entscheiden
+        fb.innerHTML = mine + '<div class="a">Richtige Antwort: ' + fm(correct) + '</div>' + explainHtml(it, false);
+        act.innerHTML = '<p class="hint">Stimmt deine Antwort?</p><div class="btn-row three">' +
+          '<button class="btn btn-bad" id="no">Falsch</button>' +
+          '<button class="btn btn-almost" id="almost">Fast richtig</button>' +
+          '<button class="btn btn-good" id="yes">Richtig</button></div>';
+      } else {
+        // Flash: Musterantwort zeigen, selbst bewerten
+        fb.innerHTML = '<div class="a">Musterantwort:\n' + fm(correct) + '</div>' + explainHtml(it, false);
+        act.innerHTML = '<div class="btn-row"><button class="btn btn-bad" id="no">Nicht gewusst</button>' +
+          '<button class="btn btn-good" id="yes">Gewusst</button></div>';
+      }
+      on("#yes", "click", function () { answer(true); });
+      on("#almost", "click", function () { answer(true); });
+      on("#no", "click", function () { answer(false); });
+    }
+  }
+  function focusNext() {
+    var nb = document.getElementById("next");
+    if (nb) nb.focus({ preventScroll: true });
+  }
+
   function renderFlash(it) {
     h(cardHead(it) +
-      '<p class="q">' + esc(it.q) + '</p><div class="spacer"></div>' +
+      '<p class="q">' + fm(it.q) + '</p><div class="spacer"></div>' +
       '<div class="actions" id="act"><button class="btn btn-primary" id="show">Antwort anzeigen</button></div></div>');
     on("#quit", "click", quit);
     on("#show", "click", function () {
       var card = app.querySelector(".card");
       var spacer = card.querySelector(".spacer");
       var ans = document.createElement("div");
-      ans.innerHTML = '<div class="a">' + esc(it.answer) + '</div>' +
-        (it.explain ? '<div class="explain">' + esc(it.explain) + '</div>' : '') +
-        (it.src ? '<div class="src">Quelle: ' + esc(it.src) + '</div>' : '');
+      ans.innerHTML = '<div class="a">' + fm(it.answer) + '</div>' + explainHtml(it, false);
       card.insertBefore(ans, spacer);
       document.getElementById("act").innerHTML =
         '<div class="btn-row"><button class="btn btn-bad" id="no">Nicht gewusst</button>' +
@@ -247,15 +342,15 @@
     var options = session.current.options ||
       (session.current.options = E.shuffle(isGen ? task.options : [it.answer].concat(it.wrong.slice(0, 3))));
     h(cardHead(it) +
-      '<p class="q">' + esc(q) + '</p>' +
+      '<p class="q">' + fm(q) + '</p>' +
       (isGen && it.schema_hint ? '<div id="schemaBox"><button class="link-btn" id="schema">Schema zeigen</button></div>' : '') +
       '<div class="options">' + options.map(function (o, i) {
-        return '<button class="opt" data-i="' + i + '">' + esc(o) + '</button>';
+        return '<button class="opt" data-i="' + i + '">' + fm(o) + '</button>';
       }).join("") + '</div><div id="fb"></div><div class="spacer"></div>' +
       '<div class="actions" id="act"></div></div>');
     on("#quit", "click", quit);
     on("#schema", "click", function () {
-      document.getElementById("schemaBox").innerHTML = '<div class="schema">' + esc(it.schema_hint) + '</div>';
+      document.getElementById("schemaBox").innerHTML = '<div class="schema">' + fm(it.schema_hint) + '</div>';
     });
     on(".opt", "click", function (ev) {
       var chosen = options[+ev.currentTarget.getAttribute("data-i")];
@@ -266,15 +361,12 @@
         if (o === correct) b.classList.add("correct");
         else if (b === ev.currentTarget) b.classList.add("wrong");
       });
-      var explain = it.explain || "";
-      if (isGen && it.schema_hint) explain = it.schema_hint + (explain ? "\n" + explain : "");
       document.getElementById("fb").innerHTML =
-        '<div class="result ' + (ok ? 'ok">Richtig' : 'no">Leider falsch – richtig ist: ' + esc(correct)) + '</div>' +
-        (explain ? '<div class="explain">' + esc(explain) + '</div>' : '') +
-        (it.src ? '<div class="src">Quelle: ' + esc(it.src) + '</div>' : '');
+        '<div class="result ' + (ok ? 'ok">Richtig' : 'no">Leider falsch – richtig ist: ' + fm(correct)) + '</div>' +
+        explainHtml(it, isGen);
       document.getElementById("act").innerHTML = '<button class="btn btn-primary" id="next">Weiter</button>';
       on("#next", "click", function () { answer(ok); });
-      var nb = document.getElementById("next"); if (nb) nb.focus({ preventScroll: true });
+      focusNext();
     });
   }
 
@@ -352,6 +444,9 @@
   function renderSettings() {
     var st = S.settings;
     h('<div class="topbar"><h1>Einstellungen</h1><button class="icon-btn" id="back">Zurück</button></div>' +
+      '<div class="panel"><h2>Abfrage</h2>' + modeSwitch() +
+        '<div class="field"><span>Tipp-Modus nur für Rechenkarten</span><label class="switch"><input type="checkbox" id="typegen"' + (st.typeOnlyGen ? ' checked' : '') + '><span></span></label></div>' +
+      '</div>' +
       '<div class="panel">' +
         '<div class="field"><span>Nur Kerninhalt (Skript 1 &amp; 2)</span><label class="switch"><input type="checkbox" id="core"' + (st.coreOnly ? ' checked' : '') + '><span></span></label></div>' +
         '<div class="field"><span>Fällige Karten pro Sitzung</span><input type="number" id="size" min="5" max="200" inputmode="numeric" value="' + st.sessionSize + '"></div>' +
@@ -371,6 +466,8 @@
         '<p class="note">' + DATA.items.length + ' Karten/Generatoren geladen.</p></div>');
 
     on("#back", "click", renderHome);
+    bindModeSwitch(renderSettings);
+    on("#typegen", "change", function (e) { st.typeOnlyGen = e.target.checked; save(); });
     on("#core", "change", function (e) { st.coreOnly = e.target.checked; save(); });
     on("#size", "change", function (e) { st.sessionSize = clampInt(e.target.value, 5, 200, 20); e.target.value = st.sessionSize; save(); });
     on("#newpd", "change", function (e) { st.newPerDay = clampInt(e.target.value, 0, 200, 15); e.target.value = st.newPerDay; save(); });
@@ -429,6 +526,8 @@
           clean.settings.newPerDay = clampInt(data.settings.newPerDay, 0, 200, 15);
           clean.settings.coreOnly = !!data.settings.coreOnly;
           clean.settings.topicsOff = Array.isArray(data.settings.topicsOff) ? data.settings.topicsOff.map(String) : [];
+          clean.settings.answerMode = data.settings.answerMode === "type" ? "type" : "tap";
+          clean.settings.typeOnlyGen = !!data.settings.typeOnlyGen;
         }
         ["newIntroduced", "activeDays"].forEach(function (k) {
           if (data[k] && typeof data[k] === "object")

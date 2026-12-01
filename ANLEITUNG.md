@@ -48,3 +48,25 @@ Generatoren stehen in der Liste `"generators"`:
 - Falsch: zurück in Phase 1. Die Karte kommt in derselben Sitzung wieder, bis sie einmal richtig war.
 - Fällig wieder nach: P1 1 Tag, P2 2, P3 4, P4 7, P5 14, P6 28 Tagen.
 - „Sitzt“ bedeutet: an 3 verschiedenen Tagen nacheinander richtig, ohne Fehler dazwischen.
+
+## Abfrage-Modus
+
+- **Antippen:** Multiple Choice bzw. „Antwort anzeigen“ und dann „Gewusst“ oder „Nicht gewusst“.
+- **Eintippen:** Du tippst die Antwort ein.
+  - Rechenkarten prüft die App selbst. Komma, Punkt, Tausenderpunkte, Leerzeichen, € und % sind egal. Richtig ist, was auf die geforderten Nachkommastellen gerundet stimmt oder höchstens 0,5 % abweicht.
+  - Bei MC-Karten prüft die App den Text. Stimmt er nicht genau, entscheidest du selbst: Richtig, Fast richtig (zählt als richtig) oder Falsch.
+  - Bei Karteikarten zeigt die App die Musterantwort, und du bewertest dich selbst.
+- Der Schalter „Tipp-Modus nur für Rechenkarten“ lässt alle anderen Karten beim Antippen.
+
+## Formeln in Karten schreiben
+
+Beim Anzeigen wandelt `formatMath()` in `engine.js` diese Schreibweisen um:
+
+| Eingabe in JSON | Anzeige |
+|---|---|
+| `(1 + r)^t`, `x^{-n}` | hochgestellt |
+| `K_F`, `r_{EK}` | tiefgestellt |
+| `a * b` | a · b |
+| `\\frac{JÜ}{EK}` (in JSON mit doppeltem Backslash) | gestapelter Bruch |
+| `200/1.000`, `(a + b)/30` | 200 ÷ 1.000 |
+| ` - ` | − |

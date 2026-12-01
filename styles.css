@@ -45,7 +45,7 @@ body {
   min-height: 100vh;
   min-height: 100dvh;
 }
-button, input, select { font: inherit; color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
 
 .app {
@@ -128,9 +128,9 @@ button { cursor: pointer; }
 .card .a {
   border-top: 1px solid var(--line); padding-top: 16px; margin-top: 4px; font-size: 18px; white-space: pre-line;
 }
-.card .explain { margin-top: 14px; font-size: 15px; color: var(--muted); white-space: pre-line; }
+.card .explain { margin-top: 14px; font-size: 16px; color: var(--muted); white-space: pre-line; }
 .card .src { margin-top: 10px; font-size: 13px; color: var(--muted); }
-.card .schema { margin: 0 0 14px; padding: 12px 14px; background: var(--accent-soft); border-radius: 12px; font-size: 15px; }
+.card .schema { margin: 0 0 14px; padding: 12px 14px; background: var(--accent-soft); border-radius: 12px; font-size: 17px; line-height: 1.6; }
 .spacer { flex: 1; }
 
 .options { display: flex; flex-direction: column; gap: 10px; }
@@ -188,3 +188,38 @@ button { cursor: pointer; }
   .stacks { padding: 28px 24px 18px; gap: 14px; }
   .stack .pile { height: 150px; }
 }
+
+/* ---------- Abfrage-Modus ---------- */
+.mode { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 14px; }
+.mode-lbl { font-size: 14px; color: var(--muted); }
+.panel .mode { justify-content: space-between; margin: 0 0 4px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.seg { display: inline-flex; background: var(--surface-2); border-radius: 12px; padding: 3px; border: 1px solid var(--line); }
+.seg button { min-height: 42px; min-width: 104px; border: 0; border-radius: 9px; background: transparent; font-size: 15px; color: var(--muted); }
+.seg button.on { background: var(--surface); color: var(--text); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+
+/* ---------- Tipp-Modus ---------- */
+.answer-input {
+  width: 100%; min-height: 58px; padding: 14px 16px; border-radius: 14px;
+  border: 1.5px solid var(--line); background: var(--surface-2); color: var(--text);
+  font-size: 19px; line-height: 1.4; resize: vertical; -webkit-appearance: none; appearance: none;
+}
+.answer-input:focus { outline: none; border-color: var(--accent); background: var(--surface); }
+.answer-input.ok { border-color: var(--good); background: var(--good-soft); }
+.answer-input.no { border-color: var(--bad); background: var(--bad-soft); }
+.mine { margin-top: 14px; font-size: 15px; color: var(--muted); white-space: pre-line; word-break: break-word; }
+.btn-almost { background: #d08a1e; color: #fff; }
+@media (prefers-color-scheme: dark) { .btn-almost { background: #b97a17; } }
+.btn-row.three { grid-template-columns: 1fr 1fr 1fr; }
+.btn-row.three .btn { font-size: 16px; padding: 0 8px; }
+
+/* ---------- Formeln ---------- */
+sup, sub { font-size: .8em; line-height: 0; position: relative; vertical-align: baseline; }
+sup { top: -.45em; }
+sub { bottom: -.25em; }
+.frac {
+  display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle;
+  margin: 0 .15em; line-height: 1.25; font-size: 1em;
+}
+.frac > .num { padding: 0 .2em .1em; border-bottom: 1.5px solid currentColor; }
+.frac > .den { padding: .1em .2em 0; }
+.schema, .explain, .a, .q, .opt { font-variant-numeric: tabular-nums; }

@@ -1,6 +1,6 @@
 /* Service Worker: App offline verfügbar machen.
    App-Dateien: Cache zuerst. Karten (cards*.json): Netz zuerst, damit neue Karten ankommen. */
-var CACHE = "mb-v2"; // bei jeder Änderung an App-Dateien hochzählen
+var CACHE = "mb-v3"; // bei jeder Änderung an App-Dateien hochzählen
 var SHELL = ["./", "index.html", "styles.css", "engine.js", "app.js", "manifest.webmanifest",
   "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "cards_3.json"];
 var OPTIONAL = ["cards.json", "cards_2.json"];
