@@ -1,0 +1,4882 @@
+{
+ "version": 1,
+ "source": "cards_3.json – aus Skript 1/2 + Übungsmaterial erstellt",
+ "cards": [
+  {
+   "id": "n001",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "mc",
+   "q": "Was dient im Modul Management Basics als „roter Faden“?",
+   "answer": "Der idealtypische Produkt-/Unternehmenslebenszyklus",
+   "wrong": [
+    "Die Bloom'sche Lerntaxonomie",
+    "Die Balanced Scorecard",
+    "Das Porter'sche 5-Forces-Modell"
+   ],
+   "explain": "Phasen: Einführung, Wachstum, Reife, Sättigung – jedes Kapitel ist einer Phase zugeordnet.",
+   "src": "Skript 1, S. 8",
+   "core": true
+  },
+  {
+   "id": "n002",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "flash",
+   "q": "Nenne die vier Phasen des Produkt-/Unternehmenslebenszyklus.",
+   "answer": "Einführung – Wachstum – Reife – Sättigung (davor: Entwicklungskosten).",
+   "src": "Skript 1, S. 8, 18",
+   "core": true
+  },
+  {
+   "id": "n003",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "flash",
+   "q": "Welche Kette führt laut Skript von der Idee zum Erfolg?",
+   "answer": "Geschäftsidee → Geschäftsmöglichkeit → Geschäftsmodell → Erfolg",
+   "src": "Skript 1, S. 16",
+   "core": true
+  },
+  {
+   "id": "n004",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "mc",
+   "q": "Wie ist der Umsatz (Erlös) vereinfacht definiert?",
+   "answer": "Absatzmenge × Nettoverkaufspreis",
+   "wrong": [
+    "Erlöse − Kosten",
+    "Gewinn ÷ Kapital",
+    "Fixkosten + variable Kosten"
+   ],
+   "explain": "Umsatz = Erlöse = Menge × Preis. Erlöse − Kosten wäre der Gewinn.",
+   "src": "Skript 1, S. 19",
+   "core": true
+  },
+  {
+   "id": "n005",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "mc",
+   "q": "Was sind Kosten im Sinne des Skripts?",
+   "answer": "Monetär bewerteter Faktorverzehr zur Erstellung einer betrieblichen Leistung",
+   "wrong": [
+    "Alle Auszahlungen eines Jahres",
+    "Der Unterschied zwischen Erlösen und Gewinn",
+    "Nur die Materialeinkäufe einer Periode"
+   ],
+   "explain": "Faktorverzehr = z. B. Güter oder Dienstleistungen; Sonderfall: Opportunitätskosten.",
+   "src": "Skript 1, S. 19",
+   "core": true
+  },
+  {
+   "id": "n006",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "mc",
+   "q": "Was ist der Break-Even-Point?",
+   "answer": "Die Gewinnschwelle, an der Kosten und Erlöse gleich groß sind",
+   "wrong": [
+    "Der Punkt des maximalen Umsatzes",
+    "Der Zeitpunkt, ab dem keine Fixkosten mehr anfallen",
+    "Der Punkt, an dem der Deckungsbeitrag maximal ist"
+   ],
+   "explain": "Weder Gewinn noch Verlust.",
+   "src": "Skript 1, S. 19",
+   "core": true
+  },
+  {
+   "id": "n007",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "mc",
+   "q": "Was bezeichnet Amortisation / Payback?",
+   "answer": "Den Zeitpunkt, zu dem die bisher kumulierten Ausgaben zurückverdient wurden",
+   "wrong": [
+    "Die jährliche Abschreibung einer Maschine",
+    "Den Zeitpunkt des Gewinnmaximums",
+    "Die Tilgung eines Bankkredits"
+   ],
+   "explain": "Je schneller der Payback, desto besser – mit der Zeit steigen die Risiken.",
+   "src": "Skript 1, S. 19, 136",
+   "core": true
+  },
+  {
+   "id": "n008",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "mc",
+   "q": "Welche Kosten sind unabhängig vom Auslastungsgrad?",
+   "answer": "Fixkosten (z. B. Miete)",
+   "wrong": [
+    "Variable Kosten (z. B. Material)",
+    "Einzelkosten",
+    "Grenzkosten"
+   ],
+   "explain": "Variable Kosten verändern sich mit der Produktmenge.",
+   "src": "Skript 1, S. 20",
+   "core": true
+  },
+  {
+   "id": "n009",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "flash",
+   "q": "Wie lautet die allgemeine Kostenfunktion?",
+   "answer": "K = K_F + k_v · x  (Gesamtkosten = Fixkosten + Menge × variable Stückkosten)",
+   "src": "Skript 1, S. 21, 24",
+   "core": true
+  },
+  {
+   "id": "n010",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "mc",
+   "q": "Softeisstand: 200 € Fixkosten/Tag, Zutaten 0,25 €, Waffel 0,05 €, 1.000 Portionen. Wie hoch sind die gesamten Stückkosten?",
+   "answer": "0,50 €",
+   "wrong": [
+    "0,30 €",
+    "0,20 €",
+    "0,70 €"
+   ],
+   "explain": "k_v = 0,25 + 0,05 = 0,30 €; k_f = 200/1.000 = 0,20 €; k = 0,50 €. Bei 500 Portionen: k_f = 0,40 €, k = 0,70 €.",
+   "src": "Skript 1, S. 22-23",
+   "core": true
+  },
+  {
+   "id": "n011",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "mc",
+   "q": "K_F = 10.000 €, k_v = 20 €, x = 1.500 Stück. Wie hoch sind die Gesamtkosten K?",
+   "answer": "40.000 €",
+   "wrong": [
+    "30.000 €",
+    "26,67 €",
+    "31.500 €"
+   ],
+   "explain": "K = 10.000 + 20 · 1.500 = 40.000 €; k = 26,67 €; k_f = 6,67 €.",
+   "src": "Skript 1, S. 24",
+   "core": true
+  },
+  {
+   "id": "n012",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "mc",
+   "q": "Was ist der Kundennutzen (Customer Value)?",
+   "answer": "Der vom Kunden bei der Kaufentscheidung tatsächlich wahrgenommene Nutzen",
+   "wrong": [
+    "Der objektiv messbare technische Wert eines Produkts",
+    "Der Deckungsbeitrag pro Kunde",
+    "Der Listenpreis abzüglich Rabatt"
+   ],
+   "explain": "Unter Wettbewerb wählt der Kunde den Anbieter mit dem höchsten wahrgenommenen Nutzen – zentrale Orientierungsgröße des Marketings.",
+   "src": "Skript 1, S. 25",
+   "core": true
+  },
+  {
+   "id": "n013",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "mc",
+   "q": "Welcher Faktor für eine Kaufentscheidung ist QUALITATIV (nicht einfach in Geld bewertbar)?",
+   "answer": "Termintreue",
+   "wrong": [
+    "Skonto",
+    "Transportkosten",
+    "Mengenrabatt"
+   ],
+   "explain": "Quantitativ: Preis, Transportkosten, Rabatte, Skonto, Zahlungsziel. Qualitativ: Image, Termintreue, Qualität, Service, Beratung …",
+   "src": "Skript 1, S. 26",
+   "core": true
+  },
+  {
+   "id": "n014",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "mc",
+   "q": "Wann ist Wirtschaftlichkeit gegeben?",
+   "answer": "Wenn bewerteter Output ÷ bewerteter Input > 1 ist",
+   "wrong": [
+    "Wenn Output ÷ Input < 1 ist",
+    "Wenn der Umsatz steigt",
+    "Wenn die Fixkosten sinken"
+   ],
+   "explain": "Wirtschaftlichkeit = Erlös/Kosten oder Ertrag/Aufwand. Beispiel Output = Gewinn, Input = Kapital → Rentabilität.",
+   "src": "Skript 1, S. 27",
+   "core": true
+  },
+  {
+   "id": "n015",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "flash",
+   "q": "Nenne die zwei Gruppen von Methoden zur Ideenfindung und je ein Beispiel.",
+   "answer": "Intuitiv-kreative Methoden (z. B. Brainstorming, Methode 635, Synektik) und systematisch-analytische Methoden (z. B. Morphologischer Kasten, Attribute Listing, Funktionsanalyse).",
+   "src": "Skript 1, S. 28",
+   "core": true
+  },
+  {
+   "id": "n016",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "mc",
+   "q": "Welche Regel gilt beim Brainstorming?",
+   "answer": "Quantität vor Qualität – keine Kritik während der Ideenfindung",
+   "wrong": [
+    "Jede Idee wird sofort bewertet",
+    "Nur Experten dürfen Ideen nennen",
+    "Ideen dürfen nicht aufgegriffen werden (geistiges Eigentum)"
+   ],
+   "explain": "Weitere Regeln: Visualisierung, Anknüpfen erlaubt, je ausgefallener desto besser; 4–12 Personen, 15–45 Min., Trennung von Ideenfindung und Bewertung.",
+   "src": "Skript 1, S. 29",
+   "core": true
+  },
+  {
+   "id": "n017",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "flash",
+   "q": "Welche drei Phasen hat ein Experteninterview?",
+   "answer": "1) Vorbereitung (Anbahnung, fachliche Vorbereitung, Leitfaden) 2) Durchführung (Eröffnung, Informationsgewinnung, Abschluss) 3) Nachbereitung (Auswertung, Bewertung, Dokumentation).",
+   "src": "Skript 1, S. 30",
+   "core": true
+  },
+  {
+   "id": "n018",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "mc",
+   "q": "Wie fanden die Gebrüder Samwer ihre erste Geschäftsidee (Alando)?",
+   "answer": "Über rund 100 Experteninterviews mit Gründern erfolgreicher Internet-Start-ups",
+   "wrong": [
+    "Durch ein klassisches Brainstorming",
+    "Über einen Business-Plan-Wettbewerb",
+    "Durch eine Marktforschungsstudie von eBay"
+   ],
+   "explain": "Ergebnis: eBay als Vorbild; Alando wurde 1999 für 43 Mio. US$ in Aktien an eBay verkauft.",
+   "src": "Skript 1, S. 32-34",
+   "core": true
+  },
+  {
+   "id": "n019",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "mc",
+   "q": "Was ist ein NACHTEIL von Gründungsteams?",
+   "answer": "Entscheidungsprozesse dauern tendenziell länger",
+   "wrong": [
+    "Schwächen Einzelner werden kompensiert",
+    "Fähigkeiten können kombiniert werden",
+    "Höhere Kapazitäten"
+   ],
+   "explain": "Weitere Nachteile: höheres Konfliktpotenzial, Fluktuation kann zur Auflösung führen, sehr homogene Teams neigen zur Einseitigkeit.",
+   "src": "Skript 1, S. 38",
+   "core": true
+  },
+  {
+   "id": "n020",
+   "topic": "Grundbegriffe & Kosten",
+   "type": "flash",
+   "q": "Was unterscheidet den inneren vom äußeren Kreis eines Gründungsteams?",
+   "answer": "Innerer Kreis: zwei oder mehr Personen, die die Organisation gründen. Äußerer Kreis: Gründer/Teammitglieder, die später dazustoßen.",
+   "src": "Skript 1, S. 37",
+   "core": true
+  },
+  {
+   "id": "n021",
+   "topic": "Business Plan",
+   "type": "mc",
+   "q": "Was ist ein Business Plan?",
+   "answer": "Ein schriftliches Dokument, das das Konzept des neu zu gründenden Unternehmens beschreibt",
+   "wrong": [
+    "Der gesetzlich vorgeschriebene Jahresabschluss",
+    "Ein Vertrag zwischen Gründer und Bank",
+    "Die Eintragung ins Handelsregister"
+   ],
+   "explain": "Er richtet sich an zwei Zielgruppen: Gründer und potenzielle Investoren.",
+   "src": "Skript 1, S. 44",
+   "core": true
+  },
+  {
+   "id": "n022",
+   "topic": "Business Plan",
+   "type": "mc",
+   "q": "Wer sind die zwei Adressaten eines Business Plans?",
+   "answer": "Gründer und potenzielle Investoren",
+   "wrong": [
+    "Finanzamt und Handelsregister",
+    "Kunden und Lieferanten",
+    "Mitarbeiter und Betriebsrat"
+   ],
+   "explain": "Gründer: systematische Analyse der Geschäftsidee. Investoren: Beteiligungsangebot mit umfassenden Informationen.",
+   "src": "Skript 1, S. 44",
+   "core": true
+  },
+  {
+   "id": "n023",
+   "topic": "Business Plan",
+   "type": "flash",
+   "q": "Nenne die drei Ziele der Erstellung eines Business Plans.",
+   "answer": "1) Instrument zur Kapitalakquisition (Wettbewerbe, VC, Business Angels, Banken) 2) Fahrplan für Gründer (Strukturierung, Implementierung) 3) Internes und externes Controlling.",
+   "src": "Skript 1, S. 45",
+   "core": true
+  },
+  {
+   "id": "n024",
+   "topic": "Business Plan",
+   "type": "flash",
+   "q": "Warum schreibt man einen Business Plan, und für wen? (Klausur-Freitext)",
+   "answer": "Warum: Kapital beschaffen, die eigene Idee systematisch prüfen und strukturieren (Fahrplan), Grundlage für Controlling. Für wen: Gründer selbst und potenzielle Investoren (VC, Business Angels, Banken, Wettbewerbe).",
+   "src": "Trainingscamp #3, Aufg. 6; Skript 1, S. 44-45",
+   "core": false
+  },
+  {
+   "id": "n025",
+   "topic": "Business Plan",
+   "type": "mc",
+   "q": "Welchen Umfang sollte ein Business Plan laut Skript maximal haben?",
+   "answer": "25–30 Seiten plus 10–15 Seiten Anhang",
+   "wrong": [
+    "5 Seiten plus 2 Seiten Anhang",
+    "50–60 Seiten ohne Anhang",
+    "Maximal 2 Seiten"
+   ],
+   "explain": "Formale Anforderungen: verständlich, leserfreundlich (mind. 12 pt), prägnant. 2 Seiten gilt nur für die Management Summary.",
+   "src": "Skript 1, S. 46",
+   "core": true
+  },
+  {
+   "id": "n026",
+   "topic": "Business Plan",
+   "type": "flash",
+   "q": "Nenne die 9 Elemente eines Business Plans in der Reihenfolge des Skripts.",
+   "answer": "1) Management Summary 2) Unternehmen 3) Produkte/Anwendung & Herstellung 4) Markt & Wettbewerb 5) Marketing & Vertrieb 6) Management & Organisation 7) Finanz-/Dreijahresplanung 8) Chancen & Risiken 9) Finanzbedarf",
+   "src": "Skript 1, S. 47",
+   "core": true
+  },
+  {
+   "id": "n027",
+   "topic": "Business Plan",
+   "type": "mc",
+   "q": "Welches Element steht im Business Plan an erster Stelle?",
+   "answer": "Management Summary",
+   "wrong": [
+    "Finanzbedarf",
+    "Markt & Wettbewerb",
+    "Unternehmen"
+   ],
+   "explain": "Auch „Executive Summary“; der Finanzbedarf steht an letzter (9.) Stelle.",
+   "src": "Skript 1, S. 47",
+   "core": true
+  },
+  {
+   "id": "n028",
+   "topic": "Business Plan",
+   "type": "mc",
+   "q": "Welches Element steht im Business Plan an letzter (9.) Stelle?",
+   "answer": "Finanzbedarf",
+   "wrong": [
+    "Chancen & Risiken",
+    "Management Summary",
+    "Finanz-/Dreijahresplanung"
+   ],
+   "explain": "Der Finanzbedarf ergibt sich aus der Finanzplanung (Punkt 7) und ist Grundlage der Beteiligungsverhandlungen.",
+   "src": "Skript 1, S. 47, 129",
+   "core": true
+  },
+  {
+   "id": "n029",
+   "topic": "Business Plan",
+   "type": "mc",
+   "q": "Was ist das Ziel der Management Summary?",
+   "answer": "Außenstehende sollen in kurzer Zeit entscheiden können, ob sich die detaillierte Prüfung lohnt",
+   "wrong": [
+    "Sie ersetzt die Finanzplanung",
+    "Sie dient als Gesellschaftsvertrag",
+    "Sie listet alle Risiken vollständig auf"
+   ],
+   "explain": "Inhalt: Geschäftsidee, Branche, Finanzierungsphase, Kapitalbedarf; maximal 2 Seiten.",
+   "src": "Skript 1, S. 48",
+   "core": true
+  },
+  {
+   "id": "n030",
+   "topic": "Business Plan",
+   "type": "mc",
+   "q": "Wie lang sollte die Management Summary maximal sein?",
+   "answer": "2 Seiten",
+   "wrong": [
+    "10 Seiten",
+    "Eine halbe Seite",
+    "25–30 Seiten"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 48",
+   "core": true
+  },
+  {
+   "id": "n031",
+   "topic": "Business Plan",
+   "type": "flash",
+   "q": "Was gehört in die Management Summary?",
+   "answer": "Geschäftsidee, Branche, Finanzierungsphase, Kapitalbedarf – maximal 2 Seiten.",
+   "src": "Skript 1, S. 48",
+   "core": true
+  },
+  {
+   "id": "n032",
+   "topic": "Business Plan",
+   "type": "flash",
+   "q": "Welche drei Bereiche beschreibt Element 2 „Unternehmen“ im Business Plan?",
+   "answer": "Unternehmensprofil (Gründung, Rechtsform, Produktprogramm), Besitzverhältnisse (Inhaber, Beteiligungen, Partner), Unternehmensziele (Ausgangslage, Ziele, geplante Strategie).",
+   "src": "Skript 1, S. 49",
+   "core": true
+  },
+  {
+   "id": "n033",
+   "topic": "Business Plan",
+   "type": "flash",
+   "q": "Welche vier Aspekte umfasst Element 3 „Produkte/Anwendung und Herstellung“?",
+   "answer": "Kundennutzen (Bedürfnisse, Problemlösung), Wettbewerbsvergleich (Vorsprung, Zusatznutzen, USP), Herstellung/Leistungserstellung (Entwicklung, Kapazitäten, Qualität), Kosten/Preise (Kalkulation, Verkaufspreise, Deckungsbeiträge).",
+   "src": "Skript 1, S. 53",
+   "core": true
+  },
+  {
+   "id": "n034",
+   "topic": "Business Plan",
+   "type": "mc",
+   "q": "Was bedeutet USP?",
+   "answer": "Unique Selling Proposition – herausragende Eigenschaft, die einen Wettbewerbsvorteil verschafft",
+   "wrong": [
+    "Unit Sales Price – Stückpreis",
+    "Universal Service Provider",
+    "Unternehmens-Strategie-Plan"
+   ],
+   "explain": "Beispiele: Preis, Design, technologischer Fortschritt.",
+   "src": "Skript 1, S. 53",
+   "core": true
+  },
+  {
+   "id": "n035",
+   "topic": "Business Plan",
+   "type": "mc",
+   "q": "Welche Aussage ist KEIN typischer USP? (Trainingscamp)",
+   "answer": "Hohe Eigenkapitalquote",
+   "wrong": [
+    "Hohe Servicequalität",
+    "Schnelle Lieferung",
+    "Exklusives Image"
+   ],
+   "explain": "Eigenkapitalquote und Liquidität sind Finanzkennzahlen, die der Kunde nicht als Produktvorteil wahrnimmt. Auch „hohe Liquidität“ ist kein USP.",
+   "src": "Trainingscamp #2, Aufg. 4",
+   "core": false
+  },
+  {
+   "id": "n036",
+   "topic": "Business Plan",
+   "type": "flash",
+   "q": "Welche drei Schritte umfasst Element 4 „Markt & Wettbewerb“?",
+   "answer": "1) Gesamtmarkt darstellen (Marktpotenzial, -entwicklung, Trends) 2) Segmentierung des Gesamtmarkts (Zielmarkt, Kundengruppen) 3) Wettbewerbsanalyse (Marktanteile, Strategie, Stärken/Schwächen).",
+   "src": "Skript 1, S. 62",
+   "core": true
+  },
+  {
+   "id": "n037",
+   "topic": "Business Plan",
+   "type": "flash",
+   "q": "Was umfasst Element 6 „Management & Organisation“ (Teil A Management)?",
+   "answer": "Entscheidend ist das Managementteam – teils wichtiger als das Konzept. Positiv: unterschiedliche Qualifikationen/Erfahrungen, guter Zusammenhalt, gleiche Ziele/Strategie im Gründerteam.",
+   "src": "Skript 1, S. 93",
+   "core": true
+  },
+  {
+   "id": "n038",
+   "topic": "Business Plan",
+   "type": "flash",
+   "q": "Welche Rahmendaten erfasst die Finanz-/Dreijahresplanung (Element 7)?",
+   "answer": "Gründungskosten, Investitionsübersicht, GuV (ab wann Gewinn?), Liquiditätsplan (Cash Break-Even, Mittelherkunft), Planbilanzen (grob), Rentabilitätsvorschau.",
+   "src": "Skript 1, S. 102",
+   "core": true
+  },
+  {
+   "id": "n039",
+   "topic": "Business Plan",
+   "type": "mc",
+   "q": "Welche drei Dimensionen hat die Finanzplanung im Business Plan?",
+   "answer": "Liquiditätsplanung, Gewinn- und Verlustrechnung, Bilanzen",
+   "wrong": [
+    "Kostenarten-, Kostenstellen-, Kostenträgerrechnung",
+    "Umsatz, Gewinn, Cashflow",
+    "Eigenkapital, Fremdkapital, Mezzanine"
+   ],
+   "explain": "Liquidität: Zahlungsfähigkeit. GuV: Erträge − Aufwendungen (Zeitraum). Bilanz: Vermögen/Kapital (Stichtag).",
+   "src": "Skript 1, S. 103",
+   "core": true
+  },
+  {
+   "id": "n040",
+   "topic": "Business Plan",
+   "type": "mc",
+   "q": "Welche Finanzrechnung ist eine STICHTAGSbetrachtung?",
+   "answer": "Die Bilanz",
+   "wrong": [
+    "Die GuV",
+    "Die Liquiditätsplanung",
+    "Die Deckungsbeitragsrechnung"
+   ],
+   "explain": "GuV und Liquiditätsplanung sind Zeitraumbetrachtungen.",
+   "src": "Skript 1, S. 103, 116",
+   "core": true
+  },
+  {
+   "id": "n041",
+   "topic": "Business Plan",
+   "type": "mc",
+   "q": "Wozu dient die Szenarioanalyse im Element „Chancen & Risiken“?",
+   "answer": "Mögliche Abweichungen der Planzahlen aufzeigen, um den Realitätsgrad zu unterstreichen",
+   "wrong": [
+    "Den Marktanteil des größten Konkurrenten zu berechnen",
+    "Die Rechtsform auszuwählen",
+    "Den Kapitalwert zu ermitteln"
+   ],
+   "explain": "Szenarien = plausible, begründbare Zukunftsbilder inkl. Entwicklungspfad. Zeithorizont beim Business Plan: 3 Jahre.",
+   "src": "Skript 1, S. 127-128",
+   "core": true
+  },
+  {
+   "id": "n042",
+   "topic": "Business Plan",
+   "type": "mc",
+   "q": "Welchen Zeithorizont haben Szenarien beim Business Plan laut Skript?",
+   "answer": "3 Jahre",
+   "wrong": [
+    "1 Jahr",
+    "10–20 Jahre",
+    "6 Monate"
+   ],
+   "explain": "Sonst mindestens 5–10 Jahre.",
+   "src": "Skript 1, S. 128",
+   "core": true
+  },
+  {
+   "id": "n043",
+   "topic": "Business Plan",
+   "type": "flash",
+   "q": "Wodurch wird der Finanzbedarf (Element 9) gedeckt und wofür ist er die Grundlage?",
+   "answer": "Durch Eigen- und/oder Fremdkapital; er ergibt sich aus der Finanzplanung (Element 7) und ist Grundlage für die Beteiligungsverhandlungen mit Investoren.",
+   "src": "Skript 1, S. 129",
+   "core": true
+  },
+  {
+   "id": "n044",
+   "topic": "Rechtsformen",
+   "type": "mc",
+   "q": "Welche Rechtsformen sind Kapitalgesellschaften (eigene juristische Person)?",
+   "answer": "GmbH und AG",
+   "wrong": [
+    "OHG und KG",
+    "GbR und OHG",
+    "Einzelunternehmen und KG"
+   ],
+   "explain": "GbR, OHG, KG sind Personengesellschaften.",
+   "src": "Skript 1, S. 50",
+   "core": true
+  },
+  {
+   "id": "n045",
+   "topic": "Rechtsformen",
+   "type": "mc",
+   "q": "Wie hoch ist das Mindestkapital einer GmbH (ohne UG-Variante)?",
+   "answer": "25.000 €",
+   "wrong": [
+    "50.000 €",
+    "1 €",
+    "12.500 €"
+   ],
+   "explain": "AG: mindestens 50.000 €. Über die Unternehmergesellschaft (MoMiG) ist ab 1 € möglich.",
+   "src": "Skript 1, S. 51",
+   "core": true
+  },
+  {
+   "id": "n046",
+   "topic": "Rechtsformen",
+   "type": "mc",
+   "q": "Wie hoch ist das Mindestkapital einer AG laut Skript?",
+   "answer": "50.000 €",
+   "wrong": [
+    "25.000 €",
+    "100.000 €",
+    "Keine Mindesteinlage"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 51",
+   "core": true
+  },
+  {
+   "id": "n047",
+   "topic": "Rechtsformen",
+   "type": "mc",
+   "q": "Wie haften die Gesellschafter einer OHG?",
+   "answer": "Alle gesamtschuldnerisch und uneingeschränkt",
+   "wrong": [
+    "Nur mit ihrer Einlage",
+    "Gar nicht persönlich",
+    "Nur der Komplementär"
+   ],
+   "explain": "Bei der KG haftet der Komplementär unbeschränkt, Kommanditisten nur mit ihrer Einlage.",
+   "src": "Skript 1, S. 51",
+   "core": true
+  },
+  {
+   "id": "n048",
+   "topic": "Rechtsformen",
+   "type": "mc",
+   "q": "Wer haftet bei der KG unbeschränkt?",
+   "answer": "Der Komplementär",
+   "wrong": [
+    "Der Kommanditist",
+    "Alle Gesellschafter",
+    "Niemand"
+   ],
+   "explain": "Die KG braucht mindestens einen Komplementär und einen Kommanditisten.",
+   "src": "Skript 1, S. 51",
+   "core": true
+  },
+  {
+   "id": "n049",
+   "topic": "Rechtsformen",
+   "type": "mc",
+   "q": "Welche Organe leiten und kontrollieren eine AG?",
+   "answer": "Leitung: Vorstand; Kontrolle: Hauptversammlung und Aufsichtsrat",
+   "wrong": [
+    "Leitung: Geschäftsführer; Kontrolle: Gesellschafterversammlung",
+    "Leitung: Komplementär; Kontrolle: Kommanditisten",
+    "Leitung: Aufsichtsrat; Kontrolle: Vorstand"
+   ],
+   "explain": "GmbH: Geschäftsführer, Kontrolle durch Gesellschafterversammlung.",
+   "src": "Skript 1, S. 51",
+   "core": true
+  },
+  {
+   "id": "n050",
+   "topic": "Rechtsformen",
+   "type": "mc",
+   "q": "Für welche Rechtsformen ist ein notariell beurkundeter Vertrag erforderlich?",
+   "answer": "GmbH und AG",
+   "wrong": [
+    "OHG und KG",
+    "GbR",
+    "Einzelunternehmen"
+   ],
+   "explain": "Bei GbR, OHG und KG ist der Vertrag formfrei.",
+   "src": "Skript 1, S. 50",
+   "core": true
+  },
+  {
+   "id": "n051",
+   "topic": "Rechtsformen",
+   "type": "mc",
+   "q": "Was ermöglicht das MoMiG (seit 01.11.2008)?",
+   "answer": "Gründung einer haftungsbeschränkten Unternehmergesellschaft mit 1 € Stammkapital",
+   "wrong": [
+    "Gründung einer AG ohne Aufsichtsrat",
+    "Abschaffung des Handelsregisters",
+    "Unbeschränkte Haftung für GmbH-Gesellschafter"
+   ],
+   "explain": "25 % des Gewinns müssen angespart werden, bis 25.000 € erreicht sind. Ziele: schnellere Gründung, attraktivere GmbH, Missbrauchsbekämpfung.",
+   "src": "Skript 1, S. 52",
+   "core": true
+  },
+  {
+   "id": "n052",
+   "topic": "Rechtsformen",
+   "type": "mc",
+   "q": "Wie viel Prozent des Gewinns muss eine UG (haftungsbeschränkt) laut MoMiG ansparen?",
+   "answer": "25 %",
+   "wrong": [
+    "10 %",
+    "50 %",
+    "100 %"
+   ],
+   "explain": "Bis 25.000 € angespart sind; danach kann sie als GmbH ohne Zusatz firmieren.",
+   "src": "Skript 1, S. 52",
+   "core": true
+  },
+  {
+   "id": "n053",
+   "topic": "Rechtsformen",
+   "type": "flash",
+   "q": "Nenne die drei Ziele des MoMiG.",
+   "answer": "Beschleunigung und Vereinfachung von Gründungen, Erhöhung der Attraktivität der GmbH (vs. Ltd.), Bekämpfung von Missbräuchen.",
+   "src": "Skript 1, S. 52",
+   "core": true
+  },
+  {
+   "id": "n054",
+   "topic": "Deckungsbeitrag & Break-Even",
+   "type": "mc",
+   "q": "Wie ist die einfache Deckungsbeitragsrechnung aufgebaut?",
+   "answer": "Umsatzerlöse − variable Kosten = DB; DB − gesamte Fixkosten = Betriebsergebnis",
+   "wrong": [
+    "Umsatz − Fixkosten = DB; DB − variable Kosten = Gewinn",
+    "Umsatz − Gesamtkosten = DB",
+    "Gewinn + Abschreibungen = DB"
+   ],
+   "explain": "Die DB-Rechnung ist eine Bruttogewinnrechnung.",
+   "src": "Skript 1, S. 54",
+   "core": true
+  },
+  {
+   "id": "n055",
+   "topic": "Deckungsbeitrag & Break-Even",
+   "type": "mc",
+   "q": "Wo liegt die KURZFRISTIGE Preisuntergrenze?",
+   "answer": "Bei DB = 0 (nur die variablen Kosten sind gedeckt)",
+   "wrong": [
+    "Bei Gewinn = 0",
+    "Bei Preis = Selbstkosten + Marge",
+    "Bei Umsatz = Fixkosten"
+   ],
+   "explain": "Langfristige Preisuntergrenze: Betriebsergebnis = 0, alle Kosten gedeckt.",
+   "src": "Skript 1, S. 54",
+   "core": true
+  },
+  {
+   "id": "n056",
+   "topic": "Deckungsbeitrag & Break-Even",
+   "type": "mc",
+   "q": "Wo liegt die LANGFRISTIGE Preisuntergrenze?",
+   "answer": "Bei Betriebsergebnis/Gewinn = 0 (alle Kosten gedeckt)",
+   "wrong": [
+    "Bei DB = 0",
+    "Bei variablen Kosten = 0",
+    "Beim Umsatzmaximum"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 54",
+   "core": true
+  },
+  {
+   "id": "n057",
+   "topic": "Deckungsbeitrag & Break-Even",
+   "type": "flash",
+   "q": "Wie berechnet man die Break-Even-Menge?",
+   "answer": "x_BE = K_F ÷ (p − k_v)  (Fixkosten geteilt durch Stück-Deckungsbeitrag)",
+   "src": "Skript 1, S. 55",
+   "core": true
+  },
+  {
+   "id": "n058",
+   "topic": "Deckungsbeitrag & Break-Even",
+   "type": "mc",
+   "q": "Wie ist der Stück-Deckungsbeitrag d definiert?",
+   "answer": "d = p − k_v",
+   "wrong": [
+    "d = U − K_F",
+    "d = p − k_f",
+    "d = K_F ÷ x"
+   ],
+   "explain": "Produktbezogen: D = U − K_v.",
+   "src": "Skript 1, S. 56",
+   "core": true
+  },
+  {
+   "id": "n059",
+   "topic": "Deckungsbeitrag & Break-Even",
+   "type": "flash",
+   "q": "Welche Fragen beantwortet die Deckungsbeitragsrechnung?",
+   "answer": "Welchen Beitrag leisten Produkte zum Betriebsergebnis? Welche erwirtschaften Gewinn/Verlust? Welche fördern, zurückfahren, einstellen? Wo liegt die Preisuntergrenze? Make or Buy?",
+   "src": "Skript 1, S. 56",
+   "core": true
+  },
+  {
+   "id": "n060",
+   "topic": "Deckungsbeitrag & Break-Even",
+   "type": "mc",
+   "q": "1.000 Stück à 4,50 €, variable Kosten 2,15 €/Stück, Fixkosten 1.950 €. Wie hoch ist das Betriebsergebnis?",
+   "answer": "400 €",
+   "wrong": [
+    "2.350 €",
+    "2.550 €",
+    "−400 €"
+   ],
+   "explain": "Umsatz 4.500 − K_v 2.150 = DB 2.350; − Fixkosten 1.950 = 400 €.",
+   "src": "Skript 1, S. 57",
+   "core": true
+  },
+  {
+   "id": "n061",
+   "topic": "Deckungsbeitrag & Break-Even",
+   "type": "mc",
+   "q": "Auftrag: Tisch zu 100 €, variable Kosten 90 €, anteilige Fixkosten 20 €, freie Kapazität. Wie entscheidet die DB-Rechnung?",
+   "answer": "Annehmen – DB +10 € pro Tisch deckt Fixkosten",
+   "wrong": [
+    "Ablehnen – Verlust 10 € pro Tisch",
+    "Ablehnen – DB ist negativ",
+    "Egal – Ergebnis ändert sich nicht"
+   ],
+   "explain": "Vollkostenrechnung: 100 − 110 = −10 € (ablehnen). DB-Rechnung: 100 − 90 = +10 €, Fixkosten fallen ohnehin an → annehmen (1.000 Tische = +10.000 €).",
+   "src": "Skript 1, S. 58",
+   "core": true
+  },
+  {
+   "id": "n062",
+   "topic": "Deckungsbeitrag & Break-Even",
+   "type": "mc",
+   "q": "p = 4 €, k_v = 2 €, K_F = 100 €. Wie hoch ist die Break-Even-Menge?",
+   "answer": "50 Stück",
+   "wrong": [
+    "25 Stück",
+    "33,3 Stück",
+    "100 Stück"
+   ],
+   "explain": "100 ÷ (4 − 2) = 50.",
+   "src": "Skript 1, S. 59",
+   "core": true
+  },
+  {
+   "id": "n063",
+   "topic": "Deckungsbeitrag & Break-Even",
+   "type": "mc",
+   "q": "80 Monitore für 15.000 €, variable Kosten 2.400 € gesamt. Wie hoch ist der DB pro Monitor?",
+   "answer": "157,50 €",
+   "wrong": [
+    "187,50 €",
+    "30,00 €",
+    "12.600,00 €"
+   ],
+   "explain": "(15.000 − 2.400) ÷ 80 = 157,50 €.",
+   "src": "Skript 1, S. 60",
+   "core": true
+  },
+  {
+   "id": "n064",
+   "topic": "Deckungsbeitrag & Break-Even",
+   "type": "mc",
+   "q": "Elektrostar hat freie Kapazitäten, der Zusatzauftrag hat einen positiven DB. Welche Aussage ist richtig?",
+   "answer": "Auftrag annehmen, da er hilft, die Fixkosten zu decken",
+   "wrong": [
+    "Die variablen Kosten sind für die Entscheidung nicht relevant",
+    "Die Fixkosten steigen durch die Annahme",
+    "Das Betriebsergebnis ändert sich nicht"
+   ],
+   "explain": "Lösung im Skript: Aussage 3.",
+   "src": "Skript 1, S. 61",
+   "core": true
+  },
+  {
+   "id": "n065",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Wie definiert das Skript strategisches Management?",
+   "answer": "Zielorientierte Gestaltung unter strategischen, langfristigen, globalen, umweltbezogenen und entwicklungsorientierten Aspekten",
+   "wrong": [
+    "Die kurzfristige Steuerung des operativen Tagesgeschäfts",
+    "Die Planung der Liquidität für 12 Monate",
+    "Die Erstellung des Jahresabschlusses"
+   ],
+   "explain": "Umfasst Abstimmung von Planung, Kontrolle, Information, Organisation, Unternehmenskultur und strategischen Leistungspotenzialen.",
+   "src": "Skript 1, S. 64",
+   "core": true
+  },
+  {
+   "id": "n066",
+   "topic": "Strategie",
+   "type": "flash",
+   "q": "Welche sechs Bereiche stimmt das strategische Management aufeinander ab?",
+   "answer": "Planung, Kontrolle, Information, Organisation, Unternehmenskultur, strategische Leistungspotenziale.",
+   "src": "Skript 1, S. 64",
+   "core": true
+  },
+  {
+   "id": "n067",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Welche Perspektive verfolgt der Market-based-View?",
+   "answer": "Outside-in: Erfolgsfaktoren werden aus Markt/Umwelt abgeleitet",
+   "wrong": [
+    "Inside-out: Erfolg kommt aus den eigenen Ressourcen",
+    "Bottom-up aus der Kostenrechnung",
+    "Rein finanzielle Perspektive"
+   ],
+   "explain": "Basis: Structure-Conduct-Performance-Paradigma (Mason/Bain). Nachteil: reaktiv, defensiv, eigene Innovationen vernachlässigt.",
+   "src": "Skript 1, S. 65",
+   "core": true
+  },
+  {
+   "id": "n068",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Worauf beruht der Market-based-View?",
+   "answer": "Structure-Conduct-Performance-Paradigma (Mason/Bain)",
+   "wrong": [
+    "Bloom'sche Taxonomie",
+    "Maslow'sche Bedürfnispyramide",
+    "Erfahrungskurve der BCG"
+   ],
+   "explain": "Marktstruktur → Marktverhalten → Marktergebnis.",
+   "src": "Skript 1, S. 65",
+   "core": true
+  },
+  {
+   "id": "n069",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Was ist laut Resource-based-View die Quelle des Erfolgs?",
+   "answer": "Die Qualität der Ressourcen",
+   "wrong": [
+    "Die Marktstruktur der Branche",
+    "Der Fremdkapitalzins",
+    "Die Rechtsform"
+   ],
+   "explain": "Ressourcen: tangibel (Anlagen, Geld), intangibel (Image, Marke, Lizenzen), Human Resources. Potenzial → Strategie → Performance.",
+   "src": "Skript 1, S. 66",
+   "core": true
+  },
+  {
+   "id": "n070",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Was ist ein Beispiel für eine INTANGIBLE Ressource?",
+   "answer": "Marke",
+   "wrong": [
+    "Fertigungsanlage",
+    "Gebäude",
+    "Bargeld"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 66",
+   "core": true
+  },
+  {
+   "id": "n071",
+   "topic": "Strategie",
+   "type": "flash",
+   "q": "Nenne die sechs Komponenten der strategischen Planung.",
+   "answer": "1) Zielbildung 2) Umweltanalyse 3) Unternehmensanalyse 4) Strategiewahl 5) Strategieimplementierung 6) ggf. strategische Kontrolle (Soll-Ist). Umwelt- + Unternehmensanalyse = strategische Analyse.",
+   "src": "Skript 1, S. 68",
+   "core": true
+  },
+  {
+   "id": "n072",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Wie heißen Umweltanalyse und Unternehmensanalyse zusammen?",
+   "answer": "Strategische Analyse",
+   "wrong": [
+    "Strategiewahl",
+    "SWOT-Kontrolle",
+    "Strategieimplementierung"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 68",
+   "core": true
+  },
+  {
+   "id": "n073",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Welche Ebene der Zielbildung hat den HÖCHSTEN Abstraktionsgrad?",
+   "answer": "Vision („Wo sehen wir uns langfristig?“)",
+   "wrong": [
+    "Funktionsbereichsziele",
+    "Geschäftsbereichsziele",
+    "Unternehmensziele"
+   ],
+   "explain": "Reihenfolge: Vision → Leitbild („Wofür stehen wir?“) → Unternehmensziele → Geschäftsbereichsziele → Funktionsbereichsziele.",
+   "src": "Skript 1, S. 69",
+   "core": true
+  },
+  {
+   "id": "n074",
+   "topic": "Strategie",
+   "type": "flash",
+   "q": "Nenne die 5 Forces nach Porter (Mikroumwelt).",
+   "answer": "1) Bedrohung durch neue Anbieter 2) Rivalität unter bestehenden Wettbewerbern 3) Bedrohung durch Substitutionsprodukte 4) Verhandlungsstärke der Lieferanten 5) Verhandlungsmacht der Kunden/Abnehmer.",
+   "src": "Skript 1, S. 70",
+   "core": true
+  },
+  {
+   "id": "n075",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Was gehört zur MAKRO-Umwelt (nicht zu den 5 Forces)?",
+   "answer": "Politisch-rechtliche Faktoren",
+   "wrong": [
+    "Verhandlungsmacht der Kunden",
+    "Bedrohung durch Ersatzprodukte",
+    "Rivalität unter Wettbewerbern"
+   ],
+   "explain": "Makro: politisch-rechtlich, ökonomisch, sozio-kulturell, technologisch, ökologisch.",
+   "src": "Skript 1, S. 70",
+   "core": true
+  },
+  {
+   "id": "n076",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "In welchen Branchen ist laut Skript der Wettbewerb auf allen fünf Ebenen stark?",
+   "answer": "Fluglinien, Hotels, Automobil",
+   "wrong": [
+    "Software, Pharma, Luxusuhren",
+    "Wasserversorgung, Bahn",
+    "Handwerk, Friseure"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 70",
+   "core": true
+  },
+  {
+   "id": "n077",
+   "topic": "Strategie",
+   "type": "flash",
+   "q": "Welche drei Schritte führen zur Stärken-Schwächen-Analyse (Unternehmensanalyse)?",
+   "answer": "1) Quellen von Stärken/Schwächen ermitteln (z. B. Wertkette nach Porter) 2) Konkurrenzanalyse (Wettbewerbssituation entscheidet) 3) Messung der strategischen Erfolgsfaktoren und Strategieauswahl.",
+   "src": "Skript 1, S. 71",
+   "core": true
+  },
+  {
+   "id": "n078",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Was gehört in Porters Wertkette zu den PRIMÄRaktivitäten?",
+   "answer": "Eingangslogistik, Produktion, Ausgangslogistik, Marketing & Vertrieb, Kundenservice",
+   "wrong": [
+    "Unternehmensinfrastruktur, Personalwirtschaft, Technologieentwicklung, Beschaffung",
+    "Planung, Kontrolle, Information",
+    "Bilanz, GuV, Cashflow"
+   ],
+   "explain": "Die Sekundäraktivitäten (Infrastruktur, Personal, Technologie, Beschaffung) unterstützen die Primäraktivitäten.",
+   "src": "Skript 1, S. 72",
+   "core": true
+  },
+  {
+   "id": "n079",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Welche Aussage zur Erfahrungs-/Lernkurve ist richtig?",
+   "answer": "Die Stückkosten sinken um 10–30 % mit jeder Verdopplung der Menge/Erfahrung",
+   "wrong": [
+    "Die Fixkosten pro Stück steigen mit steigender Menge",
+    "Die Stückkosten steigen mit der Erfahrung",
+    "Sie gilt nur für Dienstleister"
+   ],
+   "explain": "Ursachen: Lerneffekte, effizientere Prozesse, Fixkostendegression, Standardisierung, technischer Fortschritt, Synergien, Einkaufsmacht.",
+   "src": "Skript 1, S. 73",
+   "core": true
+  },
+  {
+   "id": "n080",
+   "topic": "Strategie",
+   "type": "flash",
+   "q": "Nenne die vier Schritte der Konkurrenzanalyse.",
+   "answer": "1) Gegenwärtige Strategie der Konkurrenten 2) Selbsteinschätzung der Konkurrenten und ihre Branchenbewertung 3) Stärken/Schwächen der Konkurrenten 4) Zukünftige Ziele der Konkurrenten. Problem: Informationsbeschaffung.",
+   "src": "Skript 1, S. 74",
+   "core": true
+  },
+  {
+   "id": "n081",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Was kombiniert die SWOT-Analyse?",
+   "answer": "Unternehmensanalyse (Stärken/Schwächen) und Umweltanalyse (Chancen/Risiken)",
+   "wrong": [
+    "Marktwachstum und relativen Marktanteil",
+    "Produkte und Märkte",
+    "Kosten und Erlöse"
+   ],
+   "explain": "Entwickelt an der Harvard Business School. S/W = intern, O/T = extern.",
+   "src": "Skript 1, S. 75-76",
+   "core": true
+  },
+  {
+   "id": "n082",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Wofür steht „O“ und „T“ in SWOT, und woher stammen sie?",
+   "answer": "Opportunities & Threats – aus der Umweltanalyse",
+   "wrong": [
+    "Organisation & Technik – aus der Unternehmensanalyse",
+    "Output & Turnover – aus der GuV",
+    "Opportunities & Threats – aus der Unternehmensanalyse"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 75",
+   "core": true
+  },
+  {
+   "id": "n083",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Wie berechnet man den relativen Marktanteil?",
+   "answer": "Eigener Marktanteil ÷ Marktanteil des größten Konkurrenten",
+   "wrong": [
+    "Eigener Umsatz ÷ Gesamtmarkt",
+    "Marktwachstum ÷ Marktanteil",
+    "Eigener Marktanteil ÷ durchschnittlicher Marktanteil"
+   ],
+   "explain": "Beispiel: A 50 %, größter Konkurrent B 30 % → 1,67. Für B: 30/50 = 0,6.",
+   "src": "Skript 1, S. 78",
+   "core": true
+  },
+  {
+   "id": "n084",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Welche zwei Dimensionen hat die BCG-Matrix?",
+   "answer": "Relativer Marktanteil und Marktwachstum",
+   "wrong": [
+    "Produkte und Märkte",
+    "Marktvolumen und Wettbewerbsvorteil",
+    "Risiko und Rendite"
+   ],
+   "explain": "Produkte/Märkte = Ansoff. Marktvolumen/Wettbewerbsvorteil = Porter.",
+   "src": "Skript 1, S. 79; Trainingscamp #2",
+   "core": true
+  },
+  {
+   "id": "n085",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Was kennzeichnet „Cash Cows“ in der BCG-Matrix?",
+   "answer": "Reifer Markt, gesunkene Kosten, wenig Investitionen → hoher Cashflow zur Finanzierung von Stars/Fragezeichen",
+   "wrong": [
+    "Hohes Wachstum, hohe Investitionen – die Zukunft",
+    "Unklare Zukunft, hohes Risiko",
+    "Nicht mehr investieren, ggf. aussortieren"
+   ],
+   "explain": "Stars: hohes Wachstum. Fragezeichen: Risiko. Poor Dogs: nicht mehr investieren, je nach DB behalten oder aussortieren.",
+   "src": "Skript 1, S. 79",
+   "core": true
+  },
+  {
+   "id": "n086",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Was empfiehlt das Skript für „Poor Dogs“?",
+   "answer": "Nicht mehr investieren; behalten oder aussortieren je nach Deckungsbeitrag",
+   "wrong": [
+    "Massiv investieren",
+    "Als Cash-Quelle für Stars nutzen",
+    "Sofort an die Börse bringen"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 79",
+   "core": true
+  },
+  {
+   "id": "n087",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Welche zwei Dimensionen hat die Ansoff-Matrix?",
+   "answer": "Produkte (bestehend/neu) und Märkte (bestehend/neu)",
+   "wrong": [
+    "Relativer Marktanteil und Marktwachstum",
+    "Stärken und Schwächen",
+    "Kosten und Differenzierung"
+   ],
+   "explain": "Grundstrategien: Marktdurchdringung, Marktentwicklung, Produktentwicklung, Diversifikation. Auch zur strategischen Analyse nutzbar.",
+   "src": "Skript 1, S. 80 (Strategienamen aus Grafik, nicht im Text)",
+   "core": true
+  },
+  {
+   "id": "n088",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Wie viele generische Grundstrategien gibt es nach Porter?",
+   "answer": "Drei: Kostenführerschaft, Differenzierung, Fokussierung (Nische)",
+   "wrong": [
+    "Vier",
+    "Zwei",
+    "Fünf"
+   ],
+   "explain": "Trainingscamp-Falle: „vier generische Grundstrategien“ ist falsch.",
+   "src": "Skript 1, S. 81; Trainingscamp #2",
+   "core": true
+  },
+  {
+   "id": "n089",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Welche Maßnahme gehört zur Kostenführerstrategie?",
+   "answer": "Ausnutzung von Lernkurveneffekten und Fixkostendegression",
+   "wrong": [
+    "Aufbau eines exklusiven Markenimages",
+    "Konzentration auf Übergrößen",
+    "Verringerung der Preiselastizität durch Service"
+   ],
+   "explain": "Ziel: preisgünstigster Wettbewerber. Weiter: Standardisierung, Durchforstung der Kostenstruktur.",
+   "src": "Skript 1, S. 82",
+   "core": true
+  },
+  {
+   "id": "n090",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Was ist das Ziel der Differenzierungsstrategie?",
+   "answer": "Preiselastizität der Nachfrage verringern und einen monopolistischen Bereich schaffen",
+   "wrong": [
+    "Preisgünstigster Anbieter werden",
+    "Einen eng abgegrenzten Teilmarkt bedienen",
+    "Fixkosten senken"
+   ],
+   "explain": "Beispiel: Preis +10 %, Menge nur −2 %.",
+   "src": "Skript 1, S. 83",
+   "core": true
+  },
+  {
+   "id": "n091",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Welches Beispiel nennt das Skript für eine Nischenstrategie?",
+   "answer": "Ferrari Sportwagen",
+   "wrong": [
+    "Aldi",
+    "Coca-Cola Classic",
+    "IKEA"
+   ],
+   "explain": "Weitere: Patek Philippe, Harley Davidson, Tesla, Übergrößen, Fair Trade.",
+   "src": "Skript 1, S. 84",
+   "core": true
+  },
+  {
+   "id": "n092",
+   "topic": "Strategie",
+   "type": "flash",
+   "q": "Welche drei Elemente umfasst die Strategieimplementierung?",
+   "answer": "1) Zerlegung der Strategie in Einzelmaßnahmen 2) Pro Maßnahme: Meilensteine, quantifizierbare Ziele, Zeitplan, Ressourcen (Geld & Mitarbeiter) 3) Schaffung persönlicher Voraussetzungen.",
+   "src": "Skript 1, S. 85",
+   "core": true
+  },
+  {
+   "id": "n093",
+   "topic": "Strategie",
+   "type": "mc",
+   "q": "Was ist strategische Kontrolle?",
+   "answer": "Ein laufender Prozess, der über Plan-Ist-Abweichungen den strategischen Plan regelmäßig überprüft",
+   "wrong": [
+    "Die jährliche Prüfung durch das Finanzamt",
+    "Die einmalige Kontrolle vor der Gründung",
+    "Die Kontrolle der Kasse"
+   ],
+   "explain": "Fragen: Prämissen verändert? Meilensteine erreicht? Finanzziele (GK-Rendite, Umsatzrendite, Wachstum) erreicht?",
+   "src": "Skript 1, S. 86",
+   "core": true
+  },
+  {
+   "id": "n094",
+   "topic": "Strategie",
+   "type": "flash",
+   "q": "Beschreibe Mikro- und Makrodimension der Umweltanalyse an einem Beispiel (Klausur-Freitext).",
+   "answer": "Mikro (5 Forces) z. B. Lufthansa: neue Anbieter (Billigflieger), Rivalität (Eurowings vs. Ryanair), Substitute (Bahn, Videokonferenz), Lieferanten (Airbus/Boeing, Kerosin), Kunden (Preisvergleich). Makro: politisch-rechtlich, ökonomisch, sozio-kulturell, technologisch, ökologisch (z. B. CO₂-Abgaben).",
+   "src": "Trainingscamp #3, Aufg. 8; Skript 1, S. 70",
+   "core": false
+  },
+  {
+   "id": "n095",
+   "topic": "Marketing",
+   "type": "mc",
+   "q": "Woraus besteht der Marketing-Mix (4 P)?",
+   "answer": "Produkt-, Preis-, Distributions- und Kommunikationspolitik",
+   "wrong": [
+    "Planung, Kontrolle, Information, Organisation",
+    "Segmenting, Targeting, Positioning, Pricing",
+    "Werbung, PR, Messen, Social Media"
+   ],
+   "explain": "Product, Price, Place, Promotion.",
+   "src": "Skript 1, S. 87-92; Trainingscamp #3",
+   "core": true
+  },
+  {
+   "id": "n096",
+   "topic": "Marketing",
+   "type": "mc",
+   "q": "Welche Preisstrategie passt zu Innovationen und exklusiven Produkten („Was ist es dem Käufer wert?“)?",
+   "answer": "Nutzenorientierung",
+   "wrong": [
+    "Kostenorientierung",
+    "Wettbewerbsorientierung",
+    "Volumenorientierung"
+   ],
+   "explain": "Kostenorientierung: Kosten plus Gewinnzuschlag, Volumengeschäft.",
+   "src": "Skript 1, S. 89",
+   "core": true
+  },
+  {
+   "id": "n097",
+   "topic": "Marketing",
+   "type": "flash",
+   "q": "Nenne die vier Orientierungen der Preispolitik.",
+   "answer": "Kostenorientierung, Wettbewerbsorientierung, Nachfrageorientierung (Zahlungsbereitschaft), Nutzenorientierung.",
+   "src": "Skript 1, S. 89",
+   "core": true
+  },
+  {
+   "id": "n098",
+   "topic": "Marketing",
+   "type": "mc",
+   "q": "Was ist Distributionspolitik?",
+   "answer": "Die Wahl der Absatzwege (direkt oder indirekt)",
+   "wrong": [
+    "Die Festlegung des Preises",
+    "Die Werbung im TV",
+    "Die Produktentwicklung"
+   ],
+   "explain": "Direkt: eigene Organisation, Internet. Indirekt: Handelsvertreter, Einzel-/Großhandel, Versand.",
+   "src": "Skript 1, S. 90",
+   "core": true
+  },
+  {
+   "id": "n099",
+   "topic": "Marketing",
+   "type": "flash",
+   "q": "Was gehört zur Kommunikationspolitik?",
+   "answer": "Werbung, Verkaufsförderung (Messen, Rabatte), Public Relations, Social Media. Modell: Wer sagt was wie wem (Kommunikator, Botschaft, Medium, Empfänger).",
+   "src": "Skript 1, S. 91",
+   "core": true
+  },
+  {
+   "id": "n100",
+   "topic": "Marketing",
+   "type": "mc",
+   "q": "Eine „sehr gut“ getestete Margarine wird günstig als Eigenmarke im Discounter verkauft. Welches P ist „Eigenmarke im Discount“?",
+   "answer": "Place (Distribution)",
+   "wrong": [
+    "Product",
+    "Price",
+    "Promotion"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 92",
+   "core": true
+  },
+  {
+   "id": "n101",
+   "topic": "Marketing",
+   "type": "flash",
+   "q": "Erkläre den Marketing-Mix an einem Beispiel (Klausur-Freitext).",
+   "answer": "Beispiel iPhone: Product – innovatives Smartphone; Price – Hochpreis; Place – Apple Stores, online, Mobilfunkanbieter; Promotion – TV/Internet-Kampagnen, PR, Events.",
+   "src": "Trainingscamp #3, Aufg. 1; Skript 1, S. 92",
+   "core": false
+  },
+  {
+   "id": "n102",
+   "topic": "Marketing",
+   "type": "mc",
+   "q": "Wie definiert Meffert Marketing?",
+   "answer": "Bewusste marktorientierte Führung des gesamten Unternehmens",
+   "wrong": [
+    "Werbung für Produkte",
+    "Verkauf von Produkten unter Selbstkosten",
+    "Die Abteilung für Messen"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 163",
+   "core": true
+  },
+  {
+   "id": "n103",
+   "topic": "Marketing",
+   "type": "mc",
+   "q": "Was kennzeichnet den KÄUFERmarkt (Deutschland heute)?",
+   "answer": "Angebotsüberhang, Nachfragesättigung, hohe Bedeutung von Marketing",
+   "wrong": [
+    "Nachfrageüberhang, knappes Angebot",
+    "Kaum Marketing notwendig",
+    "Strategie: Stückzahlen maximieren"
+   ],
+   "explain": "Verkäufermarkt (1950): Nachfrageüberhang, Massenproduktion.",
+   "src": "Skript 2, S. 164",
+   "core": true
+  },
+  {
+   "id": "n104",
+   "topic": "Marketing",
+   "type": "mc",
+   "q": "Was ist ZUSATZnutzen eines Produkts?",
+   "answer": "Soziale Eigenschaften wie Prestige, Status, Schönheitsempfinden",
+   "wrong": [
+    "Die physikalische Funktion, z. B. Transport",
+    "Der niedrige Preis",
+    "Die Garantiezeit"
+   ],
+   "explain": "Grundnutzen = faktische Eigenschaften. Über den Zusatznutzen kann man sich bei gleichem Grundnutzen differenzieren.",
+   "src": "Skript 2, S. 166",
+   "core": true
+  },
+  {
+   "id": "n105",
+   "topic": "Marketing",
+   "type": "mc",
+   "q": "Welches Merkmal gilt typischerweise für B2B im Vergleich zu B2C?",
+   "answer": "Wenige Käufer, große Aufträge, viele Beteiligte an der Kaufentscheidung",
+   "wrong": [
+    "Viele Käufer, kleine Aufträge",
+    "Kurze Informationssuche",
+    "Eher anonymer Kontakt"
+   ],
+   "explain": "B2B: hoher Auftragswert, lange Informationssuche, dauerhafte Beziehung, aktiver Käufer, konzentrierte Marktstruktur.",
+   "src": "Skript 2, S. 174",
+   "core": true
+  },
+  {
+   "id": "n106",
+   "topic": "Marketing",
+   "type": "flash",
+   "q": "Nenne die drei Schritte der Marktsegmentierung (STP).",
+   "answer": "1) Segmenting – Markt in homogene Käufergruppen aufteilen 2) Targeting – Zielmärkte auswählen (Single-/Multi-Segment) 3) Positioning – Positionierung und Marketing-Mix je Teilmarkt.",
+   "src": "Skript 2, S. 177",
+   "core": true
+  },
+  {
+   "id": "n107",
+   "topic": "Marketing",
+   "type": "mc",
+   "q": "Wie nennt das Skript die Marktsegmentierung bildhaft?",
+   "answer": "Scharfschützenkonzept",
+   "wrong": [
+    "Schrotflintenkonzept",
+    "Gießkannenprinzip",
+    "Trichtermodell"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 176",
+   "core": true
+  },
+  {
+   "id": "n108",
+   "topic": "Marketing",
+   "type": "flash",
+   "q": "Nenne die fünf Kriterien der Marktsegmentierung.",
+   "answer": "Demografisch (Alter, Geschlecht …), geografisch (makro/mikro), sozioökonomisch (Beruf, Einkommen), psychografisch (Einstellung, Lebensstil), verhaltensorientiert (Markentreue, Preisverhalten, Mediennutzung, Einkaufsstätte).",
+   "src": "Skript 2, S. 178-180",
+   "core": true
+  },
+  {
+   "id": "n109",
+   "topic": "Marketing",
+   "type": "mc",
+   "q": "„Lebensstil“ ist welches Segmentierungskriterium?",
+   "answer": "Psychografisch",
+   "wrong": [
+    "Demografisch",
+    "Sozioökonomisch",
+    "Geografisch"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 180",
+   "core": true
+  },
+  {
+   "id": "n110",
+   "topic": "Marketing",
+   "type": "mc",
+   "q": "Was ist ein Markenartikel?",
+   "answer": "Ein markiertes, standardisiertes Nutzenbündel mit konstanter/steigender Qualität",
+   "wrong": [
+    "Jedes Produkt mit Preisschild",
+    "Eine bestimmte Gütergruppe, z. B. Luxusgüter",
+    "Ein Produkt ohne Werbung"
+   ],
+   "explain": "Kein Gütertyp, sondern ein absatzstrategisches Prinzip, um ein Produkt unverwechselbar zu machen.",
+   "src": "Skript 2, S. 181",
+   "core": true
+  },
+  {
+   "id": "n111",
+   "topic": "Marketing",
+   "type": "mc",
+   "q": "Welche Funktion hat ein Markenartikel für den VERBRAUCHER?",
+   "answer": "Qualitäts- und Garantiefunktion",
+   "wrong": [
+    "Pull-Effekt und hohe Handelsspanne",
+    "Bessere Verhandlungsposition gegenüber dem Handel",
+    "Minimierung des Absatzrisikos"
+   ],
+   "explain": "Weitere: Orientierung, Vereinfachung der Kaufentscheidung, Innovation, Convenience.",
+   "src": "Skript 2, S. 183",
+   "core": true
+  },
+  {
+   "id": "n112",
+   "topic": "Marketing",
+   "type": "mc",
+   "q": "Was bedeutet der Pull-Effekt eines Markenartikels?",
+   "answer": "Nachfragesog: Kunden verlangen die Marke im Handel",
+   "wrong": [
+    "Der Hersteller drückt Ware in den Handel",
+    "Preisnachlass bei großen Mengen",
+    "Rückruf fehlerhafter Ware"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 183-184",
+   "core": true
+  },
+  {
+   "id": "n113",
+   "topic": "Marketing",
+   "type": "flash",
+   "q": "Welche Kaufentscheidungsarten gibt es (vier Arten)?",
+   "answer": "Extensive, limitierte, habitualisierte und impulsive Kaufentscheidung.",
+   "src": "Skript 2, S. 168 (nur Grafik – nicht im PDF-Text belegt)",
+   "core": true,
+   "explain": "Folie ist nur ein Bild; Inhalt nach gängiger Marketinglehre ergänzt."
+  },
+  {
+   "id": "n114",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Was sind Bedürfnisse?",
+   "answer": "Die Empfindung eines Mangels mit dem Bestreben, ihn zu beseitigen",
+   "wrong": [
+    "Die kaufkräftige Nachfrage",
+    "Der Preis eines Gutes",
+    "Knappe Güter"
+   ],
+   "explain": "Unterteilung: Existenz- (primär), Kultur- und Luxusbedürfnisse (sekundär).",
+   "src": "Skript 2, S. 187",
+   "core": true
+  },
+  {
+   "id": "n115",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Welche Stufe ist die UNTERSTE der Maslow-Pyramide?",
+   "answer": "Grundbedürfnisse (Atmung, Wasser, Nahrung, Schlaf)",
+   "wrong": [
+    "Sicherheitsbedürfnisse",
+    "Soziale Bedürfnisse",
+    "Entwicklungsbedürfnisse"
+   ],
+   "explain": "Reihenfolge: Grund-, Sicherheits-, soziale, Wertschätzungs-, Entwicklungsbedürfnisse.",
+   "src": "Skript 2, S. 188",
+   "core": true
+  },
+  {
+   "id": "n116",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Was besagt das Maximalprinzip?",
+   "answer": "Mit gegebenem Input (knappe Güter fix) eine möglichst hohe Bedürfnisbefriedigung erreichen",
+   "wrong": [
+    "Ein gegebenes Ziel mit minimalem Mitteleinsatz erreichen",
+    "Mit minimalen Mitteln den maximalen Output erreichen",
+    "Den Gewinn um jeden Preis maximieren"
+   ],
+   "explain": "Achtung Falle: „Mit geringsten Mitteln das Maximum“ ist logisch unmöglich und falsch.",
+   "src": "Skript 2, S. 189-190; Trainingscamp #2",
+   "core": true
+  },
+  {
+   "id": "n117",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Was besagt das Minimalprinzip?",
+   "answer": "Eine bestimmte Bedürfnisbefriedigung (fix) mit dem geringsten Einsatz knapper Güter erreichen",
+   "wrong": [
+    "Mit gegebenen Gütern den maximalen Nutzen erreichen",
+    "Möglichst wenige Bedürfnisse haben",
+    "Minimale Preise verlangen"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 190",
+   "core": true
+  },
+  {
+   "id": "n118",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Was sind Opportunitätskosten?",
+   "answer": "Die Bedürfnisbefriedigung, die man aufgibt, um eine andere zu erhalten",
+   "wrong": [
+    "Die Fixkosten einer Investition",
+    "Kosten, die nur einmal anfallen",
+    "Die Zinsen für Fremdkapital"
+   ],
+   "explain": "Beispiel Student: Zeit für Studium vs. Freizeit. „There is no such thing as a free lunch.“",
+   "src": "Skript 2, S. 194",
+   "core": true
+  },
+  {
+   "id": "n119",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Was bedeutet „Trade-off“?",
+   "answer": "Zielkonflikt: Für ein Ziel muss man auf ein anderes verzichten",
+   "wrong": [
+    "Ein Tauschgeschäft an der Börse",
+    "Mit welchen Mitteln und Meilensteinen Ziele erreicht werden",
+    "Ein Rabatt beim Handel"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 191-192",
+   "core": true
+  },
+  {
+   "id": "n120",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Petra fährt mit dem ÖV (350 €/Monat) statt Auto und spart 250 € Benzin und 25 € Reparaturen. Wie hoch sind die Netto-Mehrkosten des ÖV?",
+   "answer": "75 €",
+   "wrong": [
+    "350 €",
+    "275 €",
+    "625 €"
+   ],
+   "explain": "350 − 250 − 25 = 75 € pro Monat.",
+   "src": "Skript 2, S. 195 (Lösung nicht im Skript, selbst berechnet)",
+   "core": true
+  },
+  {
+   "id": "n121",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Was bedeutet „ceteris paribus“?",
+   "answer": "Alle anderen Faktoren werden als konstant angenommen",
+   "wrong": [
+    "Der Preis ist konstant",
+    "Alle Faktoren ändern sich gleichzeitig",
+    "Nur die Menge ist variabel"
+   ],
+   "explain": "Die anderen Faktoren heißen Lageparameter der Kurve.",
+   "src": "Skript 2, S. 196",
+   "core": true
+  },
+  {
+   "id": "n122",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Das Einkommen der Haushalte steigt. Was passiert mit der Nachfragekurve?",
+   "answer": "Sie verschiebt sich nach rechts",
+   "wrong": [
+    "Bewegung entlang der Kurve",
+    "Sie verschiebt sich nach links",
+    "Sie bleibt unverändert"
+   ],
+   "explain": "Änderung eines Lageparameters → Verschiebung. Preisänderung → Bewegung auf der Kurve.",
+   "src": "Skript 2, S. 198",
+   "core": true
+  },
+  {
+   "id": "n123",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Wann ist die Nachfrage elastisch?",
+   "answer": "Wenn der Elastizitätskoeffizient ≥ 1 ist",
+   "wrong": [
+    "Wenn er < 1 ist",
+    "Wenn er genau 0 ist",
+    "Wenn der Preis steigt"
+   ],
+   "explain": "ε = relative Mengenänderung ÷ relative Preisänderung.",
+   "src": "Skript 2, S. 200",
+   "core": true
+  },
+  {
+   "id": "n124",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Preis einer Eiskugel steigt von 2,00 € auf 2,20 €, Menge fällt von 10 auf 8. Wie hoch ist die Elastizität (Betrag)?",
+   "answer": "2 (elastisch)",
+   "wrong": [
+    "0,5 (unelastisch)",
+    "1 (proportional)",
+    "0,2 (unelastisch)"
+   ],
+   "explain": "−20 % ÷ +10 % = −2 → |ε| = 2.",
+   "src": "Skript 2, S. 201",
+   "core": true
+  },
+  {
+   "id": "n125",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Preis +10 %, Nachfrage −20 %. Welche Aussage stimmt?",
+   "answer": "Die Preiselastizität ist hoch (elastisch)",
+   "wrong": [
+    "Die Preiselastizität ist niedrig",
+    "Die Nachfrage ist vollkommen unelastisch",
+    "Das ist ein Angebotsschock"
+   ],
+   "explain": "|ε| = 2 ≥ 1.",
+   "src": "Trainingscamp #2, Aufg. 3f",
+   "core": false
+  },
+  {
+   "id": "n126",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Technischer Fortschritt bei den Anbietern bewirkt …",
+   "answer": "eine Rechtsverschiebung der Angebotskurve",
+   "wrong": [
+    "eine Linksverschiebung der Nachfragekurve",
+    "eine Bewegung auf der Angebotskurve",
+    "keine Veränderung"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 204",
+   "core": true
+  },
+  {
+   "id": "n127",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Ein kalter Winter erhöht die Nachfrage nach Handschuhen. Folge?",
+   "answer": "Gleichgewichtspreis und -menge steigen",
+   "wrong": [
+    "Preis steigt, Menge sinkt",
+    "Preis sinkt, Menge steigt",
+    "Beide sinken"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 209",
+   "core": true
+  },
+  {
+   "id": "n128",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Mehrere Handschuhfabriken werden geschlossen. Folge?",
+   "answer": "Gleichgewichtspreis steigt, Gleichgewichtsmenge sinkt",
+   "wrong": [
+    "Preis und Menge steigen",
+    "Preis sinkt, Menge steigt",
+    "Nur die Nachfrage sinkt"
+   ],
+   "explain": "Angebotsrückgang = Linksverschiebung der Angebotskurve.",
+   "src": "Skript 2, S. 210",
+   "core": true
+  },
+  {
+   "id": "n129",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Welche Funktion hat der Marktpreis?",
+   "answer": "Knappheitsindikator; zum Gleichgewichtspreis wird der Markt geräumt",
+   "wrong": [
+    "Er deckt immer alle Kosten",
+    "Er wird vom Staat festgelegt",
+    "Er zeigt die Fixkosten"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 208",
+   "core": true
+  },
+  {
+   "id": "n130",
+   "topic": "Angebot & Nachfrage",
+   "type": "mc",
+   "q": "Was repräsentiert das Marktangebot?",
+   "answer": "Die Kosten der Produktion",
+   "wrong": [
+    "Die Zahlungsbereitschaft der Nachfrager",
+    "Die Bedürfnisse der Haushalte",
+    "Den Gewinn der Anbieter"
+   ],
+   "explain": "Nachfrage = Zahlungsbereitschaft.",
+   "src": "Skript 2, S. 206-207",
+   "core": true
+  },
+  {
+   "id": "n131",
+   "topic": "Liquidität & Cashflow",
+   "type": "mc",
+   "q": "Was ist neben zu geringer Eigenkapitaldecke/Überschuldung die häufigste Insolvenzursache?",
+   "answer": "Mangelnde Liquidität",
+   "wrong": [
+    "Zu hohe Rentabilität",
+    "Zu viele Mitarbeiter",
+    "Zu niedrige Steuern"
+   ],
+   "explain": "Tritt oft überraschend auf, v. a. bei unzureichender Liquiditätsplanung.",
+   "src": "Skript 1, S. 104",
+   "core": true
+  },
+  {
+   "id": "n132",
+   "topic": "Liquidität & Cashflow",
+   "type": "mc",
+   "q": "Warum sollte ein Unternehmen nicht zu viel Liquidität halten?",
+   "answer": "Zu hohe liquide Mittel beeinflussen die Rentabilität negativ",
+   "wrong": [
+    "Weil Bargeld besteuert wird",
+    "Weil Banken das verbieten",
+    "Weil es die Insolvenz erhöht"
+   ],
+   "explain": "Geringe Liquidität → Insolvenzrisiko; zu hohe → schlechtere Rentabilität.",
+   "src": "Skript 1, S. 104",
+   "core": true
+  },
+  {
+   "id": "n133",
+   "topic": "Liquidität & Cashflow",
+   "type": "flash",
+   "q": "Wie berechnet man Liquidität 1., 2. und 3. Grades?",
+   "answer": "L1 = liquide Mittel ÷ kurzfr. FK × 100. L2 = (liquide Mittel + kurzfr. Forderungen) ÷ kurzfr. FK × 100. L3 = (liquide Mittel + Forderungen + Vorräte) ÷ kurzfr. FK × 100.",
+   "src": "Skript 1, S. 105",
+   "core": true
+  },
+  {
+   "id": "n134",
+   "topic": "Liquidität & Cashflow",
+   "type": "mc",
+   "q": "Welcher Liquiditätsgrad 2 gilt als erstrebenswert?",
+   "answer": "rund 100 %",
+   "wrong": [
+    "rund 200 %",
+    "rund 20 %",
+    "rund 50 %"
+   ],
+   "explain": "Liquiditätsgrad 3: rund 200 %.",
+   "src": "Skript 1, S. 105",
+   "core": true
+  },
+  {
+   "id": "n135",
+   "topic": "Liquidität & Cashflow",
+   "type": "mc",
+   "q": "Welcher Liquiditätsgrad 3 gilt als erstrebenswert?",
+   "answer": "rund 200 %",
+   "wrong": [
+    "rund 100 %",
+    "rund 300 %",
+    "rund 50 %"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 105",
+   "core": true
+  },
+  {
+   "id": "n136",
+   "topic": "Liquidität & Cashflow",
+   "type": "mc",
+   "q": "Kasse/Bank 60, Forderungen 40, Vorräte 80, Verbindlichkeiten L+L 100 (kurzfristig), Bankdarlehen >1 J. 200. Liquidität 2. Grades?",
+   "answer": "100 %",
+   "wrong": [
+    "60 %",
+    "180 %",
+    "33 %"
+   ],
+   "explain": "(60 + 40) ÷ 100 = 100 %. L1 = 60 %, L3 = 180 %. Darlehen >1 Jahr und Pensionsrückstellungen sind nicht kurzfristig.",
+   "src": "Skript 1, S. 106-107",
+   "core": true
+  },
+  {
+   "id": "n137",
+   "topic": "Liquidität & Cashflow",
+   "type": "mc",
+   "q": "Wie ermittelt man den Cashflow indirekt (einfachste Form)?",
+   "answer": "Jahresüberschuss + Abschreibungen − Zuschreibungen ± Veränderung Rückstellungen",
+   "wrong": [
+    "Umsatz − alle Aufwendungen",
+    "Jahresüberschuss − Abschreibungen",
+    "Eigenkapital + Fremdkapital"
+   ],
+   "explain": "Bildung von Rückstellungen wird addiert, Auflösung abgezogen.",
+   "src": "Skript 1, S. 109",
+   "core": true
+  },
+  {
+   "id": "n138",
+   "topic": "Liquidität & Cashflow",
+   "type": "mc",
+   "q": "Umsatz 100.000 €, Gehälter 60.000 €, Abschreibungen 20.000 €, Garantierückstellung 10.000 €. Wie hoch ist der Cashflow?",
+   "answer": "40.000 €",
+   "wrong": [
+    "10.000 €",
+    "20.000 €",
+    "70.000 €"
+   ],
+   "explain": "Direkt: 100.000 − 60.000 = 40.000. Indirekt: JÜ 10.000 + 20.000 + 10.000 = 40.000.",
+   "src": "Skript 1, S. 110-111",
+   "core": true
+  },
+  {
+   "id": "n139",
+   "topic": "Liquidität & Cashflow",
+   "type": "mc",
+   "q": "Was sind Rückstellungen?",
+   "answer": "Schulden gegenüber Dritten, deren Eintritt oder Höhe unsicher ist (Fremdkapital)",
+   "wrong": [
+    "Teil des Eigenkapitals zur Selbstfinanzierung",
+    "Bargeldreserven in der Kasse",
+    "Abschreibungen auf Maschinen"
+   ],
+   "explain": "§ 249 HGB. Beispiele: Schadensersatzprozess, Garantien, Steuern, drohende Verluste.",
+   "src": "Skript 1, S. 112",
+   "core": true
+  },
+  {
+   "id": "n140",
+   "topic": "Liquidität & Cashflow",
+   "type": "mc",
+   "q": "Was sind Rücklagen bei Kapitalgesellschaften?",
+   "answer": "Teil des Eigenkapitals zur Selbstfinanzierung und Stärkung der EK-Basis",
+   "wrong": [
+    "Ungewisse Verbindlichkeiten",
+    "Kurzfristige Bankkredite",
+    "Abschreibungen"
+   ],
+   "explain": "§ 58 AktG. Zweck z. B. Verlustdeckung, Investitionen, gleichmäßige Ausschüttung.",
+   "src": "Skript 1, S. 112",
+   "core": true
+  },
+  {
+   "id": "n141",
+   "topic": "Liquidität & Cashflow",
+   "type": "mc",
+   "q": "Was beantwortet die Liquiditätsplanung?",
+   "answer": "„Wann fallen welche Zahlungen an?“",
+   "wrong": [
+    "„Wie hoch ist der Gewinn?“",
+    "„Welche Rechtsform passt?“",
+    "„Wo entstehen die Kosten?“"
+   ],
+   "explain": "Eine reine Planung von Kosten und Umsätzen reicht nicht – entscheidend sind Ein- und Auszahlungen.",
+   "src": "Skript 1, S. 104",
+   "core": true
+  },
+  {
+   "id": "n142",
+   "topic": "Bilanz & GuV",
+   "type": "mc",
+   "q": "Was bilden GuV und Bilanz zusammen?",
+   "answer": "Den Jahresabschluss (§ 242 Abs. 3 HGB)",
+   "wrong": [
+    "Den Business Plan",
+    "Die Kostenrechnung",
+    "Die Liquiditätsplanung"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 113",
+   "core": true
+  },
+  {
+   "id": "n143",
+   "topic": "Bilanz & GuV",
+   "type": "mc",
+   "q": "Wie wirkt ein Gewinn in der GuV auf die Bilanz?",
+   "answer": "Er erhöht das Eigenkapital",
+   "wrong": [
+    "Er erhöht das Fremdkapital",
+    "Er senkt das Anlagevermögen",
+    "Keine Wirkung"
+   ],
+   "explain": "Gewinn = EK-Mehrung, Verlust = EK-Minderung.",
+   "src": "Skript 1, S. 113, 115",
+   "core": true
+  },
+  {
+   "id": "n144",
+   "topic": "Bilanz & GuV",
+   "type": "flash",
+   "q": "Wie ist die GuV strukturiert (Ergebnisebenen)?",
+   "answer": "Betriebsergebnis + Finanzergebnis (+ sonstiges betriebliches Ergebnis) = Ergebnis der gewöhnlichen Geschäftstätigkeit → Jahresergebnis.",
+   "src": "Skript 1, S. 114, 117",
+   "core": true
+  },
+  {
+   "id": "n145",
+   "topic": "Bilanz & GuV",
+   "type": "mc",
+   "q": "Was zeigt die Passivseite der Bilanz?",
+   "answer": "Mittelherkunft (Kapital: Eigen- und Fremdkapital)",
+   "wrong": [
+    "Mittelverwendung (Vermögen)",
+    "Erträge und Aufwendungen",
+    "Ein- und Auszahlungen"
+   ],
+   "explain": "Aktiva = Mittelverwendung (Anlage- und Umlaufvermögen), Investierung.",
+   "src": "Skript 1, S. 116",
+   "core": true
+  },
+  {
+   "id": "n146",
+   "topic": "Bilanz & GuV",
+   "type": "mc",
+   "q": "Woher kommt das Wort „Bilanz“?",
+   "answer": "Lateinisch „bilanx“ = zwei Waagschalen habend",
+   "wrong": [
+    "Griechisch für „Rechnung“",
+    "Italienisch für „Gewinn“",
+    "Englisch „balance sheet“"
+   ],
+   "explain": "Wesensmerkmale: Gegenüberstellung zweier Größen am Stichtag, Summen gleich.",
+   "src": "Skript 1, S. 116",
+   "core": true
+  },
+  {
+   "id": "n147",
+   "topic": "Bilanz & GuV",
+   "type": "mc",
+   "q": "Warum heißt die Aktivseite „Aktiva“? (Input-Output-Modell)",
+   "answer": "Mit dem Kapital wird „aktiv“ etwas gemacht – z. B. Maschinen, Autos, Rohwaren gekauft",
+   "wrong": [
+    "Weil dort die aktiven Mitarbeiter stehen",
+    "Weil dort der Gewinn steht",
+    "Weil sie immer größer als die Passiva ist"
+   ],
+   "explain": "Kapital = Input; Gewinn = Output; Output ÷ Input = Rentabilität.",
+   "src": "Bilanz_Input_Output, S. 3-5",
+   "core": false
+  },
+  {
+   "id": "n148",
+   "topic": "Bilanz & GuV",
+   "type": "mc",
+   "q": "Wann wird laut Input-Output-Modell für die Eigentümer Wert geschaffen?",
+   "answer": "Wenn die Rendite (ROCE) größer ist als die Kapitalkosten (WACC)",
+   "wrong": [
+    "Wenn der Umsatz steigt",
+    "Wenn die Bilanzsumme steigt",
+    "Wenn Fremdkapital getilgt wird"
+   ],
+   "explain": "",
+   "src": "Bilanz_Input_Output, S. 10-11",
+   "core": false
+  },
+  {
+   "id": "n149",
+   "topic": "Bilanz & GuV",
+   "type": "mc",
+   "q": "Wofür steht WACC?",
+   "answer": "Weighted Average Cost of Capital – gewichtete EK- und FK-Kosten",
+   "wrong": [
+    "World Association of Chartered Controllers",
+    "Working Asset Cash Cycle",
+    "Weighted Annual Cash Contribution"
+   ],
+   "explain": "",
+   "src": "Bilanz_Input_Output, S. 10",
+   "core": false
+  },
+  {
+   "id": "n150",
+   "topic": "Bilanz & GuV",
+   "type": "mc",
+   "q": "Welche Funktion der Bilanz weist die Möglichkeit der Rückzahlung von Fremdkapital nach?",
+   "answer": "Sicherungsfunktion",
+   "wrong": [
+    "Dokumentationsfunktion",
+    "Ermittlungsfunktion",
+    "Informationsfunktion"
+   ],
+   "explain": "Fünf Funktionen: Information, Rechenschaft, Dokumentation, Sicherung, Ermittlung.",
+   "src": "Skript 1, S. 118",
+   "core": true
+  },
+  {
+   "id": "n151",
+   "topic": "Bilanz & GuV",
+   "type": "flash",
+   "q": "Nenne die fünf Funktionen der Bilanz.",
+   "answer": "Informations-, Rechenschafts-, Dokumentations-, Sicherungs- und Ermittlungsfunktion.",
+   "src": "Skript 1, S. 118",
+   "core": true
+  },
+  {
+   "id": "n152",
+   "topic": "Bilanz & GuV",
+   "type": "mc",
+   "q": "Was gehört zum Umlaufvermögen?",
+   "answer": "Vorräte, Forderungen, Wertpapiere, flüssige Mittel",
+   "wrong": [
+    "Sachanlagen und Finanzanlagen",
+    "Gezeichnetes Kapital",
+    "Rückstellungen"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 117",
+   "core": true
+  },
+  {
+   "id": "n153",
+   "topic": "Rentabilität",
+   "type": "mc",
+   "q": "Wie berechnet man die Eigenkapitalrentabilität (ROE)?",
+   "answer": "Jahresergebnis ÷ Eigenkapital × 100",
+   "wrong": [
+    "(Jahresergebnis + Zinsen) ÷ Gesamtkapital × 100",
+    "Jahresergebnis ÷ Umsatz × 100",
+    "Eigenkapital ÷ Gesamtkapital × 100"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 121",
+   "core": true
+  },
+  {
+   "id": "n154",
+   "topic": "Rentabilität",
+   "type": "mc",
+   "q": "Wie berechnet man die Gesamtkapitalrentabilität (ROCE)?",
+   "answer": "(Jahresergebnis + Zinsaufwand) ÷ Gesamtkapital × 100",
+   "wrong": [
+    "Jahresergebnis ÷ Gesamtkapital × 100",
+    "Jahresergebnis ÷ Eigenkapital × 100",
+    "Zinsaufwand ÷ Fremdkapital × 100"
+   ],
+   "explain": "FK-Zinsen werden addiert, weil sie die Vergütung der FK-Geber sind.",
+   "src": "Skript 1, S. 122",
+   "core": true
+  },
+  {
+   "id": "n155",
+   "topic": "Rentabilität",
+   "type": "mc",
+   "q": "Warum werden bei der GK-Rentabilität die FK-Zinsen zum Jahresergebnis addiert?",
+   "answer": "Damit die Ergebnisgröße dem Gesamtkapital (EK + FK) inhaltlich entspricht",
+   "wrong": [
+    "Weil Zinsen steuerfrei sind",
+    "Weil Zinsen Eigenkapital sind",
+    "Um die Rendite künstlich zu erhöhen"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 122",
+   "core": true
+  },
+  {
+   "id": "n156",
+   "topic": "Rentabilität",
+   "type": "mc",
+   "q": "Wie berechnet man Umsatzrentabilität 1 (operative Marge)?",
+   "answer": "Ordentlicher Betriebserfolg ÷ Umsatzerlöse × 100",
+   "wrong": [
+    "Jahresergebnis ÷ Umsatzerlöse × 100",
+    "Umsatz ÷ Kosten",
+    "DB ÷ Fixkosten"
+   ],
+   "explain": "Umsatzrentabilität 2 = Jahresergebnis ÷ Umsatz (inkl. Zinsen, Steuern).",
+   "src": "Skript 1, S. 123",
+   "core": true
+  },
+  {
+   "id": "n157",
+   "topic": "Rentabilität",
+   "type": "mc",
+   "q": "Vorteil der Umsatzrentabilität gegenüber EK-/GK-Rentabilität?",
+   "answer": "Keine Bewertungsprobleme durch stille Reserven oder nicht betriebsnotwendiges Vermögen",
+   "wrong": [
+    "Sie ist immer höher",
+    "Sie berücksichtigt die Kapitalkosten",
+    "Sie ist gesetzlich vorgeschrieben"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 123",
+   "core": true
+  },
+  {
+   "id": "n158",
+   "topic": "Rentabilität",
+   "type": "mc",
+   "q": "GK 30 Mio. €, EK 10 Mio. €, Umsatz 13 Mio. €, Jahresergebnis 1,3 Mio. €, FK-Zins 4 %. EK-Rentabilität?",
+   "answer": "13 %",
+   "wrong": [
+    "4,33 %",
+    "7 %",
+    "10 %"
+   ],
+   "explain": "EKR = 1,3/10 = 13 %; GKR = (1,3 + 0,8)/30 = 7 %; UR2 = 1,3/13 = 10 %.",
+   "src": "Skript 1, S. 124-126",
+   "core": true
+  },
+  {
+   "id": "n159",
+   "topic": "Rentabilität",
+   "type": "mc",
+   "q": "GK 30 Mio. €, EK 10 Mio. €, Jahresergebnis 1,3 Mio. €, FK-Zins 4 %. GK-Rentabilität?",
+   "answer": "7 %",
+   "wrong": [
+    "4,33 %",
+    "13 %",
+    "6,5 %"
+   ],
+   "explain": "FK = 20 Mio. → Zinsen 0,8 Mio.; (1,3 + 0,8)/30 = 7 %.",
+   "src": "Skript 1, S. 124-126",
+   "core": true
+  },
+  {
+   "id": "n160",
+   "topic": "Rentabilität",
+   "type": "mc",
+   "q": "ABC GmbH: Umsatz 1,8 Mio. €, Umsatzrendite 5 %, GK 1,5 Mio. €, FK 0,5 Mio. €, FK-Zins 5 %. EK-Rentabilität?",
+   "answer": "9 %",
+   "wrong": [
+    "6 %",
+    "7,67 %",
+    "18 %"
+   ],
+   "explain": "JÜ = 90.000; EK = 1 Mio. → 9 %. GKR = (90.000 + 25.000)/1,5 Mio. = 7,67 %.",
+   "src": "Trainingscamp #1, Aufg. 1",
+   "core": false
+  },
+  {
+   "id": "n161",
+   "topic": "Rentabilität",
+   "type": "mc",
+   "q": "Welche Rentabilität nennt man auch ROE?",
+   "answer": "Eigenkapitalrentabilität",
+   "wrong": [
+    "Gesamtkapitalrentabilität",
+    "Umsatzrentabilität",
+    "Fremdkapitalrentabilität"
+   ],
+   "explain": "ROCE = Gesamtkapitalrentabilität.",
+   "src": "Skript 1, S. 120-122",
+   "core": true
+  },
+  {
+   "id": "n162",
+   "topic": "Rentabilität",
+   "type": "flash",
+   "q": "Warum ist die Rentabilitätsanalyse aussagekräftiger als absolute Gewinnzahlen?",
+   "answer": "Weil der Gewinn (Output) ins Verhältnis zum eingesetzten Kapital (Input) gesetzt wird – so werden Unternehmen unterschiedlicher Größe und Alternativen (Sparbuch, Anleihe, Immobilie) vergleichbar.",
+   "src": "Skript 1, S. 119-120",
+   "core": true
+  },
+  {
+   "id": "n163",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Was ist Finanzierung (im Gegensatz zur Finanzwirtschaft)?",
+   "answer": "Alle Maßnahmen zur Bereitstellung von Kapital (Beschaffung von EK und FK)",
+   "wrong": [
+    "Planung, Steuerung und Kontrolle aller Zahlungsströme",
+    "Verwendung des Kapitals für Maschinen",
+    "Abwicklung des Zahlungsverkehrs"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 133",
+   "core": true
+  },
+  {
+   "id": "n164",
+   "topic": "Finanzierung",
+   "type": "flash",
+   "q": "Nenne die drei Funktionen der Finanzwirtschaft.",
+   "answer": "Kapitalbeschaffung (Finanzierung), Kapitalverwendung (Investition), Kapitalverwaltung (Zahlungsverkehr).",
+   "src": "Skript 1, S. 134",
+   "core": true
+  },
+  {
+   "id": "n165",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Womit beginnt die Zahlungsreihe einer INVESTITION?",
+   "answer": "Mit einer Auszahlung",
+   "wrong": [
+    "Mit einer Einzahlung",
+    "Mit einem Gewinn",
+    "Mit einer Abschreibung"
+   ],
+   "explain": "Finanzierung beginnt mit einer Einzahlung.",
+   "src": "Skript 1, S. 135",
+   "core": true
+  },
+  {
+   "id": "n166",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Welche Ziele stehen im finanzwirtschaftlichen Entscheidungsdreieck?",
+   "answer": "Rentabilität, Risiko/Sicherheit, Liquidität (+ Unabhängigkeit als 4. Ecke)",
+   "wrong": [
+    "Kosten, Zeit, Qualität",
+    "Umsatz, Gewinn, Marktanteil",
+    "Produkt, Preis, Distribution"
+   ],
+   "explain": "Zielkonflikt z. B.: hohe Liquidität senkt Rentabilität; hohe Rendite meist nur mit hohem Risiko; mehr FK erhöht Rendite (Leverage), senkt aber Unabhängigkeit.",
+   "src": "Skript 1, S. 142",
+   "core": true
+  },
+  {
+   "id": "n167",
+   "topic": "Finanzierung",
+   "type": "flash",
+   "q": "Nenne Zielkonflikte im Entscheidungsdrei-/viereck (Klausur-Freitext).",
+   "answer": "Rentabilität vs. Liquidität (Kasse bringt keine Rendite); Rentabilität vs. Sicherheit (höhere Rendite = höheres Risiko); Rentabilität vs. Unabhängigkeit (FK/Investoren bringen Mitspracherechte, Covenants); Liquidität vs. Unabhängigkeit (Kreditlinie schafft Abhängigkeit von der Bank).",
+   "src": "Trainingscamp #3, Aufg. 7; Skript 1, S. 142",
+   "core": false
+  },
+  {
+   "id": "n168",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Was ist Ziel der Kreditkapitalgeber (FK)?",
+   "answer": "Verzinsung und Rückzahlung des Kapitals",
+   "wrong": [
+    "Wertsteigerung der Anteile",
+    "Kontroll- und Einflussmöglichkeiten",
+    "Gewinnbeteiligung"
+   ],
+   "explain": "Beteiligungskapitalgeber (EK): Wertsteigerung, Kontrolle/Einfluss.",
+   "src": "Skript 1, S. 143",
+   "core": true
+  },
+  {
+   "id": "n169",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Was gehört zur INNENfinanzierung?",
+   "answer": "Selbstfinanzierung aus Gewinnen",
+   "wrong": [
+    "Beteiligungsfinanzierung",
+    "Kreditfinanzierung",
+    "Leasing"
+   ],
+   "explain": "Innen: Selbstfinanzierung, Kapitalfreisetzung, Rückstellungen. Außen: Beteiligungs- und Kreditfinanzierung.",
+   "src": "Skript 1, S. 144",
+   "core": true
+  },
+  {
+   "id": "n170",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Beteiligungsfinanzierung ist …",
+   "answer": "Außen- und Eigenfinanzierung",
+   "wrong": [
+    "Innen- und Fremdfinanzierung",
+    "Außen- und Fremdfinanzierung",
+    "Innen- und Eigenfinanzierung"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 144",
+   "core": true
+  },
+  {
+   "id": "n171",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Finanzierung aus Rückstellungen ist …",
+   "answer": "Innen- und Fremdfinanzierung",
+   "wrong": [
+    "Außen- und Eigenfinanzierung",
+    "Innen- und Eigenfinanzierung",
+    "Außen- und Fremdfinanzierung"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 144",
+   "core": true
+  },
+  {
+   "id": "n172",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Welches Merkmal gilt für FREMDkapital?",
+   "answer": "Fester Zinsanspruch, keine Haftung, zeitlich begrenzt, Zinsen steuerlich absetzbar",
+   "wrong": [
+    "Beteiligung an Gewinn und Verlust",
+    "Mitbestimmungsrecht",
+    "Zeitlich grundsätzlich unbegrenzt verfügbar"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 145",
+   "core": true
+  },
+  {
+   "id": "n173",
+   "topic": "Finanzierung",
+   "type": "flash",
+   "q": "Nenne Unterscheidungskriterien von Eigen- und Fremdkapital (Klausur-Freitext).",
+   "answer": "Rechtsverhältnis (Beteiligung vs. Schuldverhältnis), Haftung (ja vs. nein), Vermögensanspruch (Quote am Liquidationserlös vs. Rückzahlung), Entgelt (Gewinn/Verlust vs. fester Zins), Mitbestimmung (ja vs. nein, aber Covenants), Verfügbarkeit (unbegrenzt vs. befristet), Steuern (Gewinn besteuert vs. Zinsen absetzbar).",
+   "src": "Skript 1, S. 145; Trainingscamp #3, Aufg. 2",
+   "core": true
+  },
+  {
+   "id": "n174",
+   "topic": "Finanzierung",
+   "type": "flash",
+   "q": "Nenne je zwei Quellen der EK- und der FK-Finanzierung.",
+   "answer": "EK: Einlagen der Gründer/Gesellschafter, Business Angels, Venture Capital/Private Equity, Börsengang, einbehaltene Gewinne. FK: Bankkredit (Kontokorrent, Darlehen), Lieferantenkredit, Anleihe, Leasing, Factoring.",
+   "src": "Skript 1, S. 144-146; Trainingscamp #3",
+   "core": false
+  },
+  {
+   "id": "n175",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Welcher ist ein KURZFRISTIGER Bankkredit?",
+   "answer": "Kontokorrentkredit",
+   "wrong": [
+    "Schuldscheindarlehen",
+    "Obligation",
+    "Wandelanleihe"
+   ],
+   "explain": "Weitere kurzfristige: Diskont-, Lombard-, Akzept-, Avalkredit.",
+   "src": "Skript 1, S. 146",
+   "core": true
+  },
+  {
+   "id": "n176",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Was kennzeichnet den Kontokorrentkredit?",
+   "answer": "Kredit in laufender Rechnung; Zinsen nur bei Inanspruchnahme bis zur Kreditlinie",
+   "wrong": [
+    "Fester Betrag mit 10 Jahren Laufzeit",
+    "Kredit vom Lieferanten",
+    "Verkauf von Forderungen"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 153",
+   "core": true
+  },
+  {
+   "id": "n177",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Was ist ein Kundenkredit?",
+   "answer": "Der Kunde zahlt einen Teil des Kaufpreises vor der Lieferung (Anzahlung, Vorkasse)",
+   "wrong": [
+    "Der Lieferant gewährt ein Zahlungsziel",
+    "Die Bank finanziert den Kunden",
+    "Forderungen werden verkauft"
+   ],
+   "explain": "Typisch im Anlagen-, Flugzeug-, Schiffbau.",
+   "src": "Skript 1, S. 148",
+   "core": true
+  },
+  {
+   "id": "n178",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Wodurch entstehen die Kosten des Lieferantenkredits?",
+   "answer": "Durch das entgangene Skonto",
+   "wrong": [
+    "Durch gesonderte Zinszahlungen",
+    "Durch Bearbeitungsgebühren der Bank",
+    "Durch Abschreibungen"
+   ],
+   "explain": "Verglichen mit anderen Finanzierungsarten oft sehr teuer. Standard-Zahlungsziel in Deutschland: 30 Tage.",
+   "src": "Skript 1, S. 149",
+   "core": true
+  },
+  {
+   "id": "n179",
+   "topic": "Finanzierung",
+   "type": "flash",
+   "q": "Formel: Jahreszinssatz des Lieferantenkredits",
+   "answer": "Zins % = Skontosatz × 360 ÷ ((100 − Skontosatz) × (Zahlungsziel − Skontofrist))",
+   "src": "Skript 1, S. 150-152 (Formel als Bild; durch Beispiel 36,73 % bestätigt)",
+   "core": true
+  },
+  {
+   "id": "n180",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "„10 Tage 2 % Skonto oder 30 Tage netto“. Wie hoch ist der Jahreszins des Lieferantenkredits?",
+   "answer": "36,73 %",
+   "wrong": [
+    "24,00 %",
+    "2,04 %",
+    "72,00 %"
+   ],
+   "explain": "2 × 360 ÷ (98 × 20) = 36,73 %.",
+   "src": "Skript 1, S. 150-152",
+   "core": true
+  },
+  {
+   "id": "n181",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Rechnung 75.000 €, 1,5 % Skonto bei Zahlung in 5 Tagen, sonst 20 Tage netto. Wie hoch ist das Skonto?",
+   "answer": "1.125 €",
+   "wrong": [
+    "750 €",
+    "1.500 €",
+    "307,81 €"
+   ],
+   "explain": "75.000 × 1,5 % = 1.125 €. Kreditzinsen (10 %, 15 Tage auf 73.875 €) ≈ 307,81 €; Vorteil Skonto ≈ 817 €. Jahreszins ≈ 36,55 %.",
+   "src": "Trainingscamp #1, Aufg. 6",
+   "core": false
+  },
+  {
+   "id": "n182",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Was ist Factoring?",
+   "answer": "Verkauf von Forderungen an ein Factoringinstitut gegen sofortige Liquidität",
+   "wrong": [
+    "Mieten eines Gutes",
+    "Rückkauf eigener Aktien",
+    "Ein langfristiges Bankdarlehen"
+   ],
+   "explain": "Sicherheitsabschlag 5–20 %; Factor prüft Bonität.",
+   "src": "Skript 1, S. 154-155",
+   "core": true
+  },
+  {
+   "id": "n183",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Welche Factoring-Funktion bezeichnet die Übernahme des Ausfallrisikos („echtes Factoring“)?",
+   "answer": "Delkrederefunktion",
+   "wrong": [
+    "Finanzierungsfunktion",
+    "Dienstleistungsfunktion",
+    "Sicherungsfunktion"
+   ],
+   "explain": "Dienstleistung: Zahlungsüberwachung, Buchhaltung, Mahnung. Finanzierung: Vorfinanzierung der Zahlungsziele.",
+   "src": "Skript 1, S. 155",
+   "core": true
+  },
+  {
+   "id": "n184",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Was ist „stilles“ Factoring?",
+   "answer": "Der Schuldner weiß nichts vom Verkauf der Forderung",
+   "wrong": [
+    "Der Factor übernimmt kein Risiko",
+    "Es wird ohne Vertrag gehandelt",
+    "Nur Forderungen unter 1.500 € werden verkauft"
+   ],
+   "explain": "Beim offenen Factoring hat der Schuldner Kenntnis.",
+   "src": "Skript 1, S. 155",
+   "core": true
+  },
+  {
+   "id": "n185",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Was ist ein NACHTEIL von Factoring?",
+   "answer": "Wirtschaftliche Schwäche wird vermeintlich gezeigt",
+   "wrong": [
+    "Bessere Bilanzoptik",
+    "Einsparungen in der Verwaltung",
+    "Schnellere Bearbeitung als Bankkredit"
+   ],
+   "explain": "Weitere Nachteile: längerfristige Bindung an den Factor, Probleme mit Kunden wegen kurzer Zahlungsziele.",
+   "src": "Skript 1, S. 157",
+   "core": true
+  },
+  {
+   "id": "n186",
+   "topic": "Finanzierung",
+   "type": "flash",
+   "q": "Warum gibt es Factoring? (Klausur-Freitext)",
+   "answer": "Unternehmen gewähren Kunden Zahlungsziele und binden so Liquidität. Durch Verkauf der Forderungen erhalten sie sofort Geld, sparen Verwaltung (Mahnwesen) und können das Ausfallrisiko abgeben. Beispiel im Skript: Zahnarzt verkauft Patientenforderungen.",
+   "src": "Skript 1, S. 154-157; Trainingscamp #3, Aufg. 3",
+   "core": true
+  },
+  {
+   "id": "n187",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Was ist Leasing rechtlich gesehen?",
+   "answer": "Ein Mietvertrag (§ 535 BGB)",
+   "wrong": [
+    "Ein Kaufvertrag",
+    "Ein Darlehensvertrag",
+    "Ein Gesellschaftsvertrag"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 158",
+   "core": true
+  },
+  {
+   "id": "n188",
+   "topic": "Finanzierung",
+   "type": "mc",
+   "q": "Was ist DIREKTES Leasing?",
+   "answer": "Der Hersteller selbst vermietet (z. B. BMW)",
+   "wrong": [
+    "Eine Leasinggesellschaft vermietet",
+    "Sale-and-lease-back",
+    "Mieten von Immobilien"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 158-159",
+   "core": true
+  },
+  {
+   "id": "n189",
+   "topic": "Finanzierung",
+   "type": "flash",
+   "q": "Welche Klassifizierungsmerkmale von Anleihen nennt das Skript?",
+   "answer": "EK/FK (Wandel-, Options-, Nachranganleihe), Währung, Besicherung, Laufzeit/Zins (fix, variabel, zero), Liquidität (privat vs. börsengehandelt), Emittent (Staat, Kommune, Bank, Unternehmen).",
+   "src": "Skript 1, S. 147",
+   "core": true
+  },
+  {
+   "id": "n190",
+   "topic": "Investitionsrechnung",
+   "type": "mc",
+   "q": "Welche Investitionsrechnung ist STATISCH?",
+   "answer": "Amortisations-/Pay-Back-Rechnung",
+   "wrong": [
+    "Kapitalwertmethode",
+    "Discounted-Cash-Flow-Methode",
+    "Barwertmethode"
+   ],
+   "explain": "DCF/Kapitalwert = dynamisch.",
+   "src": "Skript 1, S. 136",
+   "core": true
+  },
+  {
+   "id": "n191",
+   "topic": "Investitionsrechnung",
+   "type": "mc",
+   "q": "Wann ist eine Investition nach der Kapitalwertmethode vorteilhaft?",
+   "answer": "Wenn der Kapitalwert positiv ist",
+   "wrong": [
+    "Wenn der Kapitalwert negativ ist",
+    "Wenn die Amortisation > 10 Jahre",
+    "Wenn der Zinssatz 0 ist"
+   ],
+   "explain": "Bei zwei Alternativen c. p. die mit dem höheren Kapitalwert.",
+   "src": "Skript 1, S. 136",
+   "core": true
+  },
+  {
+   "id": "n192",
+   "topic": "Investitionsrechnung",
+   "type": "flash",
+   "q": "Wie ist der Kapitalwert definiert?",
+   "answer": "Kapitalwert = Summe der Barwerte der Rückflüsse − Investitionsauszahlung; Barwert = C_t ÷ (1 + r)^t.",
+   "src": "Skript 1, S. 139",
+   "core": true
+  },
+  {
+   "id": "n193",
+   "topic": "Investitionsrechnung",
+   "type": "mc",
+   "q": "100 € werden 2 Jahre zu 10 % angelegt. Endwert?",
+   "answer": "121 €",
+   "wrong": [
+    "120 €",
+    "110 €",
+    "100 €"
+   ],
+   "explain": "100 × 1,1² = 121 €. Abzinsung ist der Kehrwert.",
+   "src": "Skript 1, S. 138",
+   "core": true
+  },
+  {
+   "id": "n194",
+   "topic": "Investitionsrechnung",
+   "type": "mc",
+   "q": "Haus für 500.000 €, Nettomiete 200.000 €/Jahr über 4 Jahre, Zins 10 %. Kapitalwert?",
+   "answer": "+133.973 €",
+   "wrong": [
+    "+300.000 €",
+    "−133.973 €",
+    "+633.973 €"
+   ],
+   "explain": "Barwerte: 181.818 + 165.289 + 150.263 + 136.603 = 633.973 − 500.000.",
+   "src": "Skript 1, S. 139-140",
+   "core": true
+  },
+  {
+   "id": "n195",
+   "topic": "Investitionsrechnung",
+   "type": "mc",
+   "q": "Warum sind Abschreibungen bei der Amortisationsrechnung nicht zu berücksichtigen?",
+   "answer": "Sie sind keine Zahlungsflüsse (Cash-Flows)",
+   "wrong": [
+    "Weil sie steuerfrei sind",
+    "Weil sie zu klein sind",
+    "Weil sie Erträge sind"
+   ],
+   "explain": "Ebenso Rückstellungen und kalkulatorische Größen.",
+   "src": "Skript 1, S. 137; Trainingscamp #1",
+   "core": true
+  },
+  {
+   "id": "n196",
+   "topic": "Investitionsrechnung",
+   "type": "mc",
+   "q": "Bus MAN: Investition 250.000 €, jährlicher Cashflow 105.000 €. Pay-Back?",
+   "answer": "ca. 2,4 Jahre",
+   "wrong": [
+    "ca. 1,4 Jahre",
+    "ca. 3,8 Jahre",
+    "ca. 0,4 Jahre"
+   ],
+   "explain": "250.000/105.000 = 2,38. Tesla: 300.000/215.000 = 1,40 → beste Wahl; Scania 3,83.",
+   "src": "Trainingscamp #1, Aufg. 4",
+   "core": false
+  },
+  {
+   "id": "n197",
+   "topic": "Investitionsrechnung",
+   "type": "flash",
+   "q": "Woran orientiert sich der Zinssatz für die Abzinsung?",
+   "answer": "An Risiko und Mindestverzinsung: bei geliehenem Geld am Kreditzins (FK-Kosten), bei eigenem Geld an Opportunitätskosten/Alternativverzinsung (EK-Kosten), z. B. Aktien-ETF ca. 8 % p. a.",
+   "src": "Skript 1, S. 141",
+   "core": true
+  },
+  {
+   "id": "n198",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Was ist das Handelsrecht?",
+   "answer": "Sonderprivatrecht der Kaufleute",
+   "wrong": [
+    "Öffentliches Recht der Gemeinden",
+    "Strafrecht für Unternehmen",
+    "Steuerrecht"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 215",
+   "core": true
+  },
+  {
+   "id": "n199",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Wer ist Istkaufmann (§ 1 HGB)?",
+   "answer": "Wer ein Handelsgewerbe betreibt (kaufmännisch eingerichteter Geschäftsbetrieb erforderlich)",
+   "wrong": [
+    "Wer sich freiwillig eintragen lässt",
+    "Jede GmbH",
+    "Jeder Freiberufler"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 216-217",
+   "core": true
+  },
+  {
+   "id": "n200",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Wer ist Formkaufmann (§ 6 HGB)?",
+   "answer": "GmbH und AG (kraft Gesellschaftsform)",
+   "wrong": [
+    "BGB-Gesellschaft",
+    "Gemeinnütziger Verein",
+    "Kleingewerbetreibender"
+   ],
+   "explain": "Laut Skript: OHG, KG, AG, GmbH, KGaA, eG.",
+   "src": "Skript 2, S. 216, 233",
+   "core": true
+  },
+  {
+   "id": "n201",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Wer ist Kannkaufmann (§ 2 HGB)?",
+   "answer": "Kleingewerbetreibender, der sich freiwillig ins Handelsregister eintragen lässt",
+   "wrong": [
+    "Jeder Istkaufmann",
+    "Eine AG",
+    "Ein Arzt"
+   ],
+   "explain": "Eintragung wirkt konstitutiv; Löschung auf Antrag möglich.",
+   "src": "Skript 2, S. 218",
+   "core": true
+  },
+  {
+   "id": "n202",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Was ist KEINE Voraussetzung eines Gewerbes?",
+   "answer": "Unselbständige Tätigkeit",
+   "wrong": [
+    "Gewinnerzielungsabsicht",
+    "Auf Dauer angelegt",
+    "Nach außen erkennbar"
+   ],
+   "explain": "Gewerbe: selbständig, erkennbar, dauerhaft, erlaubt, Gewinnerzielungsabsicht, kein freier Beruf.",
+   "src": "Skript 2, S. 217, 230",
+   "core": true
+  },
+  {
+   "id": "n203",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Welche Berufsgruppe betreibt KEIN Handelsgewerbe?",
+   "answer": "Ärzte (freier Beruf)",
+   "wrong": [
+    "Ein Großhändler",
+    "Ein Online-Shop",
+    "Ein Maschinenbauer"
+   ],
+   "explain": "Auch Notare, Rechtsanwälte, Steuerberater, Architekten – freie Berufe.",
+   "src": "Skript 2, S. 234",
+   "core": true
+  },
+  {
+   "id": "n204",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Ab welcher Grenze sind Einzelkaufleute laut § 241a HGB von der Buchführungspflicht befreit?",
+   "answer": "Umsatz < 600.000 € und Gewinn < 60.000 €",
+   "wrong": [
+    "Umsatz < 60.000 € und Gewinn < 6.000 €",
+    "Umsatz < 1 Mio. €",
+    "Mitarbeiter < 10"
+   ],
+   "explain": "Diese Betriebe gelten als Kleingewerbe.",
+   "src": "Skript 2, S. 217 (Grenzen Stand Skript 2024; aktuelle Werte ggf. geändert)",
+   "core": true
+  },
+  {
+   "id": "n205",
+   "topic": "HGB",
+   "type": "flash",
+   "q": "Was gilt für Kleingewerbetreibende?",
+   "answer": "Keine Kaufleute im Sinne des HGB: keine HR-Eintragung vorgeschrieben, keine doppelte Buchführung, keine Bilanzen, HGB gilt nicht – es gilt das BGB.",
+   "src": "Skript 2, S. 218",
+   "core": true
+  },
+  {
+   "id": "n206",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Wer wird in Abteilung B des Handelsregisters eingetragen?",
+   "answer": "AG, KGaA, GmbH, VVaG",
+   "wrong": [
+    "Einzelkaufleute, OHG, KG",
+    "Vereine",
+    "Freiberufler"
+   ],
+   "explain": "Abteilung A: Einzelkaufleute, OHG, KG.",
+   "src": "Skript 2, S. 219",
+   "core": true
+  },
+  {
+   "id": "n207",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Wo wird das Handelsregister geführt?",
+   "answer": "Bei den Amtsgerichten",
+   "wrong": [
+    "Beim Finanzamt",
+    "Bei der IHK",
+    "Beim Bundestag"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 219",
+   "core": true
+  },
+  {
+   "id": "n208",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Bei welcher Eintragung wirkt das Handelsregister KONSTITUTIV (rechtsbegründend)?",
+   "answer": "Gründung einer GmbH",
+   "wrong": [
+    "Bestellung eines Prokuristen",
+    "Eintragung eines Istkaufmanns",
+    "Erlöschen der Prokura"
+   ],
+   "explain": "Auch beim Kannkaufmann konstitutiv. Istkaufmann und Prokura: deklaratorisch.",
+   "src": "Skript 2, S. 218, 232 (Lösung nicht im Skript, Lehrbuchwissen)",
+   "core": true
+  },
+  {
+   "id": "n209",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Was ist die „Firma“ im Sinne des HGB?",
+   "answer": "Der Geschäftsname des Kaufmanns",
+   "wrong": [
+    "Das Unternehmen als Gebäude",
+    "Die Rechtsform",
+    "Der Inhaber"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 220",
+   "core": true
+  },
+  {
+   "id": "n210",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Welcher Grundsatz verbietet irreführende Angaben im Firmennamen?",
+   "answer": "Firmenwahrheit (§ 18 Abs. 2 HGB)",
+   "wrong": [
+    "Firmenbeständigkeit",
+    "Firmenöffentlichkeit",
+    "Firmenunterscheidbarkeit"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 220",
+   "core": true
+  },
+  {
+   "id": "n211",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Welcher Grundsatz erlaubt, den Firmennamen bei Inhaberwechsel weiterzuführen?",
+   "answer": "Firmenbeständigkeit (§§ 21, 22 HGB)",
+   "wrong": [
+    "Firmenwahrheit",
+    "Firmenunterscheidbarkeit",
+    "Firmenöffentlichkeit"
+   ],
+   "explain": "Kein HGB-Prinzip: „Firmenunbeständigkeit“.",
+   "src": "Skript 2, S. 220",
+   "core": true
+  },
+  {
+   "id": "n212",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Was kennzeichnet die Prokura?",
+   "answer": "Im Handelsregister einzutragende, im Außenverhältnis grundsätzlich unbeschränkbare Vollmacht",
+   "wrong": [
+    "Sie kann stillschweigend erteilt werden",
+    "Sie gilt nur für gewöhnliche Geschäfte",
+    "Sie wird nicht eingetragen"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 221-222",
+   "core": true
+  },
+  {
+   "id": "n213",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Was darf ein Prokurist OHNE besondere Befugnis NICHT?",
+   "answer": "Grundstücke veräußern oder belasten",
+   "wrong": [
+    "Darlehen aufnehmen",
+    "Prozesse führen",
+    "Wechselverbindlichkeiten eingehen"
+   ],
+   "explain": "„Grundstücksklausel“. Ebenfalls ausgeschlossen: Prinzipalgeschäfte (Jahresabschluss unterschreiben, Prokura erteilen) und Grundlagengeschäfte (Insolvenzantrag, Unternehmensverkauf).",
+   "src": "Skript 2, S. 222-223",
+   "core": true
+  },
+  {
+   "id": "n214",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Was ist ein Prinzipalgeschäft, das der Prokurist nicht vornehmen darf?",
+   "answer": "Unterzeichnung des Jahresabschlusses",
+   "wrong": [
+    "Einkauf von Waren",
+    "Einstellung von Mitarbeitern",
+    "Aufnahme eines Darlehens"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 223",
+   "core": true
+  },
+  {
+   "id": "n215",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Wodurch erlischt die Prokura NICHT (i. d. R.)?",
+   "answer": "Durch den Tod des Geschäftsherrn",
+   "wrong": [
+    "Durch den Tod des Prokuristen",
+    "Durch Widerruf",
+    "Durch Ende des Arbeitsvertrags"
+   ],
+   "explain": "Postmortale Vollmacht: Der Prokurist vertritt dann die Erben.",
+   "src": "Skript 2, S. 224",
+   "core": true
+  },
+  {
+   "id": "n216",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Was ist eine Filialprokura?",
+   "answer": "Prokura beschränkt auf eine von mehreren Niederlassungen",
+   "wrong": [
+    "Prokura für mehrere Personen gemeinsam",
+    "Prokura nur gemeinsam mit dem Vorstand",
+    "Prokura für ein einzelnes Geschäft"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 225",
+   "core": true
+  },
+  {
+   "id": "n217",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Was ist die „unechte Gesamtprokura“?",
+   "answer": "Prokurist darf nur gemeinsam mit einem Vertretungsorgan (z. B. Geschäftsführer) handeln",
+   "wrong": [
+    "Mehrere Prokuristen gemeinsam",
+    "Prokura ohne Eintragung",
+    "Prokura auf eine Filiale"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 225",
+   "core": true
+  },
+  {
+   "id": "n218",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Wie unterscheidet sich die Handlungsvollmacht von der Prokura?",
+   "answer": "Kann stillschweigend und durch Vertreter erteilt werden und wird nicht ins Handelsregister eingetragen",
+   "wrong": [
+    "Sie ist umfassender als die Prokura",
+    "Sie muss notariell beurkundet werden",
+    "Sie ist unbeschränkbar"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 226",
+   "core": true
+  },
+  {
+   "id": "n219",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Welche Handlungsvollmacht gilt für ein einzelnes Geschäft?",
+   "answer": "Spezialhandlungsvollmacht",
+   "wrong": [
+    "Generalhandlungsvollmacht",
+    "Arthandlungsvollmacht",
+    "Gesamthandlungsvollmacht"
+   ],
+   "explain": "Art: alle Geschäfte einer Art (Einkäufer, Kassierer). General: alle branchenüblichen Geschäfte.",
+   "src": "Skript 2, S. 227",
+   "core": true
+  },
+  {
+   "id": "n220",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Worauf erstreckt sich die Handlungsvollmacht kraft Gesetzes?",
+   "answer": "Auf Geschäfte, die der Betrieb gewöhnlich mit sich bringt",
+   "wrong": [
+    "Veräußerung von Grundstücken",
+    "Aufnahme von Darlehen",
+    "Prozessführung"
+   ],
+   "explain": "Für die anderen braucht es eine besondere Vollmacht.",
+   "src": "Skript 2, S. 228, 233",
+   "core": true
+  },
+  {
+   "id": "n221",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Was regelt die Ladenvollmacht (§ 56 HGB)?",
+   "answer": "Angestellte im Laden gelten als ermächtigt zu Verkäufen und Empfangnahmen, die dort gewöhnlich geschehen",
+   "wrong": [
+    "Der Ladeninhaber haftet unbeschränkt",
+    "Nur der Inhaber darf verkaufen",
+    "Prokura für Filialleiter"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 229",
+   "core": true
+  },
+  {
+   "id": "n222",
+   "topic": "HGB",
+   "type": "mc",
+   "q": "Welche Vertretungsarten von Kaufleuten sind im HGB geregelt?",
+   "answer": "Prokura, Handlungsvollmacht, Ladenvollmacht",
+   "wrong": [
+    "Vorstand und Geschäftsführer",
+    "Nur Prokura",
+    "Aufsichtsrat und Hauptversammlung"
+   ],
+   "explain": "Vorstand/Geschäftsführer sind im AktG/GmbHG geregelt.",
+   "src": "Skript 2, S. 221, 232",
+   "core": true
+  },
+  {
+   "id": "n223",
+   "topic": "Steuern",
+   "type": "mc",
+   "q": "Bei welcher Steuer sind Steuerschuldner und Steuerträger NICHT identisch (indirekte Steuer)?",
+   "answer": "Umsatzsteuer",
+   "wrong": [
+    "Einkommensteuer",
+    "Körperschaftsteuer",
+    "Gewerbesteuer"
+   ],
+   "explain": "Indirekte Steuern werden über den Preis auf den Kunden abgewälzt.",
+   "src": "Skript 2, S. 241, 250",
+   "core": true
+  },
+  {
+   "id": "n224",
+   "topic": "Steuern",
+   "type": "mc",
+   "q": "Welche ist eine Real-/Objektsteuer?",
+   "answer": "Gewerbesteuer",
+   "wrong": [
+    "Einkommensteuer",
+    "Umsatzsteuer",
+    "Erbschaftsteuer"
+   ],
+   "explain": "Weitere: Grundsteuer.",
+   "src": "Skript 2, S. 241, 246",
+   "core": true
+  },
+  {
+   "id": "n225",
+   "topic": "Steuern",
+   "type": "mc",
+   "q": "Welche Steuer hat den größten Anteil am Steueraufkommen (ca. 38 %)?",
+   "answer": "Einkommensteuer",
+   "wrong": [
+    "Umsatzsteuer",
+    "Gewerbesteuer",
+    "Körperschaftsteuer"
+   ],
+   "explain": "Umsatzsteuer ca. 30 %.",
+   "src": "Skript 2, S. 242, 249",
+   "core": true
+  },
+  {
+   "id": "n226",
+   "topic": "Steuern",
+   "type": "mc",
+   "q": "Welchem Prinzip folgt die Einkommensteuer (progressiver Tarif)?",
+   "answer": "Leistungsfähigkeitsprinzip",
+   "wrong": [
+    "Äquivalenzprinzip",
+    "Trennungsprinzip",
+    "Allphasenprinzip"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 242",
+   "core": true
+  },
+  {
+   "id": "n227",
+   "topic": "Steuern",
+   "type": "mc",
+   "q": "Wie viele Einkunftsarten kennt das EStG?",
+   "answer": "Sieben",
+   "wrong": [
+    "Fünf",
+    "Drei",
+    "Zehn"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 243",
+   "core": true
+  },
+  {
+   "id": "n228",
+   "topic": "Steuern",
+   "type": "flash",
+   "q": "Nenne die sieben Einkunftsarten des EStG.",
+   "answer": "1) Land-/Forstwirtschaft 2) Gewerbebetrieb 3) Selbständige Arbeit 4) Nichtselbständige Arbeit 5) Kapitalvermögen 6) Vermietung & Verpachtung 7) Sonstige Einkünfte. 1–3 = Gewinneinkünfte, 4–7 = Überschusseinkünfte.",
+   "src": "Skript 2, S. 243",
+   "core": true
+  },
+  {
+   "id": "n229",
+   "topic": "Steuern",
+   "type": "mc",
+   "q": "Was gehört NICHT zu den sonstigen Einkünften?",
+   "answer": "Lottogewinn",
+   "wrong": [
+    "Renten",
+    "Unterhaltszahlungen",
+    "Spekulationseinkünfte"
+   ],
+   "explain": "Auch keine: Erbschaft, Veräußerung privater Vermögensgegenstände.",
+   "src": "Skript 2, S. 243",
+   "core": true
+  },
+  {
+   "id": "n230",
+   "topic": "Steuern",
+   "type": "mc",
+   "q": "Wer unterliegt der Körperschaftsteuer?",
+   "answer": "Juristische Personen, v. a. Kapitalgesellschaften",
+   "wrong": [
+    "OHG und KG",
+    "Natürliche Personen",
+    "Freiberufler"
+   ],
+   "explain": "Bei OHG/KG werden die Gewinne den Gesellschaftern zugerechnet.",
+   "src": "Skript 2, S. 244-245",
+   "core": true
+  },
+  {
+   "id": "n231",
+   "topic": "Steuern",
+   "type": "mc",
+   "q": "Was beschreibt das Trennungsprinzip?",
+   "answer": "Gesellschaft (juristische Person) und Gesellschafter werden getrennt besteuert",
+   "wrong": [
+    "Trennung von Fixkosten und variablen Kosten",
+    "Trennung von Ideenfindung und Bewertung",
+    "Trennung von Bilanz und GuV"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 244",
+   "core": true
+  },
+  {
+   "id": "n232",
+   "topic": "Steuern",
+   "type": "mc",
+   "q": "Wer erhebt die Gewerbesteuer?",
+   "answer": "Die Gemeinde",
+   "wrong": [
+    "Der Bund",
+    "Die EU",
+    "Die IHK"
+   ],
+   "explain": "Rechtsgrundlage GewStG; Gemeinden beeinflussen sie über den Hebesatz.",
+   "src": "Skript 2, S. 246",
+   "core": true
+  },
+  {
+   "id": "n233",
+   "topic": "Steuern",
+   "type": "mc",
+   "q": "Auf welcher Theorie basiert die Gewerbesteuer?",
+   "answer": "Äquivalenztheorie (Gegenleistung für kommunale Leistungen)",
+   "wrong": [
+    "Leistungsfähigkeitsprinzip",
+    "Allphasensystem",
+    "Trennungsprinzip"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 246",
+   "core": true
+  },
+  {
+   "id": "n234",
+   "topic": "Steuern",
+   "type": "flash",
+   "q": "Wie wird die Gewerbesteuer ermittelt?",
+   "answer": "Gewinn aus Gewerbebetrieb + Hinzurechnungen − Kürzungen − Verlustabzug − Freibetrag = gekürzter Gewerbeertrag × Steuermesszahl 3,5 % = Messbetrag × Hebesatz = Gewerbesteuer.",
+   "src": "Skript 2, S. 247",
+   "core": true
+  },
+  {
+   "id": "n235",
+   "topic": "Steuern",
+   "type": "mc",
+   "q": "Wie hoch ist die Steuermesszahl der Gewerbesteuer?",
+   "answer": "3,5 %",
+   "wrong": [
+    "19 %",
+    "7 %",
+    "15 %"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 247",
+   "core": true
+  },
+  {
+   "id": "n236",
+   "topic": "Steuern",
+   "type": "mc",
+   "q": "Welchen Mindesthebesatz müssen Gemeinden seit 2004 anwenden?",
+   "answer": "200 %",
+   "wrong": [
+    "100 %",
+    "400 %",
+    "3,5 %"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 248",
+   "core": true
+  },
+  {
+   "id": "n237",
+   "topic": "Steuern",
+   "type": "mc",
+   "q": "Wie nennt man die Erhebung der Umsatzsteuer auf allen Wirtschaftsstufen?",
+   "answer": "Allphasensystem",
+   "wrong": [
+    "Einphasensystem",
+    "Äquivalenzprinzip",
+    "Quellensteuer"
+   ],
+   "explain": "Getragen wird sie vom Endverbraucher.",
+   "src": "Skript 2, S. 250",
+   "core": true
+  },
+  {
+   "id": "n238",
+   "topic": "Steuern",
+   "type": "mc",
+   "q": "Für welche Leistung gilt laut Skript der reduzierte USt-Satz von 7 %?",
+   "answer": "Zeitungen und Bücher",
+   "wrong": [
+    "Neuwagen",
+    "Elektronik",
+    "Alkoholische Getränke"
+   ],
+   "explain": "Weiter: Kultur, ÖPNV < 50 km, Taxi, Grundnahrungsmittel, Schwimmbäder.",
+   "src": "Skript 2, S. 251",
+   "core": true
+  },
+  {
+   "id": "n239",
+   "topic": "Kostenrechnung (KLR)",
+   "type": "flash",
+   "q": "Nenne die drei Rechnungsstufen der Kostenrechnung mit Leitfrage.",
+   "answer": "Kostenartenrechnung – Welche Kosten? Kostenstellenrechnung – Wo? Kostenträgerrechnung – Wofür?",
+   "src": "Skript 2, S. 258",
+   "core": true
+  },
+  {
+   "id": "n240",
+   "topic": "Kostenrechnung (KLR)",
+   "type": "mc",
+   "q": "Welche Frage beantwortet die Kostenstellenrechnung?",
+   "answer": "Wo sind die Kosten entstanden?",
+   "wrong": [
+    "Welche Kosten sind entstanden?",
+    "Wofür sind die Kosten entstanden?",
+    "Wann entstehen Zahlungen?"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 258",
+   "core": true
+  },
+  {
+   "id": "n241",
+   "topic": "Kostenrechnung (KLR)",
+   "type": "mc",
+   "q": "Was sind Einzelkosten?",
+   "answer": "Kosten, die einem Kostenträger direkt zugerechnet werden können (z. B. Holz bei Möbeln)",
+   "wrong": [
+    "Kosten, die über Schlüssel verteilt werden",
+    "Fixkosten",
+    "Kosten der Geschäftsleitung"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 261",
+   "core": true
+  },
+  {
+   "id": "n242",
+   "topic": "Kostenrechnung (KLR)",
+   "type": "mc",
+   "q": "Was sind UNECHTE Gemeinkosten?",
+   "answer": "Eigentlich Einzelkosten, die aus Vereinfachung wie Gemeinkosten behandelt werden",
+   "wrong": [
+    "Kosten, die nur über Schlüssel verteilbar sind",
+    "Kalkulatorische Kosten",
+    "Sprungfixe Kosten"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 261",
+   "core": true
+  },
+  {
+   "id": "n243",
+   "topic": "Kostenrechnung (KLR)",
+   "type": "mc",
+   "q": "Was sind sprungfixe (intervallfixe) Kosten?",
+   "answer": "Kosten, die in Intervallen konstant sind und bei Überschreiten von Grenzen sprunghaft steigen",
+   "wrong": [
+    "Kosten, die proportional zur Menge steigen",
+    "Kosten, die schneller als die Menge steigen",
+    "Einmalige Gründungskosten"
+   ],
+   "explain": "Beispiel: neue Maschine ab bestimmter Auslastung.",
+   "src": "Skript 2, S. 262",
+   "core": true
+  },
+  {
+   "id": "n244",
+   "topic": "Kostenrechnung (KLR)",
+   "type": "mc",
+   "q": "Überstunden mit Nachtzuschlägen verursachen welche Kosten?",
+   "answer": "Progressive variable Kosten",
+   "wrong": [
+    "Degressive variable Kosten",
+    "Fixkosten",
+    "Mischkosten"
+   ],
+   "explain": "Degressiv: Preisnachlässe bei Großeinkauf. Mischkosten: Telefon, Energie.",
+   "src": "Skript 2, S. 262",
+   "core": true
+  },
+  {
+   "id": "n245",
+   "topic": "Kostenrechnung (KLR)",
+   "type": "flash",
+   "q": "Nenne die vier Grundsätze der Kostenartenrechnung.",
+   "answer": "Eindeutigkeit, Einheitlichkeit, Vollständigkeit, Wirtschaftlichkeit.",
+   "src": "Skript 2, S. 265",
+   "core": true
+  },
+  {
+   "id": "n246",
+   "topic": "Kostenrechnung (KLR)",
+   "type": "mc",
+   "q": "Wie ergeben sich die Herstellkosten?",
+   "answer": "Materialkosten + Fertigungskosten",
+   "wrong": [
+    "Herstellkosten + Verwaltungs- + Vertriebsgemeinkosten",
+    "Fertigungsmaterial + Fertigungslöhne",
+    "Fixkosten + variable Kosten"
+   ],
+   "explain": "Selbstkosten = Herstellkosten + Verwaltungs-, Vertriebs-, Entwicklungsgemeinkosten.",
+   "src": "Skript 2, S. 266",
+   "core": true
+  },
+  {
+   "id": "n247",
+   "topic": "Kostenrechnung (KLR)",
+   "type": "mc",
+   "q": "Wie ergeben sich die Selbstkosten?",
+   "answer": "Herstellkosten + Verwaltungs-, Vertriebs- und Entwicklungsgemeinkosten",
+   "wrong": [
+    "Materialkosten + Fertigungskosten",
+    "Umsatz − Gewinn",
+    "Einzelkosten + Fixkosten"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 266",
+   "core": true
+  },
+  {
+   "id": "n248",
+   "topic": "Kostenrechnung (KLR)",
+   "type": "flash",
+   "q": "Nenne die vier Aufgaben der Kostenrechnung.",
+   "answer": "Ermittlung des Betriebsergebnisses, Überwachungsaufgaben, Entscheidungsunterstützung, Bewertungsaufgaben.",
+   "src": "Skript 2, S. 255",
+   "core": true
+  },
+  {
+   "id": "n249",
+   "topic": "Kostenrechnung (KLR)",
+   "type": "mc",
+   "q": "Wie heißt die einstufige Deckungsbeitragsrechnung auch?",
+   "answer": "Direct Costing (Grenzkosten-/Direktkostenrechnung)",
+   "wrong": [
+    "Vollkostenrechnung",
+    "Prozesskostenrechnung",
+    "Target Costing"
+   ],
+   "explain": "Vor dem 2. Weltkrieg in den USA entwickelt; eigentlich „Variable Costing“.",
+   "src": "Skript 2, S. 272",
+   "core": true
+  },
+  {
+   "id": "n250",
+   "topic": "Kostenrechnung (KLR)",
+   "type": "mc",
+   "q": "Was kennzeichnet die MEHRstufige Deckungsbeitragsrechnung?",
+   "answer": "Der Fixkostenblock wird in Schichten (Produkt-, Produktgruppen-, Unternehmensfixkosten) aufgespalten",
+   "wrong": [
+    "Es werden nur Vollkosten verrechnet",
+    "Es gibt keine Fixkosten",
+    "Sie kennt nur einen DB"
+   ],
+   "explain": "DB1 − Produktfixkosten = DB2 − Produktgruppenfixkosten = DB3 − Unternehmensfixkosten = Betriebsergebnis. Entwickelt von Agthe/Mellerowicz.",
+   "src": "Skript 2, S. 273",
+   "core": true
+  },
+  {
+   "id": "n251",
+   "topic": "Kostenrechnung (KLR)",
+   "type": "mc",
+   "q": "Mehrstufige DB-Rechnung: Was ergibt DB 1 − produktbezogene Fixkosten?",
+   "answer": "DB 2",
+   "wrong": [
+    "DB 3",
+    "Betriebsergebnis",
+    "Umsatz"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 273; Trainingscamp #1, Aufg. 3",
+   "core": true
+  },
+  {
+   "id": "n252",
+   "topic": "Kostenrechnung (KLR)",
+   "type": "flash",
+   "q": "Nenne Aufgaben der Kostenträgerrechnung.",
+   "answer": "Herstell-/Selbstkosten ermitteln, Erfolg der Kostenträger ermitteln, Infos für Preis-, Programm-, Beschaffungspolitik (Preisuntergrenzen/-obergrenzen, Make or Buy) und Bestandsbewertung.",
+   "src": "Skript 2, S. 270",
+   "core": true
+  },
+  {
+   "id": "n253",
+   "topic": "Wachstumsfinanzierung",
+   "type": "flash",
+   "q": "Nenne die vier Möglichkeiten der Beteiligungsfinanzierung in der Wachstumsphase.",
+   "answer": "Private Equity, Venture Capital, Börsengang (IPO), Mezzanine.",
+   "src": "Skript 2, S. 278",
+   "core": true
+  },
+  {
+   "id": "n254",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "Was ist Private Equity?",
+   "answer": "Zeitlich begrenzte Eigenkapitalbeteiligung an i. d. R. nicht börsennotierten Unternehmen",
+   "wrong": [
+    "Ein Bankkredit für Privatleute",
+    "Eine Anleihe an der Börse",
+    "Unbefristetes Fremdkapital"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 279",
+   "core": true
+  },
+  {
+   "id": "n255",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "In welchem Verhältnis stehen VC und PE?",
+   "answer": "Venture Capital ist eine Sonderform von Private Equity",
+   "wrong": [
+    "PE ist eine Sonderform von VC",
+    "Beides ist Fremdkapital",
+    "VC finanziert nur Buy-Outs"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 280",
+   "core": true
+  },
+  {
+   "id": "n256",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "Welche Aussage zu Private Equity/VC ist richtig? (Trainingscamp)",
+   "answer": "In der Early Stage ist die Cash-Burn-Rate hoch, der Cash-Break-Even wird meist erst nach Jahren erreicht",
+   "wrong": [
+    "PE verspricht Renditen vergleichbar mit Anleihen",
+    "Die Investoren sind auch die Fondsmanager",
+    "VC finanziert nur Buy-Outs und Later Stage"
+   ],
+   "explain": "",
+   "src": "Trainingscamp #2, Aufg. 1",
+   "core": false
+  },
+  {
+   "id": "n257",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "Wie lange dauert eine PE-Beteiligung durchschnittlich?",
+   "answer": "5 bis 7 Jahre",
+   "wrong": [
+    "1 bis 2 Jahre",
+    "Unbegrenzt",
+    "20 Jahre"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 285",
+   "core": true
+  },
+  {
+   "id": "n258",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "Welche Rendite fordern PE-Gesellschaften ca. p. a.?",
+   "answer": "10–20 %",
+   "wrong": [
+    "2–4 %",
+    "40–50 %",
+    "0 %"
+   ],
+   "explain": "Wegen EK-Risiko, Illiquidität, Exit erst am Ende, „pay and pray“, Informationsasymmetrien.",
+   "src": "Skript 2, S. 286",
+   "core": true
+  },
+  {
+   "id": "n259",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "Wie hoch ist der übliche „Carried Interest“ der PE-Gesellschaft?",
+   "answer": "ca. 20 % des Gewinns",
+   "wrong": [
+    "ca. 80 % des Gewinns",
+    "1–3 % des Fondsvermögens",
+    "50 %"
+   ],
+   "explain": "Managementgebühr 1–3 % p. a.; Investoren erhalten ca. 80 %.",
+   "src": "Skript 2, S. 287",
+   "core": true
+  },
+  {
+   "id": "n260",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "Was ist Seed-Finanzierung?",
+   "answer": "Kapital zur Entwicklung einer Idee, oft für Prototyp oder Machbarkeitsstudie (100 Tsd.–2 Mio. €)",
+   "wrong": [
+    "Finanzierung eines Börsengangs",
+    "Later-Stage-Kredit",
+    "Factoring"
+   ],
+   "explain": "Extrem risikobehaftet; Investoren: Eigenmittel, Friends & Family, Business Angels, Fördermittel.",
+   "src": "Skript 2, S. 290",
+   "core": true
+  },
+  {
+   "id": "n261",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "Was ist der „Königsweg“ des Exits für Investoren?",
+   "answer": "IPO/Börsengang",
+   "wrong": [
+    "Trade Sale",
+    "Abschreibung",
+    "Buy Back"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 292",
+   "core": true
+  },
+  {
+   "id": "n262",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "Was ist ein Management Buy In (MBI)?",
+   "answer": "Ein externes Management kauft das Unternehmen",
+   "wrong": [
+    "Das aktuelle Management kauft das Unternehmen",
+    "Verkauf an einen Industriekäufer",
+    "Verkauf an einen anderen Finanzinvestor"
+   ],
+   "explain": "MBO = aktuelles Management. Secondary Sale = anderer Finanzinvestor.",
+   "src": "Skript 2, S. 292",
+   "core": true
+  },
+  {
+   "id": "n263",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "Was ist ein Trade Sale?",
+   "answer": "Verkauf der Anteile an einen externen (industriellen) Käufer",
+   "wrong": [
+    "Verkauf an der Börse",
+    "Rückkauf durch das Unternehmen",
+    "Verkauf an einen Finanzinvestor"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 292",
+   "core": true
+  },
+  {
+   "id": "n264",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "Was war 2007 das häufigste Motiv für einen Börsengang?",
+   "answer": "Internes Wachstum (75 %)",
+   "wrong": [
+    "Exit Venture Capital",
+    "Mitarbeiterbeteiligung",
+    "Image/Bekanntheit"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 293",
+   "core": true
+  },
+  {
+   "id": "n265",
+   "topic": "Wachstumsfinanzierung",
+   "type": "flash",
+   "q": "Nenne Bedenken gegen einen Börsengang.",
+   "answer": "Transparenz der Vermögensverhältnisse, Machtverlust durch Mitspracherechte, gesetzliche Auflagen und Verwaltungsaufwand, Publizitätspflichten (Konkurrenz liest mit), hohe Einmal- und laufende Kosten.",
+   "src": "Skript 2, S. 294; Trainingscamp #3",
+   "core": true
+  },
+  {
+   "id": "n266",
+   "topic": "Wachstumsfinanzierung",
+   "type": "flash",
+   "q": "Nenne Motive für einen Börsengang.",
+   "answer": "Internes und externes Wachstum (Akquisitionen), weniger Abhängigkeit von FK-Gebern, Stärkung der EK-Basis, Zugang zu Finanzierungsinstrumenten, Mitarbeiterbeteiligung, Unternehmensnachfolge, Image, Handelbarkeit der Anteile, Exit von VC/PE.",
+   "src": "Skript 2, S. 293; Trainingscamp #3",
+   "core": true
+  },
+  {
+   "id": "n267",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "Welche Rechtsform ist NICHT emissionsfähig (kann keine Aktien ausgeben)?",
+   "answer": "KG",
+   "wrong": [
+    "AG",
+    "KGaA",
+    "SE"
+   ],
+   "explain": "Nicht emissionsfähig: Personengesellschaften (EU, OHG, KG) und GmbH.",
+   "src": "Skript 2, S. 295",
+   "core": true
+  },
+  {
+   "id": "n268",
+   "topic": "Wachstumsfinanzierung",
+   "type": "flash",
+   "q": "Nenne die drei Phasen des IPO-Prozesses.",
+   "answer": "Planungsphase (Grundsatzentscheidung, Börsenreife, Berater), Umsetzungsphase (Due Diligence, Prospekt, Bewertung), Platzierungsphase (Roadshow, Zuteilung, Erstnotiz).",
+   "src": "Skript 2, S. 296",
+   "core": true
+  },
+  {
+   "id": "n269",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "Was ist Mezzanine-Kapital?",
+   "answer": "Hybride Finanzierung zwischen stimmberechtigtem EK und erstrangigem FK",
+   "wrong": [
+    "Reines Eigenkapital mit Stimmrecht",
+    "Kurzfristiger Bankkredit",
+    "Ein Leasingvertrag"
+   ],
+   "explain": "Merkmale: Nachrang, Mindestlaufzeit ≥ 5 Jahre, endfällige Tilgung, teils ergebnisabhängige Vergütung.",
+   "src": "Skript 2, S. 297-298",
+   "core": true
+  },
+  {
+   "id": "n270",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "Welche Mezzanine-Form hat die stärkste Tendenz zum EIGENkapital?",
+   "answer": "Stille Beteiligung",
+   "wrong": [
+    "Nachrangdarlehen",
+    "Wandelanleihe",
+    "Optionsanleihe"
+   ],
+   "explain": "Reihenfolge Richtung FK: Stille Beteiligung, Genussrechte, Nachrangdarlehen, Wandel-/Optionsanleihen (Grafik).",
+   "src": "Skript 2, S. 299",
+   "core": true
+  },
+  {
+   "id": "n271",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "Wandelanleihe 1.000 € Nennwert, 50 Aktien je Teilschuldverschreibung. Wandlungspreis?",
+   "answer": "20 € je Aktie",
+   "wrong": [
+    "16 € je Aktie",
+    "50 € je Aktie",
+    "1.000 € je Aktie"
+   ],
+   "explain": "1.000 ÷ 50 = 20 €. Bei Kurs 16 € lohnt die Wandlung nicht (50 × 16 = 800 € < 1.000 €).",
+   "src": "Skript 2, S. 300",
+   "core": true
+  },
+  {
+   "id": "n272",
+   "topic": "Wachstumsfinanzierung",
+   "type": "mc",
+   "q": "Was ist ein Vorteil von Mezzanine aus Sicht des Kapitalnehmers?",
+   "answer": "Mehr wirtschaftliches EK ohne neuen Gesellschafter",
+   "wrong": [
+    "Niedrige Finanzierungskosten",
+    "Unbefristete Laufzeit",
+    "Einfache Verträge"
+   ],
+   "explain": "Nachteile: hohe Kosten, Befristung, komplexe Verträge.",
+   "src": "Skript 2, S. 301",
+   "core": true
+  },
+  {
+   "id": "n273",
+   "topic": "Risikomanagement",
+   "type": "flash",
+   "q": "Nenne die Schritte des Risikomanagementprozesses.",
+   "answer": "1) Risikoidentifikation 2) Risikobewertung 3) Risikoaggregation 4) Risikobewältigung 5) Risikoüberwachung 6) Externes Berichtswesen.",
+   "src": "Skript 2, S. 306",
+   "core": true
+  },
+  {
+   "id": "n274",
+   "topic": "Risikomanagement",
+   "type": "mc",
+   "q": "Nach welchen zwei Dimensionen werden Risiken bewertet?",
+   "answer": "Schadenshöhe und Eintrittswahrscheinlichkeit",
+   "wrong": [
+    "Marktanteil und Marktwachstum",
+    "Rendite und Liquidität",
+    "Kosten und Nutzen"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 306-307",
+   "core": true
+  },
+  {
+   "id": "n275",
+   "topic": "Risikomanagement",
+   "type": "mc",
+   "q": "„Ausstieg aus einem riskanten Geschäftsfeld“ ist welche risikopolitische Maßnahme?",
+   "answer": "Risiko vermeiden",
+   "wrong": [
+    "Risiko vermindern",
+    "Risiko überwälzen",
+    "Risiko selbst tragen"
+   ],
+   "explain": "Vermindern: fixe durch variable Kosten ersetzen. Überwälzen: Versicherung, Verträge. Selbst tragen: EK-Bedarf ermitteln.",
+   "src": "Skript 2, S. 308",
+   "core": true
+  },
+  {
+   "id": "n276",
+   "topic": "Risikomanagement",
+   "type": "mc",
+   "q": "„Optimierung des Versicherungsschutzes“ gehört zu …",
+   "answer": "Risiken überwälzen",
+   "wrong": [
+    "Risiken vermeiden",
+    "Risiken vermindern",
+    "Risiken selbst tragen"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 308",
+   "core": true
+  },
+  {
+   "id": "n277",
+   "topic": "Risikomanagement",
+   "type": "mc",
+   "q": "„Substitution fixer durch variable Kosten“ gehört zu …",
+   "answer": "Risiken vermindern",
+   "wrong": [
+    "Risiken überwälzen",
+    "Risiken vermeiden",
+    "Risiken selbst tragen"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 308",
+   "core": true
+  },
+  {
+   "id": "n278",
+   "topic": "Risikomanagement",
+   "type": "flash",
+   "q": "Nenne das Instrumentarium des Risikocontrollings laut Skript.",
+   "answer": "Break-Even-Analyse, ROI/Du-Pont, Leverage-Effekt/ROE/KGV, Cashflow-ROI, Liquiditätskennzahlen, EVA, Balanced Scorecard, SWOT/Benchmarking.",
+   "src": "Skript 2, S. 313",
+   "core": true
+  },
+  {
+   "id": "n279",
+   "topic": "Risikomanagement",
+   "type": "flash",
+   "q": "Nenne die vier Perspektiven der Balanced Scorecard.",
+   "answer": "Finanzperspektive, Kundenperspektive, interne Prozessperspektive, Potenzialperspektive (Lernen & Entwickeln).",
+   "src": "Skript 2, S. 314, 316",
+   "core": true
+  },
+  {
+   "id": "n280",
+   "topic": "Risikomanagement",
+   "type": "mc",
+   "q": "„Termintreue“ und „Reklamationen“ sind Kennzahlen welcher BSC-Perspektive?",
+   "answer": "Kundenperspektive",
+   "wrong": [
+    "Prozessperspektive",
+    "Finanzperspektive",
+    "Potenzialperspektive"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 316",
+   "core": true
+  },
+  {
+   "id": "n281",
+   "topic": "Risikomanagement",
+   "type": "mc",
+   "q": "„Mitarbeiterfluktuation“ gehört zu welcher BSC-Perspektive?",
+   "answer": "Potenzialperspektive",
+   "wrong": [
+    "Kundenperspektive",
+    "Finanzperspektive",
+    "Prozessperspektive"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 316",
+   "core": true
+  },
+  {
+   "id": "n282",
+   "topic": "Risikomanagement",
+   "type": "mc",
+   "q": "Welcher Zeithorizont gehört in der BSC-Logik zur Strategie?",
+   "answer": "3–5 Jahre",
+   "wrong": [
+    "> 10 Jahre",
+    "1 Jahr",
+    "1 Monat"
+   ],
+   "explain": "Vision > 10 J., Mission > 5 J., Zielvereinbarung 1 J.",
+   "src": "Skript 2, S. 315",
+   "core": true
+  },
+  {
+   "id": "n283",
+   "topic": "Risikomanagement",
+   "type": "mc",
+   "q": "Wann steigt die EK-Rendite mit zunehmender Verschuldung (Leverage-Effekt)?",
+   "answer": "Solange die Gesamtkapitalrendite größer ist als der Fremdkapitalzins",
+   "wrong": [
+    "Solange der FK-Zins größer ist als die GK-Rendite",
+    "Immer",
+    "Nie"
+   ],
+   "explain": "Aber: mit steigender Verschuldung sinkt die Bonität (Leverage-Risiko).",
+   "src": "Skript 2, S. 317-318",
+   "core": true
+  },
+  {
+   "id": "n284",
+   "topic": "Risikomanagement",
+   "type": "mc",
+   "q": "Was begrenzt den Leverage-Effekt?",
+   "answer": "Steigende Zinsen bei höherer Verschuldung",
+   "wrong": [
+    "Sinkende Fixkosten",
+    "Höhere Umsätze",
+    "Mehr Eigenkapital"
+   ],
+   "explain": "Weiter: beschränkte Kreditaufnahme, fehlende Investitionsmöglichkeiten.",
+   "src": "Skript 2, S. 318",
+   "core": true
+  },
+  {
+   "id": "n285",
+   "topic": "Risikomanagement",
+   "type": "mc",
+   "q": "Immobilie 1 Mio. €, Mieterlöse 100.000 €, AfA 20.000 €, 50 % mit Darlehen zu 5 % finanziert. EK-Rendite?",
+   "answer": "11 %",
+   "wrong": [
+    "8 %",
+    "16 %",
+    "5,5 %"
+   ],
+   "explain": "JÜ = 100.000 − 20.000 − 25.000 = 55.000; 55.000 ÷ 500.000 = 11 %. Rein EK: 8 %.",
+   "src": "Skript 2, S. 321-322 (Lösung selbst gerechnet)",
+   "core": true
+  },
+  {
+   "id": "n286",
+   "topic": "Risikomanagement",
+   "type": "mc",
+   "q": "GK-Rendite 7 %, FK-Zins 5 %, GK 10.000 €, EK 1.000 €. EK-Rendite?",
+   "answer": "25 %",
+   "wrong": [
+    "7 %",
+    "10 %",
+    "2 %"
+   ],
+   "explain": "Gewinn 700 − Zinsen 450 = 250; 250 ÷ 1.000 = 25 %. Bei EK 4.000: 10 %; EK 8.000: 7,5 %.",
+   "src": "Trainingscamp #1, Aufg. 2",
+   "core": false
+  },
+  {
+   "id": "n287",
+   "topic": "Liquiditätsmanagement",
+   "type": "mc",
+   "q": "Was gehört zur PRIMÄRliquidität?",
+   "answer": "Kassenbestand und Sichtguthaben",
+   "wrong": [
+    "Kreditlinien",
+    "Termingelder",
+    "Geldmarktpapiere"
+   ],
+   "explain": "Sekundär: Kreditlinien, Near Money Assets.",
+   "src": "Skript 2, S. 325",
+   "core": true
+  },
+  {
+   "id": "n288",
+   "topic": "Liquiditätsmanagement",
+   "type": "flash",
+   "q": "Nenne die Aufgaben des Liquiditätsmanagements/Treasury.",
+   "answer": "Prognose der Zu-/Abgänge, Administration des Zahlungsverkehrs (Einzahlungsbeschleunigung, Auszahlungsverzögerung, kostenminimierte Abwicklung), zinsoptimale Anlage und Aufnahme, Reduzierung des Währungsrisikos (Devisentermingeschäft).",
+   "src": "Skript 2, S. 326",
+   "core": true
+  },
+  {
+   "id": "n289",
+   "topic": "Liquiditätsmanagement",
+   "type": "mc",
+   "q": "Was ist Cash-Pooling?",
+   "answer": "Konzerninterner Liquiditätsausgleich durch Saldierung der Konten der Töchter bei der Mutter",
+   "wrong": [
+    "Gemeinsame Kasse eines Vereins",
+    "Ein Kredit unter Privatleuten",
+    "Factoring im Konzern"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 327",
+   "core": true
+  },
+  {
+   "id": "n290",
+   "topic": "Liquiditätsmanagement",
+   "type": "mc",
+   "q": "Was ist ein Vorteil des Cash-Poolings?",
+   "answer": "Konditionsvorteile durch höhere Volumina",
+   "wrong": [
+    "Mehr Bankkonten pro Tochter",
+    "Höhere Zinsaufwendungen",
+    "Dezentrale Entscheidungen"
+   ],
+   "explain": "Auch: zinsoptimale Kontoführung, bessere Übersicht, zentrale Kompetenz.",
+   "src": "Skript 2, S. 328",
+   "core": true
+  },
+  {
+   "id": "n291",
+   "topic": "Insolvenz & Turnaround",
+   "type": "flash",
+   "q": "Nenne die drei Insolvenzgründe.",
+   "answer": "Zahlungsunfähigkeit (§ 17 InsO, Zeitpunkt-Illiquidität), drohende Zahlungsunfähigkeit (§ 18 InsO, Zeitraum-Illiquidität), Überschuldung (§ 19 InsO, nur bei juristischen Personen).",
+   "src": "Skript 2, S. 337",
+   "core": true
+  },
+  {
+   "id": "n292",
+   "topic": "Insolvenz & Turnaround",
+   "type": "mc",
+   "q": "Welcher Insolvenzgrund gilt NUR für juristische Personen?",
+   "answer": "Überschuldung (§ 19 InsO)",
+   "wrong": [
+    "Zahlungsunfähigkeit",
+    "Drohende Zahlungsunfähigkeit",
+    "Liquiditätskrise"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 337",
+   "core": true
+  },
+  {
+   "id": "n293",
+   "topic": "Insolvenz & Turnaround",
+   "type": "mc",
+   "q": "Binnen welcher Frist muss der Insolvenzantrag gestellt werden (sonst Insolvenzverschleppung)?",
+   "answer": "Drei Wochen",
+   "wrong": [
+    "Drei Tage",
+    "Drei Monate",
+    "Ein Jahr"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 337",
+   "core": true
+  },
+  {
+   "id": "n294",
+   "topic": "Insolvenz & Turnaround",
+   "type": "mc",
+   "q": "Wer hat eine InsolvenzantragsPFLICHT?",
+   "answer": "Die Organe (z. B. Geschäftsführer)",
+   "wrong": [
+    "Jeder Gläubiger",
+    "Die Kunden",
+    "Das Finanzamt"
+   ],
+   "explain": "Antragsrecht: Gläubiger und Schuldner.",
+   "src": "Skript 2, S. 338",
+   "core": true
+  },
+  {
+   "id": "n295",
+   "topic": "Insolvenz & Turnaround",
+   "type": "flash",
+   "q": "Was ist der Sinn des Insolvenzverfahrens und welche Lösungen gibt es?",
+   "answer": "Zahlungsfähigkeit wiederherstellen oder geordnet abwickeln; gemeinschaftliche anteilige Befriedigung aller Gläubiger. Lösungen: Liquidation, Sanierung, sanierende Übertragung.",
+   "src": "Skript 2, S. 338-339",
+   "core": true
+  },
+  {
+   "id": "n296",
+   "topic": "Insolvenz & Turnaround",
+   "type": "mc",
+   "q": "In welcher Reihenfolge entwickelt sich eine Unternehmenskrise typischerweise?",
+   "answer": "Strategische Krise → Ergebniskrise → Liquiditätskrise → Insolvenz",
+   "wrong": [
+    "Liquiditätskrise → Ergebniskrise → Strategische Krise",
+    "Ergebniskrise → Strategische Krise → Insolvenz",
+    "Insolvenz → Liquiditätskrise"
+   ],
+   "explain": "Handlungsbedarf steigt, Handlungsspielraum sinkt.",
+   "src": "Skript 2, S. 343",
+   "core": true
+  },
+  {
+   "id": "n297",
+   "topic": "Insolvenz & Turnaround",
+   "type": "mc",
+   "q": "„Zu hohe Entnahmen“ und „Kreditkündigung“ sind Merkmale welcher Krisenart?",
+   "answer": "Finanzwirtschaftliche Krise",
+   "wrong": [
+    "Betriebswirtschaftliche Krise",
+    "Strategische Krise",
+    "Exogene Krise"
+   ],
+   "explain": "Betriebswirtschaftlich: Umsatzrückgang, Fluktuation, unausgewogenes Portfolio.",
+   "src": "Skript 2, S. 344",
+   "core": true
+  },
+  {
+   "id": "n298",
+   "topic": "Insolvenz & Turnaround",
+   "type": "mc",
+   "q": "Was ist eine ENDOGENE Krisenursache?",
+   "answer": "Managementprobleme",
+   "wrong": [
+    "Konjunktureinbruch",
+    "Neue Konkurrenten",
+    "Branchenkrise"
+   ],
+   "explain": "Endogen = unternehmensintern.",
+   "src": "Skript 2, S. 345",
+   "core": true
+  },
+  {
+   "id": "n299",
+   "topic": "Insolvenz & Turnaround",
+   "type": "mc",
+   "q": "Wie unterscheiden sich Sanierung und Restrukturierung?",
+   "answer": "Sanierung = Sofortmaßnahmen; Restrukturierung = kontinuierliche Ausrichtung auf ein neues Konzept",
+   "wrong": [
+    "Sanierung ist langfristig, Restrukturierung kurzfristig",
+    "Es gibt keinen Unterschied",
+    "Sanierung betrifft nur Banken"
+   ],
+   "explain": "Grenzen sind fließend.",
+   "src": "Skript 2, S. 346",
+   "core": true
+  },
+  {
+   "id": "n300",
+   "topic": "Insolvenz & Turnaround",
+   "type": "mc",
+   "q": "Wie lange dauert die Konzeptphase des Turnaround-Prozesses?",
+   "answer": "2–6 Wochen",
+   "wrong": [
+    "6–24 Monate",
+    "1 Tag",
+    "5 Jahre"
+   ],
+   "explain": "Umsetzungsphase: 6–24 Monate.",
+   "src": "Skript 2, S. 347",
+   "core": true
+  },
+  {
+   "id": "n301",
+   "topic": "VGR / BIP",
+   "type": "mc",
+   "q": "Was ist das Bruttoinlandsprodukt?",
+   "answer": "Marktwert aller für den Endverbrauch bestimmten Waren und Dienstleistungen, die in einem Land in einer Periode hergestellt werden",
+   "wrong": [
+    "Summe aller Umsätze inkl. Vorleistungen",
+    "Einkommen aller Inländer weltweit",
+    "Staatliche Steuereinnahmen"
+   ],
+   "explain": "Inlandskonzept: auch Leistungen ausländischer Firmen im Inland zählen. Vorleistungen werden abgezogen.",
+   "src": "Skript 2, S. 349, 351",
+   "core": true
+  },
+  {
+   "id": "n302",
+   "topic": "VGR / BIP",
+   "type": "mc",
+   "q": "Warum verwendet man das reale BIP?",
+   "answer": "Um Preissteigerungseffekte auszuschalten",
+   "wrong": [
+    "Um Steuern zu berechnen",
+    "Weil es immer höher ist",
+    "Um Vorleistungen zu addieren"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 352",
+   "core": true
+  },
+  {
+   "id": "n303",
+   "topic": "VGR / BIP",
+   "type": "mc",
+   "q": "Wie berechnet man den BIP-Deflator?",
+   "answer": "BIP nominal ÷ BIP real × 100",
+   "wrong": [
+    "BIP real ÷ BIP nominal",
+    "BIP nominal − BIP real",
+    "BIP ÷ Einwohner"
+   ],
+   "explain": "",
+   "src": "Skript 2, S. 355",
+   "core": true
+  },
+  {
+   "id": "n304",
+   "topic": "VGR / BIP",
+   "type": "mc",
+   "q": "BIP nominal 850, BIP real 500. BIP-Deflator?",
+   "answer": "170",
+   "wrong": [
+    "59",
+    "350",
+    "1.350"
+   ],
+   "explain": "850 ÷ 500 × 100 = 170.",
+   "src": "Skript 2, S. 355",
+   "core": true
+  },
+  {
+   "id": "n305",
+   "topic": "Transfer",
+   "type": "flash",
+   "q": "Transfer Telekom: Welche Themen sollst du als Vorstand auf der Roadshow erklären können?",
+   "answer": "Ausschüsse des Aufsichtsrats/Governance, Konzernstruktur/Aufbauorganisation, Finanzstrategie & Steuerungssystem, Risiko- und Chancenmanagement – jeweils aus dem Geschäftsbericht.",
+   "src": "Transfer Telekom 2025",
+   "core": false,
+   "explain": "Transferaufgabe ≈ 10 % der Klausur (Skript 1, S. 11)."
+  },
+  {
+   "id": "n306",
+   "topic": "Transfer",
+   "type": "mc",
+   "q": "Wie groß ist der Anteil der Transferaufgabe an der Klausur laut Skript?",
+   "answer": "etwa 10 %",
+   "wrong": [
+    "etwa 50 %",
+    "etwa 25 %",
+    "0 % – nur Bonus"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 11",
+   "core": true
+  },
+  {
+   "id": "n307",
+   "topic": "Transfer",
+   "type": "flash",
+   "q": "Organisation: Welche Arten der Aufbauorganisation kennst du? (Klausur-Freitext)",
+   "answer": "Linienorganisation (Einlinien-, Mehrlinien-, Stablinien-, Matrixorganisation), Spartenorganisation (divisional nach Kunde/Produkt/Region/Kanal oder funktional), Projektorganisation.",
+   "src": "Skript 1, S. 96; Trainingscamp #3, Aufg. 5",
+   "core": true
+  },
+  {
+   "id": "n308",
+   "topic": "Transfer",
+   "type": "mc",
+   "q": "Wodurch ist die Stablinienorganisation gekennzeichnet?",
+   "answer": "Linie mit beratenden Stabsstellen ohne Weisungsbefugnis (z. B. juristischer Beirat)",
+   "wrong": [
+    "Jeder Mitarbeiter hat mehrere Vorgesetzte",
+    "Organisation nach Projekten",
+    "Organisation nach Regionen"
+   ],
+   "explain": "",
+   "src": "Skript 1, S. 98",
+   "core": true
+  },
+  {
+   "id": "n309",
+   "topic": "Transfer",
+   "type": "mc",
+   "q": "Was beschreibt die Ablauforganisation?",
+   "answer": "Die Prozesse: wer was wann wie tut – detailliert, präzise, lückenlos",
+   "wrong": [
+    "Die Hierarchie im Organigramm",
+    "Die Rechtsform",
+    "Die Bilanzstruktur"
+   ],
+   "explain": "Aufbauorganisation = Struktur/Hierarchie.",
+   "src": "Skript 1, S. 100",
+   "core": true
+  },
+  {
+   "id": "n310",
+   "topic": "Transfer",
+   "type": "flash",
+   "q": "Was ist wichtig bei der Gestaltung der Aufbauorganisation?",
+   "answer": "Klare Verantwortlichkeiten, Dienstwege/Reporting Lines, Schnelligkeit, Kompetenz & Budget, Führungsspanne, keine Überlastung. Abhängig von Strategie, Lebensphase, Größe, Geschäftsart, Markt, Flexibilität, Zentralität.",
+   "src": "Skript 1, S. 94-95",
+   "core": true
+  }
+ ],
+ "generators": [
+  {
+   "id": "ng01",
+   "topic": "Deckungsbeitrag & Break-Even",
+   "q": "Fixkosten K_F = {KF} €, Preis p = {p} €, variable Stückkosten k_v = {kv} €. Wie hoch ist die Break-Even-Menge?",
+   "params": {
+    "KF": [
+     2000,
+     60000,
+     1000
+    ],
+    "p": [
+     10,
+     120,
+     1
+    ],
+    "kv": [
+     2,
+     100,
+     1
+    ]
+   },
+   "constraint": "p - kv >= 2 && KF % (p - kv) === 0",
+   "answer": "KF/(p-kv)",
+   "distractors": [
+    "KF/p",
+    "KF/kv",
+    "KF/(p+kv)"
+   ],
+   "decimals": 0,
+   "unit": "Stück",
+   "schema_hint": "x_BE = K_F ÷ (p − k_v)  →  Fixkosten geteilt durch Stück-Deckungsbeitrag",
+   "src": "Skript 1, S. 55; Skript 2, S. 274",
+   "core": true
+  },
+  {
+   "id": "ng02",
+   "topic": "Deckungsbeitrag & Break-Even",
+   "q": "Absatz {x} Stück zu {p} €, variable Kosten {kv} €/Stück, Fixkosten {KF} €. Wie hoch ist das Betriebsergebnis?",
+   "params": {
+    "x": [
+     200,
+     5000,
+     100
+    ],
+    "p": [
+     5,
+     80,
+     1
+    ],
+    "kv": [
+     1,
+     60,
+     1
+    ],
+    "KF": [
+     1000,
+     50000,
+     500
+    ]
+   },
+   "constraint": "p > kv",
+   "answer": "x*(p-kv)-KF",
+   "distractors": [
+    "x*(p-kv)",
+    "x*p-KF",
+    "x*(p-kv)+KF"
+   ],
+   "decimals": 0,
+   "unit": "€",
+   "schema_hint": "Umsatz − variable Kosten = DB;  DB − Fixkosten = Betriebsergebnis",
+   "src": "Skript 1, S. 54, 57",
+   "core": true
+  },
+  {
+   "id": "ng03",
+   "topic": "Grundbegriffe & Kosten",
+   "q": "Fixkosten {KF} €, variable Stückkosten {kv} €, Menge {x} Stück. Wie hoch sind die gesamten Stückkosten k?",
+   "params": {
+    "KF": [
+     100,
+     20000,
+     100
+    ],
+    "kv": [
+     1,
+     50,
+     1
+    ],
+    "x": [
+     100,
+     5000,
+     100
+    ]
+   },
+   "constraint": "true",
+   "answer": "KF/x+kv",
+   "distractors": [
+    "KF/x",
+    "kv",
+    "KF/x+kv/2"
+   ],
+   "decimals": 2,
+   "unit": "€",
+   "schema_hint": "k = K_F ÷ x + k_v  (fixe Stückkosten + variable Stückkosten)",
+   "src": "Skript 1, S. 21-24",
+   "core": true
+  },
+  {
+   "id": "ng04",
+   "topic": "Rentabilität",
+   "q": "Jahresergebnis {JU} €, Eigenkapital {EK} €. Wie hoch ist die Eigenkapitalrentabilität?",
+   "params": {
+    "JU": [
+     10000,
+     500000,
+     5000
+    ],
+    "EK": [
+     100000,
+     5000000,
+     50000
+    ]
+   },
+   "constraint": "JU/EK < 0.5",
+   "answer": "JU/EK*100",
+   "distractors": [
+    "EK/JU",
+    "JU/EK*10",
+    "JU/(EK*2)*100"
+   ],
+   "decimals": 2,
+   "unit": "%",
+   "schema_hint": "EKR = Jahresergebnis ÷ Eigenkapital × 100",
+   "src": "Skript 1, S. 121",
+   "core": true
+  },
+  {
+   "id": "ng05",
+   "topic": "Rentabilität",
+   "q": "Jahresergebnis {JU} €, Eigenkapital {EK} €, Fremdkapital {FK} € zu {i} % Zins. Wie hoch ist die Gesamtkapitalrentabilität?",
+   "params": {
+    "JU": [
+     20000,
+     400000,
+     10000
+    ],
+    "EK": [
+     200000,
+     3000000,
+     100000
+    ],
+    "FK": [
+     100000,
+     4000000,
+     100000
+    ],
+    "i": [
+     2,
+     9,
+     1
+    ]
+   },
+   "constraint": "true",
+   "answer": "(JU+FK*i/100)/(EK+FK)*100",
+   "distractors": [
+    "JU/(EK+FK)*100",
+    "(JU+FK*i/100)/EK*100",
+    "JU/EK*100"
+   ],
+   "decimals": 2,
+   "unit": "%",
+   "schema_hint": "GKR = (Jahresergebnis + Zinsaufwand) ÷ (EK + FK) × 100;  Zinsaufwand = FK × i",
+   "src": "Skript 1, S. 122",
+   "core": true
+  },
+  {
+   "id": "ng06",
+   "topic": "Rentabilität",
+   "q": "Umsatzerlöse {U} €, Jahresergebnis {JU} €. Wie hoch ist die Umsatzrentabilität (2)?",
+   "params": {
+    "U": [
+     100000,
+     20000000,
+     100000
+    ],
+    "JU": [
+     5000,
+     2000000,
+     5000
+    ]
+   },
+   "constraint": "JU/U < 0.3 && JU/U > 0.005",
+   "answer": "JU/U*100",
+   "distractors": [
+    "U/JU",
+    "JU/U*10",
+    "JU/(U-JU)*100"
+   ],
+   "decimals": 2,
+   "unit": "%",
+   "schema_hint": "Umsatzrentabilität 2 = Jahresergebnis ÷ Umsatzerlöse × 100",
+   "src": "Skript 1, S. 123",
+   "core": true
+  },
+  {
+   "id": "ng07",
+   "topic": "Liquidität & Cashflow",
+   "q": "Liquide Mittel {LM} €, kurzfristige Forderungen {FO} €, Vorräte {VO} €, kurzfristiges Fremdkapital {KFK} €. Wie hoch ist die Liquidität 2. Grades?",
+   "params": {
+    "LM": [
+     10,
+     500,
+     10
+    ],
+    "FO": [
+     10,
+     500,
+     10
+    ],
+    "VO": [
+     10,
+     500,
+     10
+    ],
+    "KFK": [
+     50,
+     800,
+     10
+    ]
+   },
+   "constraint": "(LM+FO)/KFK >= 0.4 && (LM+FO)/KFK <= 2.5",
+   "answer": "(LM+FO)/KFK*100",
+   "distractors": [
+    "LM/KFK*100",
+    "(LM+FO+VO)/KFK*100",
+    "KFK/(LM+FO)*100"
+   ],
+   "decimals": 1,
+   "unit": "%",
+   "schema_hint": "L2 = (liquide Mittel + kurzfr. Forderungen) ÷ kurzfr. FK × 100  (L1 ohne Forderungen, L3 zusätzlich Vorräte)",
+   "src": "Skript 1, S. 105-107",
+   "core": true
+  },
+  {
+   "id": "ng08",
+   "topic": "Liquidität & Cashflow",
+   "q": "Jahresüberschuss {JU} €, Abschreibungen {AfA} €, Bildung von Rückstellungen {RS} €. Wie hoch ist der Cashflow (indirekt)?",
+   "params": {
+    "JU": [
+     -20000,
+     200000,
+     5000
+    ],
+    "AfA": [
+     5000,
+     100000,
+     5000
+    ],
+    "RS": [
+     1000,
+     50000,
+     1000
+    ]
+   },
+   "constraint": "JU + AfA + RS > 0",
+   "answer": "JU+AfA+RS",
+   "distractors": [
+    "JU-AfA-RS",
+    "JU+AfA-RS",
+    "JU-AfA+RS"
+   ],
+   "decimals": 0,
+   "unit": "€",
+   "schema_hint": "Cashflow = Jahresüberschuss + Abschreibungen ± Veränderung Rückstellungen (Bildung +, Auflösung −)",
+   "src": "Skript 1, S. 109-111",
+   "core": true
+  },
+  {
+   "id": "ng09",
+   "topic": "Investitionsrechnung",
+   "q": "Investition {I0} €, Rückflüsse {C} € pro Jahr für {n} Jahre, Kalkulationszins {r} %. Wie hoch ist der Kapitalwert?",
+   "params": {
+    "I0": [
+     50000,
+     900000,
+     10000
+    ],
+    "C": [
+     10000,
+     400000,
+     10000
+    ],
+    "n": [
+     2,
+     4,
+     1
+    ],
+    "r": [
+     4,
+     12,
+     1
+    ]
+   },
+   "constraint": "C*n >= 0.6*I0 && C*n <= 2*I0 && Math.abs(C*(1-Math.pow(1+r/100,-n))/(r/100) - I0) > 2000",
+   "answer": "C*(1-Math.pow(1+r/100,-n))/(r/100)-I0",
+   "distractors": [
+    "C*n-I0",
+    "C*(1-Math.pow(1+r/100,-n))/(r/100)",
+    "C*n/(1+r/100)-I0"
+   ],
+   "decimals": 0,
+   "unit": "€",
+   "schema_hint": "Kapitalwert = −I₀ + C/(1+r) + C/(1+r)² + … + C/(1+r)ⁿ",
+   "src": "Skript 1, S. 139-140",
+   "core": true
+  },
+  {
+   "id": "ng10",
+   "topic": "Investitionsrechnung",
+   "q": "Anschaffungskosten {AK} €, jährlicher Cashflow {CF} €. Nach wie vielen Jahren ist die Investition amortisiert?",
+   "params": {
+    "AK": [
+     50000,
+     500000,
+     10000
+    ],
+    "CF": [
+     10000,
+     250000,
+     5000
+    ]
+   },
+   "constraint": "AK/CF > 0.5 && AK/CF < 12",
+   "answer": "AK/CF",
+   "distractors": [
+    "CF/AK",
+    "AK/CF+1",
+    "AK/(2*CF)"
+   ],
+   "decimals": 2,
+   "unit": "Jahre",
+   "schema_hint": "Pay-Back = Anschaffungskosten ÷ Cashflow pro Jahr (nur Zahlungsflüsse – keine AfA, Rückstellungen, kalk. Zinsen)",
+   "src": "Skript 1, S. 136-137; Trainingscamp #1",
+   "core": true
+  },
+  {
+   "id": "ng11",
+   "topic": "Finanzierung",
+   "q": "Zahlungsbedingung: {sf} Tage {s} % Skonto oder {z} Tage netto. Wie hoch ist der Jahreszins des Lieferantenkredits (360 Tage)?",
+   "params": {
+    "s": [
+     1,
+     3,
+     0.5
+    ],
+    "sf": [
+     5,
+     14,
+     1
+    ],
+    "z": [
+     20,
+     60,
+     5
+    ]
+   },
+   "constraint": "z - sf >= 10",
+   "answer": "s*360/((100-s)*(z-sf))*100",
+   "distractors": [
+    "s*360/(z-sf)",
+    "s*360/((100-s)*z)*100",
+    "s*360/(100*(z-sf))*100*0.9"
+   ],
+   "decimals": 2,
+   "unit": "%",
+   "schema_hint": "Zins % = Skonto % × 360 ÷ ((100 − Skonto %) × (Zahlungsziel − Skontofrist)) × 100",
+   "src": "Skript 1, S. 150-152",
+   "core": true
+  },
+  {
+   "id": "ng12",
+   "topic": "Angebot & Nachfrage",
+   "q": "Der Preis steigt von {p1} € auf {p2} €, die nachgefragte Menge sinkt von {q1} auf {q2} Stück. Wie hoch ist die Preiselastizität (Betrag)?",
+   "params": {
+    "p1": [
+     1,
+     50,
+     1
+    ],
+    "p2": [
+     2,
+     80,
+     1
+    ],
+    "q1": [
+     20,
+     1000,
+     10
+    ],
+    "q2": [
+     10,
+     990,
+     10
+    ]
+   },
+   "constraint": "p2 > p1 && q2 < q1 && (p2-p1)/p1 <= 0.5 && ((q1-q2)/q1)/((p2-p1)/p1) >= 0.2 && ((q1-q2)/q1)/((p2-p1)/p1) <= 5",
+   "answer": "((q1-q2)/q1)/((p2-p1)/p1)",
+   "distractors": [
+    "((p2-p1)/p1)/((q1-q2)/q1)",
+    "((q1-q2)/q2)/((p2-p1)/p2)",
+    "(q1-q2)/q1"
+   ],
+   "decimals": 2,
+   "unit": "",
+   "schema_hint": "ε = relative Mengenänderung ÷ relative Preisänderung = (Δq/q) ÷ (Δp/p);  ≥ 1 elastisch, < 1 unelastisch",
+   "src": "Skript 2, S. 200-201",
+   "core": true
+  },
+  {
+   "id": "ng13",
+   "topic": "Risikomanagement",
+   "q": "Gesamtkapital {GK} €, davon Eigenkapital {EK} €. Gewinn vor Zinsen {G} €, FK-Zins {i} %. Wie hoch ist die EK-Rendite (Leverage)?",
+   "params": {
+    "GK": [
+     100000,
+     2000000,
+     100000
+    ],
+    "EK": [
+     50000,
+     1900000,
+     50000
+    ],
+    "G": [
+     5000,
+     300000,
+     5000
+    ],
+    "i": [
+     2,
+     10,
+     1
+    ]
+   },
+   "constraint": "EK < GK && G > (GK-EK)*i/100",
+   "answer": "(G-(GK-EK)*i/100)/EK*100",
+   "distractors": [
+    "G/GK*100",
+    "G/EK*100",
+    "(G-(GK-EK)*i/100)/GK*100"
+   ],
+   "decimals": 2,
+   "unit": "%",
+   "schema_hint": "Zinsen = (GK − EK) × i;  JÜ = Gewinn vor Zinsen − Zinsen;  EKR = JÜ ÷ EK × 100",
+   "src": "Skript 2, S. 317-322; Trainingscamp #1, Aufg. 2",
+   "core": true
+  },
+  {
+   "id": "ng14",
+   "topic": "Strategie",
+   "q": "Eigener Marktanteil {a} %, Marktanteil des größten Konkurrenten {b} %. Wie hoch ist der relative Marktanteil?",
+   "params": {
+    "a": [
+     5,
+     60,
+     1
+    ],
+    "b": [
+     5,
+     60,
+     1
+    ]
+   },
+   "constraint": "a !== b && a + b <= 100",
+   "answer": "a/b",
+   "distractors": [
+    "b/a",
+    "a/100",
+    "a/(a+b)"
+   ],
+   "decimals": 2,
+   "unit": "",
+   "schema_hint": "Relativer MA = eigener Marktanteil ÷ Marktanteil des größten Konkurrenten",
+   "src": "Skript 1, S. 78",
+   "core": true
+  },
+  {
+   "id": "ng15",
+   "topic": "VGR / BIP",
+   "q": "BIP nominal {N} Mrd. €, BIP real {R} Mrd. €. Wie hoch ist der BIP-Deflator?",
+   "params": {
+    "N": [
+     300,
+     5000,
+     10
+    ],
+    "R": [
+     300,
+     5000,
+     10
+    ]
+   },
+   "constraint": "N >= R && N/R < 2.5",
+   "answer": "N/R*100",
+   "distractors": [
+    "R/N*100",
+    "N/R",
+    "(N-R)/R*100"
+   ],
+   "decimals": 1,
+   "unit": "",
+   "schema_hint": "BIP-Deflator = BIP nominal ÷ BIP real × 100",
+   "src": "Skript 2, S. 355",
+   "core": true
+  },
+  {
+   "id": "ng16",
+   "topic": "Steuern",
+   "q": "Gewerbeertrag {GE} €, Freibetrag {FB} €, Steuermesszahl 3,5 %, Hebesatz {H} %. Wie hoch ist die Gewerbesteuer?",
+   "params": {
+    "GE": [
+     30000,
+     500000,
+     5000
+    ],
+    "FB": [
+     24500,
+     24500,
+     1
+    ],
+    "H": [
+     200,
+     550,
+     10
+    ]
+   },
+   "constraint": "GE > FB",
+   "answer": "(GE-FB)*0.035*H/100",
+   "distractors": [
+    "GE*0.035*H/100",
+    "(GE-FB)*0.035",
+    "(GE-FB)*0.05*H/100"
+   ],
+   "decimals": 0,
+   "unit": "€",
+   "schema_hint": "(Gewerbeertrag − Freibetrag) × 3,5 % = Messbetrag;  Messbetrag × Hebesatz = Gewerbesteuer",
+   "src": "Skript 2, S. 247-248 (Freibetrag 24.500 € nicht im Skript genannt)",
+   "core": true
+  },
+  {
+   "id": "ng17",
+   "topic": "Wachstumsfinanzierung",
+   "q": "Wandelanleihe: Nennwert {NW} € je Teilschuldverschreibung, Umtausch in {A} Aktien. Wie hoch ist der Wandlungspreis je Aktie?",
+   "params": {
+    "NW": [
+     500,
+     5000,
+     500
+    ],
+    "A": [
+     5,
+     100,
+     5
+    ]
+   },
+   "constraint": "NW % A === 0 && NW/A >= 5",
+   "answer": "NW/A",
+   "distractors": [
+    "NW/A/2",
+    "NW/A*1.25",
+    "NW/A-5"
+   ],
+   "decimals": 2,
+   "unit": "€",
+   "schema_hint": "Wandlungspreis = Nennwert ÷ Anzahl Aktien",
+   "src": "Skript 2, S. 300",
+   "core": true
+  },
+  {
+   "id": "ng18",
+   "topic": "Investitionsrechnung",
+   "q": "Sie legen {K} € für {n} Jahre zu {r} % an (Zinseszins). Wie hoch ist der Endwert?",
+   "params": {
+    "K": [
+     100,
+     50000,
+     100
+    ],
+    "n": [
+     2,
+     5,
+     1
+    ],
+    "r": [
+     2,
+     12,
+     1
+    ]
+   },
+   "constraint": "true",
+   "answer": "K*Math.pow(1+r/100,n)",
+   "distractors": [
+    "K*(1+n*r/100)",
+    "K/Math.pow(1+r/100,n)",
+    "K*Math.pow(1+r/100,n-1)"
+   ],
+   "decimals": 2,
+   "unit": "€",
+   "schema_hint": "Endwert = K × (1 + r)ⁿ;  Barwert = Endwert ÷ (1 + r)ⁿ",
+   "src": "Skript 1, S. 138",
+   "core": true
+  }
+ ]
+}
